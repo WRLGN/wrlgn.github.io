@@ -1,0 +1,110 @@
+{
+ "id": "north",
+ "title": "Songs of the North",
+ "language": "Finnish, Latvian and Russian",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2",
+  "img/native2.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Old Finnish songs"
+  },
+  {
+   "name": "Latvian sun songs"
+  },
+  {
+   "name": "Russian spring, summer and home"
+  }
+ ],
+ "stories": [
+  {
+   "id": "world-egg",
+   "title": "The World in an Egg",
+   "source": "The Kalevala, Rune 1",
+   "group": "Old Finnish songs",
+   "cover": 5
+  },
+  {
+   "id": "barley",
+   "title": "The First Barley",
+   "source": "The Kalevala, Rune 2",
+   "group": "Old Finnish songs",
+   "cover": 5
+  },
+  {
+   "id": "song-contest",
+   "title": "The Singing Contest",
+   "source": "The Kalevala, Rune 3",
+   "group": "Old Finnish songs",
+   "cover": 3
+  },
+  {
+   "id": "sampo",
+   "title": "The Mill That Never Stopped",
+   "source": "The Kalevala, Rune 10",
+   "group": "Old Finnish songs",
+   "cover": 5
+  },
+  {
+   "id": "pike-harp",
+   "title": "The Harp From a Fish",
+   "source": "The Kalevala, Runes 40 and 41",
+   "group": "Old Finnish songs",
+   "cover": 4
+  },
+  {
+   "id": "hidden-sun",
+   "title": "Who Hid the Sun?",
+   "source": "The Kalevala, Runes 47 to 49",
+   "group": "Old Finnish songs",
+   "cover": 6
+  },
+  {
+   "id": "sun-boat",
+   "title": "The Sun's Golden Boat",
+   "source": "Latvian songs, in The Mythology of All Races, volume 3",
+   "group": "Latvian sun songs",
+   "cover": 1
+  },
+  {
+   "id": "house-spirit",
+   "title": "The Little Grandfather Behind the Stove",
+   "source": "Ralston, pages 119 to 139",
+   "group": "Russian spring, summer and home",
+   "cover": 4
+  },
+  {
+   "id": "lark-buns",
+   "title": "The Clay Larks",
+   "source": "Ralston, page 213",
+   "group": "Russian spring, summer and home",
+   "cover": 3
+  },
+  {
+   "id": "midsummer",
+   "title": "The Shortest Night",
+   "source": "Ralston, pages 98 and 236 to 241",
+   "group": "Russian spring, summer and home",
+   "cover": 3
+  }
+ ],
+ "look": {
+  "bg": "#234a6b",
+  "accent": "#ffcf4a"
+ },
+ "music": {
+  "scale": "dorian",
+  "on": true
+ },
+ "switches": [],
+ "subtitle": "Old songs and customs from Finland, Latvia and Russia.",
+ "models": [
+  "data/extra.json"
+ ],
+ "credits": "Stories after The Kalevala (John Martin Crawford, 1888), The Songs of the Russian People (W. R. S. Ralston, 1872) and The Mythology of All Races, volume 3 (1918). Duck, owl, cow and wolf sounds: see the sounds folder. Word letters: Noto Serif (SIL Open Font License).",
+ "search": "Songs of the North: ten playable 3D story games for young children, from the Finnish Kalevala, Latvian sun songs and old Russian customs. A storyteller reads while the child taps, drags and catches. Each story teaches five Finnish, Latvian or Russian words, with notes for grown-ups.",
+ "sounds": "data/sounds-extra.json"
+}

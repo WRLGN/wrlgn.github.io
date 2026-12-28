@@ -1,0 +1,121 @@
+{
+ "id": "americas",
+ "title": "Maize, Sun and Mountains",
+ "subtitle": "Maya, Aztec and Inca stories to play",
+ "language": "their language",
+ "search": "Twelve short 3D story games for children from the Maya, the Aztecs and the peoples of the Andes: people made of corn, the ball game, the house of night, the flower ants, the mountain full of food, the shy sun, the rabbit on the moon, the eagle on the cactus, the golden staff, the llama and the flood, the macaw sisters, and the contest with the foxes' drum. A storyteller reads aloud while the child taps, drags and holds things, and each part teaches a word in K'iche', Nahuatl or Quechua. Settings for a big kid and a little one.",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Maya"
+  },
+  {
+   "name": "Aztec"
+  },
+  {
+   "name": "Inca and the Andes"
+  }
+ ],
+ "stories": [
+  {
+   "id": "maize-people",
+   "title": "People Made of Corn",
+   "source": "Popol Vuh",
+   "group": "Maya",
+   "cover": 3
+  },
+  {
+   "id": "ball-game",
+   "title": "The Rat Who Knew the Secret",
+   "source": "Popol Vuh",
+   "group": "Maya",
+   "cover": 4
+  },
+  {
+   "id": "dark-house",
+   "title": "The House of Night",
+   "source": "Popol Vuh",
+   "group": "Maya",
+   "cover": 3
+  },
+  {
+   "id": "flower-ants",
+   "title": "The Ants Who Picked Flowers",
+   "source": "Popol Vuh",
+   "group": "Maya",
+   "cover": 1
+  },
+  {
+   "id": "food-mountain",
+   "title": "The Mountain Full of Food",
+   "source": "Codex Chimalpopoca",
+   "group": "Aztec",
+   "cover": 4
+  },
+  {
+   "id": "shy-sun",
+   "title": "The Shy One Who Became the Sun",
+   "source": "Sahagún, retold by Alexander",
+   "group": "Aztec",
+   "cover": 4
+  },
+  {
+   "id": "moon-rabbit",
+   "title": "The Rabbit on the Moon",
+   "source": "Sahagún, retold by Alexander",
+   "group": "Aztec",
+   "cover": 5
+  },
+  {
+   "id": "eagle-cactus",
+   "title": "Look for an Eagle on a Cactus",
+   "source": "Old Mexican histories",
+   "group": "Aztec",
+   "cover": 2
+  },
+  {
+   "id": "golden-staff",
+   "title": "Where the Golden Staff Sinks",
+   "source": "Garcilaso de la Vega, Royal Commentaries",
+   "group": "Inca and the Andes",
+   "cover": 3
+  },
+  {
+   "id": "llama-knew",
+   "title": "The Llama Who Knew",
+   "source": "Huarochirí, written down by Francisco de Ávila",
+   "group": "Inca and the Andes",
+   "cover": 3
+  },
+  {
+   "id": "macaw-sisters",
+   "title": "Who Is Cooking Our Dinner?",
+   "source": "Cristóbal de Molina, a Cañari story",
+   "group": "Inca and the Andes",
+   "cover": 5
+  },
+  {
+   "id": "contest",
+   "title": "The Contest of the Two Brothers-in-Law",
+   "source": "Huarochirí, written down by Francisco de Ávila",
+   "group": "Inca and the Andes",
+   "cover": 2
+  }
+ ],
+ "look": {
+  "bg": "#1f6f63",
+  "accent": "#ffc94d"
+ },
+ "music": {
+  "scale": "major",
+  "on": true
+ },
+ "credits": "Owl recording: National Park Service, public domain. Letters: Noto Serif (SIL Open Font License).",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "celtic",
+ "title": "Harps and Swans",
+ "language": "Irish and Welsh",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Old Irish stories"
+  },
+  {
+   "name": "Old Welsh stories"
+  }
+ ],
+ "stories": [
+  {
+   "id": "lugh",
+   "title": "The Man With Every Skill",
+   "source": "Gods and Fighting Men, Part 1, Book 2",
+   "group": "Old Irish stories",
+   "cover": 2
+  },
+  {
+   "id": "dagda-harp",
+   "title": "The Harp That Comes When Called",
+   "source": "Gods and Fighting Men, Part 1, Book 2",
+   "group": "Old Irish stories",
+   "cover": 4
+  },
+  {
+   "id": "swans-of-lir",
+   "title": "The Children Who Were Swans",
+   "source": "Gods and Fighting Men, Part 1, Book 5",
+   "group": "Old Irish stories",
+   "cover": 3
+  },
+  {
+   "id": "salmon",
+   "title": "The Salmon Who Knew Everything",
+   "source": "Gods and Fighting Men, Part 2, Book 1",
+   "group": "Old Irish stories",
+   "cover": 3
+  },
+  {
+   "id": "ever-young",
+   "title": "The Land of the Ever Young",
+   "source": "Gods and Fighting Men, Part 2, Books 10 and 11",
+   "group": "Old Irish stories",
+   "cover": 2
+  },
+  {
+   "id": "gwion",
+   "title": "Three Drops of Wisdom",
+   "source": "The Mabinogion, Taliesin",
+   "group": "Old Welsh stories",
+   "cover": 1
+  },
+  {
+   "id": "oldest-animals",
+   "title": "Ask Someone Older",
+   "source": "The Mabinogion, Kilhwch and Olwen",
+   "group": "Old Welsh stories",
+   "cover": 1
+  },
+  {
+   "id": "starling",
+   "title": "The Starling's Letter",
+   "source": "The Mabinogion, Branwen the Daughter of Llyr",
+   "group": "Old Welsh stories",
+   "cover": 4
+  },
+  {
+   "id": "rhiannon",
+   "title": "The Horse Nobody Could Catch",
+   "source": "The Mabinogion, Pwyll Prince of Dyved",
+   "group": "Old Welsh stories",
+   "cover": 4
+  },
+  {
+   "id": "flower-lady",
+   "title": "The Lady Made of Flowers",
+   "source": "The Mabinogion, Math the Son of Mathonwy",
+   "group": "Old Welsh stories",
+   "cover": 5
+  }
+ ],
+ "look": {
+  "bg": "#1f4a3f",
+  "accent": "#ffc93c"
+ },
+ "music": {
+  "scale": "dorian",
+  "on": true
+ },
+ "switches": [],
+ "subtitle": "Old stories from Ireland and Wales.",
+ "models": [
+  "data/extra.json"
+ ],
+ "credits": "Stories after Lady Gregory, Gods and Fighting Men (1904), and Lady Charlotte Guest, The Mabinogion. Goose, otter and owl sounds: National Park Service. Word letters: Uncial Antiqua (SIL Open Font License).",
+ "search": "Harps and Swans: ten playable 3D story games for young children, from old Irish and Welsh stories. A storyteller reads while the child taps, drags and catches. Each story teaches five Irish or Welsh words, with notes for grown-ups.",
+ "sounds": "data/sounds-extra.json"
+}

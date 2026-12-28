@@ -1,0 +1,209 @@
+{
+ "id": "greek-myths",
+ "title": "Greek Myths",
+ "language": "Greek",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "How the World Began"
+  },
+  {
+   "name": "Gods and Goddesses"
+  },
+  {
+   "name": "Mortals and Magic"
+  },
+  {
+   "name": "Heroes"
+  },
+  {
+   "name": "Troy and the Way Home"
+  }
+ ],
+ "stories": [
+  {
+   "id": "beginning",
+   "title": "Out of the Gap",
+   "source": "Theogony 104 to 138",
+   "group": "How the World Began",
+   "cover": 1
+  },
+  {
+   "id": "zeus",
+   "title": "The Baby in the Cave",
+   "source": "Theogony 453 to 506; Apollodorus 1.1.5 to 1.2.1",
+   "group": "How the World Began",
+   "cover": 2
+  },
+  {
+   "id": "olympus",
+   "title": "Thunder on Olympus",
+   "source": "Theogony 617 to 720; Apollodorus 1.2.1; Iliad 15.187 to 193",
+   "group": "How the World Began",
+   "cover": 4
+  },
+  {
+   "id": "prometheus",
+   "title": "The Stolen Spark",
+   "source": "Theogony 507 to 616; Works and Days 42 to 58; Apollodorus 1.7.1",
+   "group": "How the World Began",
+   "cover": 4
+  },
+  {
+   "id": "pandora",
+   "title": "Pandora's Jar",
+   "source": "Works and Days 59 to 105",
+   "group": "How the World Began",
+   "cover": 3
+  },
+  {
+   "id": "athens",
+   "title": "Two Gifts for a City",
+   "source": "Apollodorus 3.14.1; Pausanias 1.24.5, 1.26.5",
+   "group": "How the World Began",
+   "cover": 4
+  },
+  {
+   "id": "delos",
+   "title": "The Island That Floated",
+   "source": "Homeric Hymn to Apollo 1 to 139; Apollodorus 1.4.1",
+   "group": "Gods and Goddesses",
+   "cover": 4
+  },
+  {
+   "id": "baby-hermes",
+   "title": "The Baby Who Stole the Cows",
+   "source": "Homeric Hymn to Hermes",
+   "group": "Gods and Goddesses",
+   "cover": 2
+  },
+  {
+   "id": "persephone",
+   "title": "Why Winter Comes",
+   "source": "Homeric Hymn to Demeter",
+   "group": "Gods and Goddesses",
+   "cover": 1
+  },
+  {
+   "id": "dionysus",
+   "title": "The Ship That Grew Grapes",
+   "source": "Homeric Hymn to Dionysus",
+   "group": "Gods and Goddesses",
+   "cover": 3
+  },
+  {
+   "id": "arachne",
+   "title": "The Weaving Contest",
+   "source": "Ovid, Metamorphoses 6.1 to 145",
+   "group": "Mortals and Magic",
+   "cover": 4
+  },
+  {
+   "id": "echo",
+   "title": "Echo in the Hills",
+   "source": "Ovid, Metamorphoses 3.339 to 510; Homeric Hymn to Pan 19 to 21",
+   "group": "Mortals and Magic",
+   "cover": 1
+  },
+  {
+   "id": "midas",
+   "title": "The Golden Touch",
+   "source": "Ovid, Metamorphoses 11.85 to 193",
+   "group": "Mortals and Magic",
+   "cover": 2
+  },
+  {
+   "id": "orpheus",
+   "title": "The Song That Moved Stones",
+   "source": "Ovid, Metamorphoses 10.1 to 85; Apollodorus 1.3.2",
+   "group": "Mortals and Magic",
+   "cover": 1
+  },
+  {
+   "id": "perseus",
+   "title": "Perseus and the Mirror Shield",
+   "source": "Apollodorus 2.4.1 to 2.4.4",
+   "group": "Heroes",
+   "cover": 4
+  },
+  {
+   "id": "pegasus",
+   "title": "The Winged Horse",
+   "source": "Apollodorus 2.3.1 to 2.3.2; Pausanias 2.4.1; Iliad 6.179 to 183",
+   "group": "Heroes",
+   "cover": 3
+  },
+  {
+   "id": "heracles",
+   "title": "Twelve Big Jobs",
+   "source": "Apollodorus 2.5.1 to 2.5.12",
+   "group": "Heroes",
+   "cover": 1
+  },
+  {
+   "id": "argo",
+   "title": "The Golden Fleece",
+   "source": "Apollodorus 1.9.16 to 1.9.23; Argonautica 1, 2 and 4",
+   "group": "Heroes",
+   "cover": 3
+  },
+  {
+   "id": "atalanta",
+   "title": "The Fastest Runner",
+   "source": "Apollodorus 3.9.2; Ovid, Metamorphoses 10.560 to 680",
+   "group": "Heroes",
+   "cover": 4
+  },
+  {
+   "id": "theseus",
+   "title": "The Thread in the Labyrinth",
+   "source": "Apollodorus, Epitome 1.7 to 1.10; Plutarch, Theseus 15 to 22",
+   "group": "Heroes",
+   "cover": 3
+  },
+  {
+   "id": "icarus",
+   "title": "Wings of Wax",
+   "source": "Ovid, Metamorphoses 8.183 to 235; Apollodorus, Epitome 1.12 to 1.13",
+   "group": "Heroes",
+   "cover": 3
+  },
+  {
+   "id": "horse",
+   "title": "The Wooden Horse",
+   "source": "Odyssey 8.492 to 515; Apollodorus, Epitome 5.14 to 5.20",
+   "group": "Troy and the Way Home",
+   "cover": 4
+  },
+  {
+   "id": "cyclops",
+   "title": "My Name Is Nobody",
+   "source": "Odyssey 9.105 to 566",
+   "group": "Troy and the Way Home",
+   "cover": 3
+  },
+  {
+   "id": "home",
+   "title": "The Long Way Home",
+   "source": "Odyssey 10, 12, 17, 21 and 23",
+   "group": "Troy and the Way Home",
+   "cover": 5
+  }
+ ],
+ "credits": "Greek texts and the older English translations: Perseus Digital Library, Tufts University, CC BY-SA 4.0. Letters: Gentium Plus by SIL, Open Font License.",
+ "look": {
+  "bg": "#c8643a",
+  "accent": "#ffb52e"
+ },
+ "music": {
+  "scale": "dorian",
+  "on": true
+ },
+ "models": [
+  "data/extra.json"
+ ]
+}

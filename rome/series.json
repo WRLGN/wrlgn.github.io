@@ -1,0 +1,101 @@
+{
+ "id": "rome",
+ "title": "Rome's Household Gods",
+ "subtitle": "Old Roman stories to play",
+ "language": "Latin",
+ "search": "Nine short 3D story games for children about old Roman religion: Janus, Vesta, Pomona, the golden bough, the wolf and the twins, the falling shield, Juno's geese, Philemon and Baucis, and Psyche's ants. A storyteller reads aloud while the child taps, drags and holds things, and each part teaches a Latin word. Settings for a big kid and a little one.",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Gods of Home and Garden"
+  },
+  {
+   "name": "How Rome Began"
+  },
+  {
+   "name": "Small and Kind"
+  }
+ ],
+ "stories": [
+  {
+   "id": "two-faces",
+   "title": "The God With Two Faces",
+   "source": "Ovid, Fasti 1",
+   "group": "Gods of Home and Garden",
+   "cover": 5
+  },
+  {
+   "id": "vesta",
+   "title": "Keep the Fire Glowing",
+   "source": "Ovid, Fasti 6",
+   "group": "Gods of Home and Garden",
+   "cover": 1
+  },
+  {
+   "id": "pomona",
+   "title": "The Orchard Visitor",
+   "source": "Ovid, Metamorphoses 14",
+   "group": "Gods of Home and Garden",
+   "cover": 2
+  },
+  {
+   "id": "golden-bough",
+   "title": "The Golden Bough",
+   "source": "Virgil, Aeneid 6",
+   "group": "How Rome Began",
+   "cover": 5
+  },
+  {
+   "id": "wolf-twins",
+   "title": "The Wolf and the Twins",
+   "source": "Ovid, Fasti 2 and 3",
+   "group": "How Rome Began",
+   "cover": 4
+  },
+  {
+   "id": "twelve-shields",
+   "title": "The Shield That Fell From the Sky",
+   "source": "Ovid, Fasti 3",
+   "group": "How Rome Began",
+   "cover": 4
+  },
+  {
+   "id": "geese",
+   "title": "The Geese Who Saved Rome",
+   "source": "Livy, History of Rome 5",
+   "group": "How Rome Began",
+   "cover": 4
+  },
+  {
+   "id": "two-trees",
+   "title": "The Kind Old Couple",
+   "source": "Ovid, Metamorphoses 8",
+   "group": "Small and Kind",
+   "cover": 5
+  },
+  {
+   "id": "psyche",
+   "title": "Psyche and the Ants",
+   "source": "Apuleius, The Golden Ass 6",
+   "group": "Small and Kind",
+   "cover": 3
+  }
+ ],
+ "look": {
+  "bg": "#a8443a",
+  "accent": "#ffc94d"
+ },
+ "music": {
+  "scale": "major",
+  "on": true
+ },
+ "credits": "Goose recordings: National Park Service, public domain. Letters: EB Garamond (SIL Open Font License).",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

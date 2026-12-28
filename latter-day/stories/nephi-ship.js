@@ -1,0 +1,7 @@
+const HOPS = k => (w => k.forEach((q, i) => w.after(i * .1, () => w.get(q).hop(2).pose('up'))));
+export default {
+  2: { prog(w, p, i, q) { const f = w.get('fl'); f.s = .55 + .55 * Math.abs(Math.sin((q ?? 0) * 9)) + .25 * p; const b = w.get('bel'); b.k = 1 - .16 * Math.abs(Math.sin((q ?? 0) * 9)); }, hit(w, i, t) { t.become(['toolhammer', 'toolaxe', 'toolchisel'][i]); t.pop(); w.puff(t, 'gold', 22); w.snd.play('bell'); }, done(w) { w.get('bel').k = 1; w.get('nephi').pose('up').hop(3); } },
+  3: { hit(w, i) { const s = w.get('ship'); if (i >= 5) s.become('shiphull'); else if (i >= 2) s.become('shiphalf'); s.pop(); }, prog(w, p) { const s = w.get('ship'); if (p >= 1) s.become('shiphull'); else if (p >= .5) s.become('shiphalf'); }, done(w) { w.get('nephi').hop(3); w.get('laman').mood('oh').pose('rest'); w.get('lemuel').mood('oh'); } },
+  4: { start(w) { ['h0', 'h1', 'h2', 'h3'].forEach(k => { const m = w.get(k).held; m.scale.multiplyScalar(.75); m.position.y -= .3; }); }, done(w) { const s = w.get('ship'); s.become('nephiship'); s.pop(); w.puff(s, 'gold', 30); HOPS(['h0', 'h1', 'h2', 'h3'])(w); }, pause: 1.3 },
+  5: { prog(w, p) { const s = w.get('ship'), x = w.portrait ? .6 : 1; s.goTo((-1.2 + 2.6 * p) * x, -1.6 + 4.4 * p, 2.6); }, start(w) { w.get('ship').o.stiff = true; }, done(w) { const s = w.get('ship'); w.after(.8, () => { w.snd.play('splash'); w.puff(s, 'water', 40); s.idle = 'float'; }); HOPS(['a', 'b', 'c'])(w); }, pause: 2 }
+};

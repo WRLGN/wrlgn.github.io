@@ -1,0 +1,57 @@
+{
+ "id": "latter-day",
+ "search": "Four short touch games for young children with a spoken storyteller, retelling Book of Mormon stories that Latter-day Saints tell: a tree with bright fruit, a brass ball that shows the way, a ship and a seed. Bright 3D toy-like scenes and a note for grown-ups.",
+ "title": "Stories Latter-day Saints Tell",
+ "subtitle": "A bright tree, a brass ball, a strange ship and a seed, from the Book of Mormon.",
+ "language": "English",
+ "dir": "ltr",
+ "look": {
+  "bg": "#2f4a7a",
+  "bg2": "#4a6ea3",
+  "accent": "#f2c14a"
+ },
+ "music": {
+  "scale": "major",
+  "on": true
+ },
+ "switches": {},
+ "groups": [
+  {
+   "name": "Stories Latter-day Saints tell"
+  }
+ ],
+ "stories": [
+  {
+   "id": "iron-rod",
+   "title": "The Tree With Bright Fruit",
+   "source": "The Book of Mormon, 1 Nephi 8",
+   "group": "Stories Latter-day Saints tell",
+   "cover": 5
+  },
+  {
+   "id": "brass-ball",
+   "title": "The Ball That Showed the Way",
+   "source": "The Book of Mormon, 1 Nephi 16",
+   "group": "Stories Latter-day Saints tell",
+   "cover": 2
+  },
+  {
+   "id": "nephi-ship",
+   "title": "A Ship Nobody Believed In",
+   "source": "The Book of Mormon, 1 Nephi 17 and 18",
+   "group": "Stories Latter-day Saints tell",
+   "cover": 5
+  },
+  {
+   "id": "good-seed",
+   "title": "The Seed in Your Heart",
+   "source": "The Book of Mormon, Alma 32",
+   "group": "Stories Latter-day Saints tell",
+   "cover": 4
+  }
+ ],
+ "font": [],
+ "models": [
+  "data/extra.json"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "west-africa",
+ "title": "The Spider and the Sky",
+ "language": "Twi and Yoruba",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2",
+  "img/native2.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Akan stories"
+  },
+  {
+   "name": "Yoruba stories"
+  }
+ ],
+ "stories": [
+  {
+   "id": "story-box",
+   "title": "How Anansi Got the Stories",
+   "source": "West African Folk-Tales, story 1",
+   "group": "Akan stories",
+   "cover": 5
+  },
+  {
+   "id": "wisdom-pot",
+   "title": "A Pot of All the Wisdom",
+   "source": "West African Folk-Tales, story 2",
+   "group": "Akan stories",
+   "cover": 4
+  },
+  {
+   "id": "high-sky",
+   "title": "Why the Sky Is So High",
+   "source": "Ashanti Proverbs, proverb 1",
+   "group": "Akan stories",
+   "cover": 2
+  },
+  {
+   "id": "moon-and-stars",
+   "title": "Anansi Becomes the Moon",
+   "source": "West African Folk-Tales, story 18",
+   "group": "Akan stories",
+   "cover": 6
+  },
+  {
+   "id": "hen-and-sand",
+   "title": "The Bird Who Made the Land",
+   "source": "The History of the Yorubas, page 9",
+   "group": "Yoruba stories",
+   "cover": 3
+  },
+  {
+   "id": "clay-people",
+   "title": "Obatala Shapes People",
+   "source": "Yoruba tradition, with A.B. Ellis, 1894",
+   "group": "Yoruba stories",
+   "cover": 5
+  },
+  {
+   "id": "rainbow-carrier",
+   "title": "The Rainbow's Job",
+   "source": "The Yoruba-Speaking Peoples, page 48",
+   "group": "Yoruba stories",
+   "cover": 4
+  },
+  {
+   "id": "osun-water",
+   "title": "Sweet Water",
+   "source": "Yoruba tradition, in our own words",
+   "group": "Yoruba stories",
+   "cover": 4
+  },
+  {
+   "id": "ogun-path",
+   "title": "Ogun Clears the Way",
+   "source": "Yoruba tradition, in our own words",
+   "group": "Yoruba stories",
+   "cover": 3
+  }
+ ],
+ "look": {
+  "bg": "#5a2f1c",
+  "accent": "#ffc93c"
+ },
+ "music": {
+  "scale": "penta",
+  "on": true
+ },
+ "switches": [],
+ "subtitle": "Akan and Yoruba stories from Ghana and Nigeria.",
+ "models": [
+  "data/extra.json"
+ ],
+ "credits": "Stories after W.H. Barker and Cecilia Sinclair, West African Folk-Tales (1917), R.S. Rattray, Ashanti Proverbs (1916), Samuel Johnson, The History of the Yorubas (1921), and Yoruba tradition. Word letters: Noto Serif (SIL Open Font License). The storyteller is a computer voice.",
+ "names": {
+  "Twi": "/tʃwˈiː/",
+  "Anansi": "/ənˈænsi/",
+  "Kweku Tsin": "/kwˈeɪkuː tʃˈɪn/",
+  "Kweku": "/kwˈeɪkuː/",
+  "Oranyan": "/ɔːɹɑːnjˈɑːn/",
+  "Obatala": "/ɔːbɑːtəlˈɑː/",
+  "Oshumare": "/ɔːʃuːmˈɑːɹeɪ/",
+  "Shango": "/ʃˈɑːŋɡəʊ/",
+  "Oshun": "/ˈɔːʃuːn/",
+  "Ogun": "/ˈəʊɡuːn/",
+  "Títí": "/tˈiːtiː/",
+  "Adé": "/ɑːdˈeɪ/",
+  "Yoruba": "/jˈɒɹʊbə/",
+  "Akan": "/əkˈɑːn/",
+  "Ifẹ̀": "/ˈiːfeɪ/"
+ },
+ "search": "Nine playable 3D story games for young children, from Akan and Yoruba tradition in Ghana and Nigeria. A storyteller reads while the child taps, drags and drums. Each story teaches five or six Twi or Yoruba words, with notes for grown-ups.",
+ "sounds": "data/sounds-extra.json"
+}
