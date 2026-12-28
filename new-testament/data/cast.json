@@ -1,0 +1,160 @@
+{
+"folk1": {
+"body": "b_robe",
+"parts": [
+"h_curl",
+"d_short"
+],
+"skin": "#dba47a",
+"hair": "#2f1e15",
+"robe": "#d9a441",
+"mantle": "#8a5a2b",
+"cloth": "#f3c9a5",
+"trim": "#a8482f",
+"sash": "#f0d9a0"
+},
+"folk2": {
+"body": "b_robe",
+"parts": [
+"c_veil"
+],
+"skin": "#c98d62",
+"hair": "#1d1411",
+"robe": "#d98aa0",
+"mantle": "#8a5a3a",
+"cloth": "#e7dcf5",
+"trim": "#665199",
+"sash": "#f0d9a0"
+},
+"folk3": {
+"body": "b_tunic",
+"parts": [
+"h_short"
+],
+"skin": "#e4b48c",
+"hair": "#4a2f1e",
+"robe": "#7fa35a",
+"mantle": "#8a5a3a",
+"cloth": "#f6e3a8",
+"trim": "#4d7040",
+"sash": "#f0d9a0"
+},
+"folk4": {
+"body": "b_robe",
+"parts": [
+"c_scarf",
+"d_short",
+"o_mantle"
+],
+"skin": "#b97a4e",
+"hair": "#2f1e15",
+"robe": "#c96f4a",
+"mantle": "#7c3f35",
+"cloth": "#efe0bd",
+"trim": "#f0d9a0",
+"sash": "#f0d9a0"
+},
+"folk5": {
+"body": "b_robe",
+"parts": [
+"h_long"
+],
+"skin": "#a8683f",
+"hair": "#1d1411",
+"robe": "#5fb0a5",
+"mantle": "#8a5a3a",
+"cloth": "#f3c9a5",
+"trim": "#a8482f",
+"sash": "#f0d9a0"
+},
+"folk6": {
+"body": "b_robe",
+"parts": [
+"c_turban",
+"d_long"
+],
+"skin": "#dba47a",
+"hair": "#d9d4cc",
+"robe": "#6d8fb3",
+"mantle": "#46688f",
+"cloth": "#e7dcf5",
+"trim": "#665199",
+"sash": "#f0d9a0"
+},
+"folk7": {
+"body": "b_robe",
+"parts": [
+"c_veil"
+],
+"skin": "#c98d62",
+"hair": "#2f1e15",
+"robe": "#9a86c4",
+"mantle": "#8a5a3a",
+"cloth": "#f6e3a8",
+"trim": "#4d7040",
+"sash": "#f0d9a0"
+},
+"folk8": {
+"body": "b_tunic",
+"parts": [
+"h_curl",
+"d_short"
+],
+"skin": "#e4b48c",
+"hair": "#1d1411",
+"robe": "#cf9a5a",
+"mantle": "#8a5a3a",
+"cloth": "#efe0bd",
+"trim": "#f0d9a0",
+"sash": "#f0d9a0"
+},
+"kid1": {
+"body": "b_tunic",
+"parts": [
+"h_curl"
+],
+"skin": "#c98d62",
+"hair": "#2f1e15",
+"robe": "#e0a63a",
+"trim": "#fff1cf",
+"sash": "#fff1cf",
+"s": 0.68
+},
+"kid2": {
+"body": "b_robe",
+"parts": [
+"h_long"
+],
+"skin": "#e4b48c",
+"hair": "#1d1411",
+"robe": "#d96f8f",
+"trim": "#fff1cf",
+"sash": "#fff1cf",
+"s": 0.68
+},
+"kid3": {
+"body": "b_tunic",
+"parts": [
+"h_short"
+],
+"skin": "#b97a4e",
+"hair": "#4a2f1e",
+"robe": "#5a9fd0",
+"trim": "#fff1cf",
+"sash": "#fff1cf",
+"s": 0.68
+},
+"kid4": {
+"body": "b_robe",
+"parts": [
+"h_long",
+"c_flowers"
+],
+"skin": "#a8683f",
+"hair": "#2f1e15",
+"robe": "#8a7fd0",
+"trim": "#fff1cf",
+"sash": "#fff1cf",
+"s": 0.68
+}
+}

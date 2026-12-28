@@ -1,0 +1,1 @@
+export default { 2: { hit(w, i, t) { w.puff(t, 'fire', 14); } }, 3: { hit(w, i, t) { [[-.5, .3], [.5, -.2], [.1, .6]].forEach(([a, b], k) => w.after(.15 * k, () => { const g = w.add({ m: 'tuft', at: [t.o.at[0] + a, t.o.at[1] + b], s: .1 }); g.size(1.3, .5); })); }, done(w) { w.get('deer').go(3.4, 1.2, 3).hop(4); }, pause: 1.6 } };

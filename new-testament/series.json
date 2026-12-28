@@ -1,0 +1,351 @@
+{
+ "id": "new-testament",
+ "title": "New Testament Stories",
+ "language": "Greek",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2",
+  "img/native2.woff2"
+ ],
+ "groups": [
+  {
+   "name": "The life of Jesus"
+  },
+  {
+   "name": "The first friends of Jesus: Acts"
+  },
+  {
+   "name": "Letters to friends, and the last book"
+  }
+ ],
+ "stories": [
+  {
+   "id": "gabriel",
+   "title": "The Angel's Good News",
+   "source": "Luke 1:26-56",
+   "group": "The life of Jesus",
+   "cover": 2
+  },
+  {
+   "id": "bethlehem",
+   "title": "Born in Bethlehem",
+   "source": "Luke 2:1-20",
+   "group": "The life of Jesus",
+   "cover": 5
+  },
+  {
+   "id": "star",
+   "title": "Follow the Star",
+   "source": "Matthew 2:1-12",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "templeboy",
+   "title": "The Boy in the Temple",
+   "source": "Luke 2:41-52",
+   "group": "The life of Jesus",
+   "cover": 2
+  },
+  {
+   "id": "jordan",
+   "title": "At the River Jordan",
+   "source": "Mark 1:1-11; Matthew 3:1-17",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "nets",
+   "title": "Nets Full of Fish",
+   "source": "Luke 5:1-11",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "cana",
+   "title": "The Wedding at Cana",
+   "source": "John 2:1-11",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "roof",
+   "title": "Four Friends and a Roof",
+   "source": "Mark 2:1-12",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "mountain",
+   "title": "The Mountain Talk",
+   "source": "Matthew 5-7",
+   "group": "The life of Jesus",
+   "cover": 2
+  },
+  {
+   "id": "sower",
+   "title": "The Sower's Seeds",
+   "source": "Mark 4:1-20",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "storm",
+   "title": "Quiet, Sea!",
+   "source": "Mark 4:35-41",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "talitha",
+   "title": "Little Girl, Get Up",
+   "source": "Mark 5:21-43",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "loaves",
+   "title": "Five Loaves, Two Fish",
+   "source": "John 6:1-21",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "samaritan",
+   "title": "The Good Neighbor",
+   "source": "Luke 10:25-37",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "lostfound",
+   "title": "Lost and Found",
+   "source": "Luke 15:1-10",
+   "group": "The life of Jesus",
+   "cover": 1
+  },
+  {
+   "id": "lostson",
+   "title": "The Father Who Ran",
+   "source": "Luke 15:11-32",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "lazarus",
+   "title": "Lazarus, Come Out",
+   "source": "Luke 10:38-42; John 11:1-44",
+   "group": "The life of Jesus",
+   "cover": 5
+  },
+  {
+   "id": "children",
+   "title": "Let the Children Come",
+   "source": "Mark 10:13-16; Mark 12:41-44",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "jericho",
+   "title": "Two Friends in Jericho",
+   "source": "Luke 18:35-19:10",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "palms",
+   "title": "Palm Branch Parade",
+   "source": "Matthew 21:1-11; John 12:12-15",
+   "group": "The life of Jesus",
+   "cover": 3
+  },
+  {
+   "id": "supper",
+   "title": "The Supper Upstairs",
+   "source": "Luke 22:7-20; John 13:1-35",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "garden",
+   "title": "The Garden Morning",
+   "source": "Luke 23:44-24:12; John 19:38-20:18",
+   "group": "The life of Jesus",
+   "cover": 5
+  },
+  {
+   "id": "emmaus",
+   "title": "The Road to Emmaus",
+   "source": "Luke 24:13-35",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "breakfast",
+   "title": "Breakfast on the Beach",
+   "source": "John 21:1-19",
+   "group": "The life of Jesus",
+   "cover": 4
+  },
+  {
+   "id": "pentecost",
+   "title": "Wind and Fire",
+   "source": "Acts 1:6-11; 2:1-42",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 3
+  },
+  {
+   "id": "gate",
+   "title": "The Beautiful Gate",
+   "source": "Acts 3:1-10",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 4
+  },
+  {
+   "id": "chariot",
+   "title": "Philip and the Chariot",
+   "source": "Acts 8:26-40",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 2
+  },
+  {
+   "id": "damascus",
+   "title": "A Light on the Road",
+   "source": "Acts 9:1-25",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 2
+  },
+  {
+   "id": "tabitha",
+   "title": "Tabitha's Sewing Room",
+   "source": "Acts 9:36-43",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 3
+  },
+  {
+   "id": "angelgate",
+   "title": "Peter and the Angel",
+   "source": "Acts 12:1-17",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 2
+  },
+  {
+   "id": "songs",
+   "title": "Songs in the Night",
+   "source": "Acts 16:11-40",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 3
+  },
+  {
+   "id": "shipwreck",
+   "title": "The Ship and the Island",
+   "source": "Acts 27-28",
+   "group": "The first friends of Jesus: Acts",
+   "cover": 3
+  },
+  {
+   "id": "phoebe",
+   "title": "Phoebe's Delivery",
+   "source": "Romans 12; 16",
+   "group": "Letters to friends, and the last book",
+   "cover": 1
+  },
+  {
+   "id": "body",
+   "title": "One Body, Many Parts",
+   "source": "1 Corinthians 12-13; 2 Corinthians 4:7",
+   "group": "Letters to friends, and the last book",
+   "cover": 1
+  },
+  {
+   "id": "fruit",
+   "title": "The Fruit Tree",
+   "source": "Galatians 5:22-23",
+   "group": "Letters to friends, and the last book",
+   "cover": 2
+  },
+  {
+   "id": "armor",
+   "title": "Dress-Up Armor",
+   "source": "Ephesians 6:10-18",
+   "group": "Letters to friends, and the last book",
+   "cover": 4
+  },
+  {
+   "id": "lockedroom",
+   "title": "Letters from a Locked Room",
+   "source": "Philippians; Colossians",
+   "group": "Letters to friends, and the last book",
+   "cover": 2
+  },
+  {
+   "id": "timothy",
+   "title": "Timothy's Scrolls",
+   "source": "1-2 Thessalonians; 1-2 Timothy; Titus",
+   "group": "Letters to friends, and the last book",
+   "cover": 3
+  },
+  {
+   "id": "onesimus",
+   "title": "Welcome Him Like Me",
+   "source": "Philemon",
+   "group": "Letters to friends, and the last book",
+   "cover": 4
+  },
+  {
+   "id": "race",
+   "title": "The Great Race",
+   "source": "Hebrews 11-12",
+   "group": "Letters to friends, and the last book",
+   "cover": 2
+  },
+  {
+   "id": "rudder",
+   "title": "The Little Rudder",
+   "source": "James 1-3",
+   "group": "Letters to friends, and the last book",
+   "cover": 4
+  },
+  {
+   "id": "stones",
+   "title": "Living Stones",
+   "source": "1 Peter 2; 2 Peter 1",
+   "group": "Letters to friends, and the last book",
+   "cover": 1
+  },
+  {
+   "id": "love",
+   "title": "Love One Another",
+   "source": "1-3 John; Jude",
+   "group": "Letters to friends, and the last book",
+   "cover": 2
+  },
+  {
+   "id": "newcity",
+   "title": "The Shining City",
+   "source": "Revelation 21-22",
+   "group": "Letters to friends, and the last book",
+   "cover": 1
+  }
+ ],
+ "credits": "English verses: World English Bible (public domain). Greek: Robinson-Pierpont Byzantine text (CC0). Horse trotting: OpenGameArt; cow and pig: ESC-50 (CC0).",
+ "look": {
+  "bg": "#2b5a86",
+  "accent": "#f0b63c"
+ },
+ "music": {
+  "scale": [
+   0,
+   2,
+   4,
+   7,
+   9
+  ],
+  "on": true
+ },
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

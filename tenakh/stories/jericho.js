@@ -1,0 +1,2 @@
+// The walls shake while the child shouts, then sink away. Rahab's tower stays.
+export default { 4: { start(w) { this.i = 0; }, prog(w, p) { if (Math.floor(p * 9) !== this.i) { this.i = Math.floor(p * 9); ['w1', 'w2', 'w3'].forEach(k => w.get(k).shake()); w.puff(w.get(['w1', 'w2', 'w3'][this.i % 3]), 'dust', 8); } }, done(w) { ['w1', 'w2', 'w3'].forEach((k, i) => w.after(i * .35, () => { const t = w.get(k); w.puff(t, 'dust', 30); t.shake(); t.rise(-4.2, 1.5); })); }, pause: 2.4 } };

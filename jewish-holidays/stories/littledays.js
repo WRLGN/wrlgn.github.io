@@ -1,0 +1,1 @@
+export default { 3: { start(w) { const lit = w.add({ m: "star", at: [0, 0], hide: true }).mesh.material; for (const i of ["moon"]) { const m = w.get(i).mesh; m.material = lit; m.position.z = .5; } } } };

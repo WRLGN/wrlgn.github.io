@@ -1,0 +1,1 @@
+export default { 2: { done(w) { ['a', 'b', 'c'].forEach(k => w.get(k).pose('hail')); } }, 3: { done(w) { ['a', 'b', 'c', 'd'].forEach(k => w.get(k)?.hop(2)); w.beam(0, .7, '#bfe4ff', 4.2, 12); }, pause: 1.6 } };

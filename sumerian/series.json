@@ -1,0 +1,199 @@
+{
+ "id": "sumerian",
+ "title": "Stories from Sumer",
+ "language": "Sumerian",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "groups": [
+  {
+   "name": "When the World Was New"
+  },
+  {
+   "name": "Gods on the Move"
+  },
+  {
+   "name": "Kings and Heroes"
+  },
+  {
+   "name": "Home and City"
+  }
+ ],
+ "stories": [
+  {
+   "id": "clay-people",
+   "title": "The Clay People",
+   "source": "Enki and Ninmah",
+   "group": "When the World Was New",
+   "cover": 2
+  },
+  {
+   "id": "enki-boat",
+   "title": "Enki's Busy Boat",
+   "source": "Enki and the World Order",
+   "group": "When the World Was New",
+   "cover": 1
+  },
+  {
+   "id": "fox-help",
+   "title": "The Fox Who Fetched Help",
+   "source": "Enki and Ninhursaga",
+   "group": "When the World Was New",
+   "cover": 3
+  },
+  {
+   "id": "sheep-grain",
+   "title": "Sheep and Grain",
+   "source": "The Debate between Sheep and Grain",
+   "group": "When the World Was New",
+   "cover": 2
+  },
+  {
+   "id": "big-boat",
+   "title": "The Big Reed Boat",
+   "source": "The Sumerian Flood Story",
+   "group": "When the World Was New",
+   "cover": 3
+  },
+  {
+   "id": "moon-boat",
+   "title": "The Moon's Boat",
+   "source": "Nanna-Suen's Journey to Nibru",
+   "group": "Gods on the Move",
+   "cover": 4
+  },
+  {
+   "id": "sky-boat",
+   "title": "Inana's Sky Boat",
+   "source": "Inana and Enki",
+   "group": "Gods on the Move",
+   "cover": 3
+  },
+  {
+   "id": "seven-gates",
+   "title": "The Seven Gates",
+   "source": "Inana's Descent to the Nether World",
+   "group": "Gods on the Move",
+   "cover": 2
+  },
+  {
+   "id": "stone-mountain",
+   "title": "Ninurta and the Mountain of Stones",
+   "source": "The Exploits of Ninurta",
+   "group": "Gods on the Move",
+   "cover": 3
+  },
+  {
+   "id": "turtle",
+   "title": "The Hero and the Turtle",
+   "source": "Ninurta and the Turtle",
+   "group": "Gods on the Move",
+   "cover": 3
+  },
+  {
+   "id": "messenger",
+   "title": "The Message That Was Too Long",
+   "source": "Enmerkar and the Lord of Aratta",
+   "group": "Kings and Heroes",
+   "cover": 4
+  },
+  {
+   "id": "mountain-cave",
+   "title": "Lugalbanda in the Mountain Cave",
+   "source": "Lugalbanda in the Mountain Cave",
+   "group": "Kings and Heroes",
+   "cover": 2
+  },
+  {
+   "id": "thunderbird",
+   "title": "The Thunderbird's Baby",
+   "source": "Lugalbanda and the Anzud Bird",
+   "group": "Kings and Heroes",
+   "cover": 2
+  },
+  {
+   "id": "willow",
+   "title": "Inana's Tree",
+   "source": "Gilgamesh, Enkidu and the Nether World",
+   "group": "Kings and Heroes",
+   "cover": 3
+  },
+  {
+   "id": "cedar-forest",
+   "title": "Gilgamesh and the Cedar Forest",
+   "source": "Gilgamesh and Huwawa, version A",
+   "group": "Kings and Heroes",
+   "cover": 4
+  },
+  {
+   "id": "dream-house",
+   "title": "Gudea's Dream",
+   "source": "The Building of Ningirsu's Temple",
+   "group": "Home and City",
+   "cover": 4
+  },
+  {
+   "id": "kind-nanshe",
+   "title": "Nanshe Who Knows Everyone",
+   "source": "A Hymn to Nanshe",
+   "group": "Home and City",
+   "cover": 1
+  },
+  {
+   "id": "fish-house",
+   "title": "A House for My Fish",
+   "source": "The Home of the Fish",
+   "group": "Home and City",
+   "cover": 2
+  }
+ ],
+ "names": {
+  "Anzud": "/ˈænzuːd/",
+  "Aratta": "/əɹˈætə/",
+  "Asag": "/ˈæsæɡ/",
+  "Dilmun": "/dˈɪlmuːn/",
+  "Enki": "/ˈɛnkiː/",
+  "Enkidu": "/ˈɛnkɪduː/",
+  "Enlil": "/ˈɛnlɪl/",
+  "Enmerkar": "/ˈɛnmɜːkɑː/",
+  "Ereshkigal": "/ɛɹˈɛʃkɪɡɑːl/",
+  "Gilgamesh": "/ɡˈɪlɡəmɛʃ/",
+  "Gudea": "/ɡuːdˈeɪə/",
+  "Huwawa": "/huːwˈɑːwə/",
+  "Inana": "/ɪnˈɑːnə/",
+  "Lugalbanda": "/lˌuːɡɑːlbˈændə/",
+  "Namma": "/nˈæmə/",
+  "Nanna": "/nˈɑːnə/",
+  "Nanshe": "/nˈɑːnʃeɪ/",
+  "Nibru": "/nˈiːbɹuː/",
+  "Ningirsu": "/nɪnɡˈɪəsuː/",
+  "Ninhursag": "/nɪnhˈɜːsæɡ/",
+  "Ninhursaga": "/nɪnhˈɜːsæɡə/",
+  "Ninmah": "/nˈɪnmɑː/",
+  "Ninshubur": "/nɪnʃˈuːbʊə/",
+  "Ninti": "/nˈɪntiː/",
+  "Ninurta": "/nɪnˈɜːtə/",
+  "Nisaba": "/nˈiːsəbə/",
+  "Utu": "/ˈuːtuː/",
+  "Ziudsura": "/zˌiːuːdsˈuːɹə/",
+  "Suen": "/sˈuːɛn/",
+  "Unug": "/ˈuːnuːɡ/",
+  "Lagash": "/lˈɑːɡæʃ/",
+  "Umul": "/ˈuːmuːl/",
+  "Dumuzid": "/dˈuːmuːzɪd/",
+  "Eninnu": "/ɛnˈɪnuː/",
+  "Ninmena": "/nɪnmˈeɪnə/"
+ },
+ "search": "Stories from Sumer: 18 short 3D story games for young children, retelling Sumerian myths and legends such as the flood boat, Inana and the seven gates, Lugalbanda and Gilgamesh. A storyteller reads aloud while the child taps, drags, steers and builds, and each part teaches a Sumerian word with its cuneiform sign.",
+ "look": {
+  "bg": "#1f3f78",
+  "accent": "#f2b84b"
+ },
+ "music": {
+  "on": true
+ },
+ "models": [
+  "data/extra.json"
+ ]
+}

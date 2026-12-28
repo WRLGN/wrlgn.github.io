@@ -1,0 +1,1 @@
+export default { 3:{done(w){w.after(.3,()=>{[-1.5,.33,2.17,4].forEach((x,i)=>{const q=w.add({who:'folk'+(i+1),at:[x,.2],pose:'wave',s:.8});q.pop&&q.pop()})})}},2:{done(w){const n=w.get('enki');if(n){n.b.rotation.z=0;n.sleep(false);n.pose('wave')}}} };

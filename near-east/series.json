@@ -1,0 +1,104 @@
+{
+ "id": "near-east",
+ "title": "Clay Tablets and Thunder",
+ "language": "the old language",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Babylon"
+  },
+  {
+   "name": "Ugarit"
+  },
+  {
+   "name": "The Hittites"
+  }
+ ],
+ "stories": [
+  {
+   "id": "marduk",
+   "title": "Marduk Sets the Stars",
+   "source": "The Babylonian Epic of Creation, tablets 4 to 6",
+   "group": "Babylon",
+   "cover": 5
+  },
+  {
+   "id": "stolen-tablet",
+   "title": "Who Took the Tablet?",
+   "source": "The Legend of Zu",
+   "group": "Babylon",
+   "cover": 1
+  },
+  {
+   "id": "etana",
+   "title": "The Eagle Ride",
+   "source": "The Legend of Etana",
+   "group": "Babylon",
+   "cover": 4
+  },
+  {
+   "id": "adapa",
+   "title": "The Boy Who Stopped the Wind",
+   "source": "The Story of Adapa and the South Wind",
+   "group": "Babylon",
+   "cover": 5
+  },
+  {
+   "id": "baal-house",
+   "title": "A House With a Window",
+   "source": "The Baal tablets from Ugarit",
+   "group": "Ugarit",
+   "cover": 5
+  },
+  {
+   "id": "lamp-of-gods",
+   "title": "The Sun Goes Looking",
+   "source": "The Baal tablets from Ugarit",
+   "group": "Ugarit",
+   "cover": 5
+  },
+  {
+   "id": "clay-healer",
+   "title": "Who Can Help King Kirta?",
+   "source": "The Kirta tablets from Ugarit",
+   "group": "Ugarit",
+   "cover": 5
+  },
+  {
+   "id": "bee",
+   "title": "The Bee Who Found the Sleeping God",
+   "source": "The Telipinu tablets of the Hittites",
+   "group": "The Hittites",
+   "cover": 5
+  },
+  {
+   "id": "stormy-feast",
+   "title": "The Dragon's Dinner",
+   "source": "The Illuyanka tablets of the Hittites",
+   "group": "The Hittites",
+   "cover": 4
+  },
+  {
+   "id": "moon-fell",
+   "title": "The Night the Moon Fell Down",
+   "source": "The Moon That Fell from Heaven, Hattic and Hittite tablets",
+   "group": "The Hittites",
+   "cover": 2
+  }
+ ],
+ "look": {
+  "bg": "#5a2f3f",
+  "accent": "#f2ad4b"
+ },
+ "music": {
+  "on": true
+ },
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

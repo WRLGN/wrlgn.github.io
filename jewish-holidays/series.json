@@ -1,0 +1,151 @@
+{
+ "id": "jewish-holidays",
+ "title": "The Jewish Holidays",
+ "subtitle": "What we do, and the blessings we say",
+ "search": "Storybook games for young children about the Jewish holidays: Shabbat, Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah, Purim, Passover, Shavuot and more. Each 3D story has small things to do, such as lighting candles, baking challah or filling the seder plate, and shows the blessings in Hebrew, sounded out and in English. A bookshelf of 15 games with a storyteller, and an easier setting for toddlers.",
+ "language": "Hebrew",
+ "dir": "rtl",
+ "groups": [
+  {
+   "name": "Every week and month"
+  },
+  {
+   "name": "Fall"
+  },
+  {
+   "name": "Winter"
+  },
+  {
+   "name": "Spring"
+  },
+  {
+   "name": "Summer"
+  }
+ ],
+ "stories": [
+  {
+   "id": "shabbat",
+   "title": "Shabbat Is Coming",
+   "source": "Friday night at home",
+   "group": "Every week and month",
+   "cover": 4
+  },
+  {
+   "id": "havdalah",
+   "title": "Goodbye, Shabbat",
+   "source": "Saturday night at home",
+   "group": "Every week and month",
+   "cover": 4
+  },
+  {
+   "id": "newmoon",
+   "title": "Hello, New Moon",
+   "source": "Rosh Chodesh, the start of each month",
+   "group": "Every week and month",
+   "cover": 1
+  },
+  {
+   "id": "roshhashanah",
+   "title": "Happy Birthday, World",
+   "source": "Rosh Hashanah, the first days of Tishrei",
+   "group": "Fall",
+   "cover": 3
+  },
+  {
+   "id": "yomkippur",
+   "title": "The Quiet Day",
+   "source": "Yom Kippur, the tenth of Tishrei",
+   "group": "Fall",
+   "cover": 2
+  },
+  {
+   "id": "sukkot",
+   "title": "The Little House of Leaves",
+   "source": "Sukkot, seven days from the fifteenth of Tishrei",
+   "group": "Fall",
+   "cover": 2
+  },
+  {
+   "id": "simchattorah",
+   "title": "Dance with the Torah",
+   "source": "Shemini Atzeret and Simchat Torah, right after Sukkot",
+   "group": "Fall",
+   "cover": 3
+  },
+  {
+   "id": "hanukkah",
+   "title": "Eight Nights of Light",
+   "source": "Hanukkah, eight nights from the twenty-fifth of Kislev",
+   "group": "Winter",
+   "cover": 5
+  },
+  {
+   "id": "tubishvat",
+   "title": "Happy Birthday, Trees",
+   "source": "Tu BiShvat, the fifteenth of Shevat",
+   "group": "Winter",
+   "cover": 1
+  },
+  {
+   "id": "purim",
+   "title": "The Noisiest Day",
+   "source": "Purim, the fourteenth of Adar",
+   "group": "Spring",
+   "cover": 2
+  },
+  {
+   "id": "passover",
+   "title": "The Night of Questions",
+   "source": "Passover, Pesach, from the fifteenth of Nisan",
+   "group": "Spring",
+   "cover": 4
+  },
+  {
+   "id": "lagbaomer",
+   "title": "The Bonfire Day",
+   "source": "The counting of the Omer, and its thirty-third day",
+   "group": "Spring",
+   "cover": 3
+  },
+  {
+   "id": "shavuot",
+   "title": "Flowers on the Mountain",
+   "source": "Shavuot, the sixth of Sivan",
+   "group": "Spring",
+   "cover": 2
+  },
+  {
+   "id": "tishabav",
+   "title": "The Day We Remember",
+   "source": "Tisha B'Av, the ninth of Av",
+   "group": "Summer",
+   "cover": 3
+  },
+  {
+   "id": "littledays",
+   "title": "Little Days, Big Joy",
+   "source": "Smaller days around the Jewish year",
+   "group": "Summer",
+   "cover": 1
+  }
+ ],
+ "look": {
+  "bg": "#27478c",
+  "accent": "#f2b632"
+ },
+ "music": {
+  "scale": [
+   "freygish",
+   "minor",
+   "major"
+  ],
+  "on": true
+ },
+ "switches": {},
+ "font": [
+  "img/native0.woff2"
+ ],
+ "models": [
+  "data/extra.json"
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "quran",
+ "title": "Thirty Lamps: Stories from the Quran",
+ "language": "Arabic",
+ "dir": "rtl",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Parts 1 to 10"
+  },
+  {
+   "name": "Parts 11 to 20"
+  },
+  {
+   "name": "Parts 21 to 30"
+  }
+ ],
+ "stories": [
+  {
+   "id": "names",
+   "title": "The Names of Things",
+   "source": "Quran 2:30-33",
+   "group": "Parts 1 to 10",
+   "cover": 4
+  },
+  {
+   "id": "ramadan",
+   "title": "The Ramadan Moon",
+   "source": "Quran 2:183-189",
+   "group": "Parts 1 to 10",
+   "cover": 4
+  },
+  {
+   "id": "seven-ears",
+   "title": "Seven Ears of Grain",
+   "source": "Quran 2:261",
+   "group": "Parts 1 to 10",
+   "cover": 3
+  },
+  {
+   "id": "first-house",
+   "title": "The First House",
+   "source": "Quran 3:96; 2:125-127; 14:37",
+   "group": "Parts 1 to 10",
+   "cover": 4
+  },
+  {
+   "id": "neighbors",
+   "title": "Good Neighbors",
+   "source": "Quran 4:36; 4:86",
+   "group": "Parts 1 to 10",
+   "cover": 3
+  },
+  {
+   "id": "one-life",
+   "title": "One Life",
+   "source": "Quran 5:32",
+   "group": "Parts 1 to 10",
+   "cover": 2
+  },
+  {
+   "id": "star-moon-sun",
+   "title": "The Star, the Moon and the Sun",
+   "source": "Quran 6:75-79",
+   "group": "Parts 1 to 10",
+   "cover": 4
+  },
+  {
+   "id": "camel-turn",
+   "title": "The Camel's Turn",
+   "source": "Quran 7:73-74; 26:155-156",
+   "group": "Parts 1 to 10",
+   "cover": 3
+  },
+  {
+   "id": "twelve-springs",
+   "title": "Twelve Springs",
+   "source": "Quran 7:160; 2:60",
+   "group": "Parts 1 to 10",
+   "cover": 2
+  },
+  {
+   "id": "quiet-cave",
+   "title": "The Quiet Cave",
+   "source": "Quran 9:40",
+   "group": "Parts 1 to 10",
+   "cover": 1
+  },
+  {
+   "id": "through-the-sea",
+   "title": "Through the Sea",
+   "source": "Quran 10:90; 20:77; 26:61-66",
+   "group": "Parts 11 to 20",
+   "cover": 2
+  },
+  {
+   "id": "waves",
+   "title": "Waves Like Mountains",
+   "source": "Quran 11:36-48; 54:13",
+   "group": "Parts 11 to 20",
+   "cover": 3
+  },
+  {
+   "id": "yusuf",
+   "title": "Yusuf and the Seven Storehouses",
+   "source": "Quran 12:4-100",
+   "group": "Parts 11 to 20",
+   "cover": 3
+  },
+  {
+   "id": "bee",
+   "title": "The Bee's Good Road",
+   "source": "Quran 16:68-69",
+   "group": "Parts 11 to 20",
+   "cover": 2
+  },
+  {
+   "id": "sleepers",
+   "title": "The Long Sleep",
+   "source": "Quran 18:9-26",
+   "group": "Parts 11 to 20",
+   "cover": 2
+  },
+  {
+   "id": "palm",
+   "title": "The Palm Tree and the Stream",
+   "source": "Quran 19:16-26",
+   "group": "Parts 11 to 20",
+   "cover": 3
+  },
+  {
+   "id": "water",
+   "title": "Every Living Thing",
+   "source": "Quran 21:30-33",
+   "group": "Parts 11 to 20",
+   "cover": 3
+  },
+  {
+   "id": "lamp",
+   "title": "Light Upon Light",
+   "source": "Quran 24:35",
+   "group": "Parts 11 to 20",
+   "cover": 3
+  },
+  {
+   "id": "ant-hoopoe",
+   "title": "The Ant and the Hoopoe",
+   "source": "Quran 27:15-44",
+   "group": "Parts 11 to 20",
+   "cover": 2
+  },
+  {
+   "id": "basket",
+   "title": "The Basket on the River",
+   "source": "Quran 28:7-13; 20:38-40",
+   "group": "Parts 11 to 20",
+   "cover": 2
+  },
+  {
+   "id": "mustard-seed",
+   "title": "The Mustard Seed",
+   "source": "Quran 31:12-19",
+   "group": "Parts 21 to 30",
+   "cover": 4
+  },
+  {
+   "id": "singing-mountains",
+   "title": "The Singing Mountains",
+   "source": "Quran 34:10-11; 38:18-19",
+   "group": "Parts 21 to 30",
+   "cover": 2
+  },
+  {
+   "id": "great-fish",
+   "title": "The Great Fish",
+   "source": "Quran 37:139-148; 21:87-88",
+   "group": "Parts 21 to 30",
+   "cover": 1
+  },
+  {
+   "id": "kinder-answer",
+   "title": "The Kinder Answer",
+   "source": "Quran 41:34",
+   "group": "Parts 21 to 30",
+   "cover": 4
+  },
+  {
+   "id": "ready-to-ride",
+   "title": "Ready to Ride",
+   "source": "Quran 43:12-14",
+   "group": "Parts 21 to 30",
+   "cover": 2
+  },
+  {
+   "id": "know-each-other",
+   "title": "Hello, World",
+   "source": "Quran 49:13",
+   "group": "Parts 21 to 30",
+   "cover": 4
+  },
+  {
+   "id": "two-seas",
+   "title": "Where Two Seas Meet",
+   "source": "Quran 55:19-22",
+   "group": "Parts 21 to 30",
+   "cover": 4
+  },
+  {
+   "id": "friday",
+   "title": "Friday Morning",
+   "source": "Quran 62:9-10",
+   "group": "Parts 21 to 30",
+   "cover": 4
+  },
+  {
+   "id": "garden",
+   "title": "The Garden That Wouldn't Share",
+   "source": "Quran 68:17-32",
+   "group": "Parts 21 to 30",
+   "cover": 1
+  },
+  {
+   "id": "read",
+   "title": "Read!",
+   "source": "Quran 96:1-5; 97:1-5",
+   "group": "Parts 21 to 30",
+   "cover": 4
+  }
+ ],
+ "credits": "English verses: Marmaduke Pickthall, The Meaning of the Glorious Koran, 1930. Arabic letters: Amiri (SIL Open Font License).",
+ "look": {
+  "bg": "#143a4a",
+  "accent": "#f0c05a"
+ },
+ "music": {
+  "on": false
+ },
+ "switches": {
+  "nomusic": true,
+  "noinstruments": true,
+  "quietverse": true,
+  "lantern": true
+ },
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

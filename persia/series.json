@@ -1,0 +1,112 @@
+{
+ "id": "persia",
+ "title": "Fire, Rain and the Rooster",
+ "subtitle": "Zoroastrian stories, and one from a faith of long ago",
+ "language": "story",
+ "dir": "rtl",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2",
+  "img/native2.woff2"
+ ],
+ "groups": [
+  {
+   "name": "The Avesta"
+  },
+  {
+   "name": "The Teacher Zoroaster"
+  },
+  {
+   "name": "Heroes and New Year"
+  },
+  {
+   "name": "A Faith of Long Ago"
+  }
+ ],
+ "stories": [
+  {
+   "id": "wide-earth",
+   "title": "The World Grows Wider",
+   "source": "Vendidad 2:1-19",
+   "group": "The Avesta",
+   "cover": 1
+  },
+  {
+   "id": "winter-shelter",
+   "title": "Yima's Winter Shelter",
+   "source": "Vendidad 2:22-43",
+   "group": "The Avesta",
+   "cover": 2
+  },
+  {
+   "id": "rooster",
+   "title": "The Rooster and the Dawn",
+   "source": "Vendidad 18:14-29",
+   "group": "The Avesta",
+   "cover": 2
+  },
+  {
+   "id": "star-horse",
+   "title": "The Star Who Became a White Horse",
+   "source": "Yasht 8:13-33; Bundahish 7",
+   "group": "The Avesta",
+   "cover": 4
+  },
+  {
+   "id": "laughing-baby",
+   "title": "The Baby Who Laughed",
+   "source": "Dinkard 7:3",
+   "group": "The Teacher Zoroaster",
+   "cover": 2
+  },
+  {
+   "id": "black-horse",
+   "title": "The King's Black Horse",
+   "source": "Zartusht-nama, as told by E. W. West; Dinkard 7.4.70",
+   "group": "The Teacher Zoroaster",
+   "cover": 3
+  },
+  {
+   "id": "stone-spark",
+   "title": "The Spark in the Stone",
+   "source": "The Shahnameh, Hushang",
+   "group": "Heroes and New Year",
+   "cover": 5
+  },
+  {
+   "id": "simurgh",
+   "title": "The Baby in the Bird's Nest",
+   "source": "The Shahnameh, Zal and the Simurgh",
+   "group": "Heroes and New Year",
+   "cover": 5
+  },
+  {
+   "id": "new-day",
+   "title": "The New Day Table",
+   "source": "A living custom",
+   "group": "Heroes and New Year",
+   "cover": 5
+  },
+  {
+   "id": "pearl",
+   "title": "The Pearl and the Robe of Light",
+   "source": "The Hymn of the Soul, from the Acts of Thomas",
+   "group": "A Faith of Long Ago",
+   "cover": 6
+  }
+ ],
+ "look": {
+  "bg": "#5a2f5e",
+  "accent": "#ffb52e"
+ },
+ "music": {
+  "scale": "hijaz",
+  "on": true
+ },
+ "switches": [],
+ "credits": "Animal sounds: ESC-50 clips under CC0. Letters: Noto fonts, SIL Open Font License.",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

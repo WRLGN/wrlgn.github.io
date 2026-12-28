@@ -1,0 +1,61 @@
+{
+ "id": "bahai",
+ "search": "Four short touch games for young children with a spoken storyteller, retelling stories from the Bahá'í Faith: a grumpy neighbor, a garden of roses, a house with nine doors and leaves of one tree. Bright 3D toy-like scenes, a Persian word after each part, and a note for grown-ups.",
+ "title": "Stories from the Bahá'í Faith",
+ "subtitle": "Kind neighbors, rose gardens and a house with nine doors. The founders of the faith are never pictured or voiced.",
+ "language": "Persian",
+ "dir": "rtl",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "look": {
+  "bg": "#1f5f5b",
+  "bg2": "#2f7a6e",
+  "accent": "#f2b84a"
+ },
+ "music": {
+  "scale": "major",
+  "on": true
+ },
+ "switches": {
+  "quietverse": true
+ },
+ "groups": [
+  {
+   "name": "Stories from the Bahá'í Faith"
+  }
+ ],
+ "stories": [
+  {
+   "id": "bad-neighbor",
+   "title": "The Neighbor Who Said No Thank You",
+   "source": "A story from the city of Akka",
+   "group": "Stories from the Bahá'í Faith",
+   "cover": 1
+  },
+  {
+   "id": "garden",
+   "title": "The Garden of Roses",
+   "source": "The story behind the festival of Ridván",
+   "group": "Stories from the Bahá'í Faith",
+   "cover": 4
+  },
+  {
+   "id": "nine-doors",
+   "title": "A House With Nine Doors",
+   "source": "Bahá'í Houses of Worship today",
+   "group": "Stories from the Bahá'í Faith",
+   "cover": 4
+  },
+  {
+   "id": "one-tree",
+   "title": "Leaves of One Tree",
+   "source": "A saying of Bahá'u'lláh",
+   "group": "Stories from the Bahá'í Faith",
+   "cover": 1
+  }
+ ],
+ "models": [
+  "data/extra.json"
+ ]
+}

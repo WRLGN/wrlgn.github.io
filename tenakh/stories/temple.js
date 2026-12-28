@@ -1,0 +1,1 @@
+export default { 4: { start(w) { this.b = w.beam(0, -.2, '#fff0c0', 2.6, 12); this.g = 0; }, prog(w, p) { w.get('tm').glow('#ffe9b0', .3 + .8 * p); if (p > this.g) { this.g += .12; w.puff({ x: -1 + 2 * (this.g * 7 % 1), y: 1, z: .6, isVector3: true }, 'gold', 10); } }, done(w) { w.get('sol').pose('up'); }, pause: 1.6 } };

@@ -1,0 +1,339 @@
+{
+ "id": "tenakh",
+ "title": "Tales from the Tenakh",
+ "subtitle": "The stories of the Hebrew Bible, in Tenakh order. Play one, and learn its Hebrew words.",
+ "language": "Hebrew",
+ "dir": "rtl",
+ "groups": [
+  {
+   "name": "Torah",
+   "native": "תּוֹרָה"
+  },
+  {
+   "name": "Prophets",
+   "native": "נְבִיאִים"
+  },
+  {
+   "name": "Writings",
+   "native": "כְּתוּבִים"
+  }
+ ],
+ "music": {
+  "scale": [
+   "freygish",
+   "minor",
+   "major",
+   "dorian"
+  ]
+ },
+ "stories": [
+  {
+   "id": "light",
+   "title": "Let There Be",
+   "source": "Genesis 1 and 2",
+   "group": "Torah",
+   "link": "lt/index.html"
+  },
+  {
+   "id": "ark",
+   "title": "The Ark",
+   "source": "Genesis 6 to 9",
+   "group": "Torah",
+   "link": "ark/index.html"
+  },
+  {
+   "id": "babel",
+   "title": "The Tower of Babel",
+   "source": "Genesis 11:1-9",
+   "group": "Torah",
+   "cover": 2
+  },
+  {
+   "id": "abraham",
+   "title": "Abraham Counts the Stars",
+   "source": "Genesis 12, 15, 18 and 21",
+   "group": "Torah",
+   "cover": 2
+  },
+  {
+   "id": "rebekah",
+   "title": "Rebekah at the Well",
+   "source": "Genesis 24",
+   "group": "Torah",
+   "cover": 3
+  },
+  {
+   "id": "jacob",
+   "title": "Jacob's Ladder",
+   "source": "Genesis 28 and 29",
+   "group": "Torah",
+   "cover": 2
+  },
+  {
+   "id": "joseph",
+   "title": "Joseph in Egypt",
+   "source": "Genesis 37 and 41 to 46",
+   "group": "Torah",
+   "cover": 1
+  },
+  {
+   "id": "baby-moses",
+   "title": "Baby Moses",
+   "source": "Exodus 1 and 2",
+   "group": "Torah",
+   "cover": 2
+  },
+  {
+   "id": "sea",
+   "title": "Through the Sea",
+   "source": "Exodus 3 to 15",
+   "group": "Torah",
+   "cover": 4
+  },
+  {
+   "id": "sinai",
+   "title": "Bread from the Sky, Words on Stone",
+   "source": "Exodus 16, 19 and 20",
+   "group": "Torah",
+   "cover": 4
+  },
+  {
+   "id": "festivals",
+   "title": "A Year of Festivals",
+   "source": "Leviticus 23",
+   "group": "Torah",
+   "cover": 5
+  },
+  {
+   "id": "spies",
+   "title": "The Twelve Scouts",
+   "source": "Numbers 13 and 14",
+   "group": "Torah",
+   "cover": 2
+  },
+  {
+   "id": "balaam",
+   "title": "Balaam's Talking Donkey",
+   "source": "Numbers 22 to 24",
+   "group": "Torah",
+   "cover": 3
+  },
+  {
+   "id": "moses-land",
+   "title": "Moses Sees the Land",
+   "source": "Deuteronomy 6, 31 and 34",
+   "group": "Torah",
+   "cover": 4
+  },
+  {
+   "id": "jericho",
+   "title": "The Walls of Jericho",
+   "source": "Joshua 2 and 6",
+   "group": "Prophets",
+   "cover": 4
+  },
+  {
+   "id": "deborah",
+   "title": "Deborah's Palm Tree",
+   "source": "Judges 4 and 5",
+   "group": "Prophets",
+   "cover": 1
+  },
+  {
+   "id": "gideon",
+   "title": "Gideon's Little Army",
+   "source": "Judges 6 and 7",
+   "group": "Prophets",
+   "cover": 4
+  },
+  {
+   "id": "samson",
+   "title": "Samson the Strong",
+   "source": "Judges 13 to 16",
+   "group": "Prophets",
+   "cover": 2
+  },
+  {
+   "id": "samuel",
+   "title": "Samuel Hears a Voice",
+   "source": "1 Samuel 1 to 3",
+   "group": "Prophets",
+   "cover": 2
+  },
+  {
+   "id": "goliath",
+   "title": "David and Goliath",
+   "source": "1 Samuel 17",
+   "group": "Prophets",
+   "cover": 3
+  },
+  {
+   "id": "parade",
+   "title": "King David's Parade",
+   "source": "2 Samuel 5 and 6",
+   "group": "Prophets",
+   "cover": 3
+  },
+  {
+   "id": "temple",
+   "title": "Solomon's Temple",
+   "source": "1 Kings 5 to 8",
+   "group": "Prophets",
+   "cover": 4
+  },
+  {
+   "id": "elijah",
+   "title": "Elijah and the Fire",
+   "source": "1 Kings 17 and 18",
+   "group": "Prophets",
+   "cover": 4
+  },
+  {
+   "id": "whirlwind",
+   "title": "Elijah's Whirlwind",
+   "source": "2 Kings 2 and 4",
+   "group": "Prophets",
+   "cover": 3
+  },
+  {
+   "id": "naaman",
+   "title": "Naaman's Seven Dips",
+   "source": "2 Kings 5",
+   "group": "Prophets",
+   "cover": 3
+  },
+  {
+   "id": "peace",
+   "title": "The Wolf and the Lamb",
+   "source": "Isaiah 2, 11 and 35",
+   "group": "Prophets",
+   "cover": 4
+  },
+  {
+   "id": "potter",
+   "title": "The Potter's Wheel",
+   "source": "Jeremiah 18:1-6",
+   "group": "Prophets",
+   "cover": 3
+  },
+  {
+   "id": "bones",
+   "title": "The Valley of Dry Bones",
+   "source": "Ezekiel 37:1-14",
+   "group": "Prophets",
+   "cover": 4
+  },
+  {
+   "id": "jonah",
+   "title": "Jonah and the Great Fish",
+   "source": "Jonah, and one line from each of the other eleven",
+   "group": "Prophets",
+   "cover": 3
+  },
+  {
+   "id": "shepherd",
+   "title": "The Shepherd's Song",
+   "source": "Psalm 23",
+   "group": "Writings",
+   "cover": 1
+  },
+  {
+   "id": "ant",
+   "title": "The Busy Ant",
+   "source": "Proverbs 6:6-8 and 30:25",
+   "group": "Writings",
+   "cover": 2
+  },
+  {
+   "id": "job",
+   "title": "Tour of God's Wild Animals",
+   "source": "Job 1 and 2, and 38 to 42",
+   "group": "Writings",
+   "cover": 4
+  },
+  {
+   "id": "garden",
+   "title": "The Garden Wakes Up",
+   "source": "Song of Songs 2:8-15",
+   "group": "Writings",
+   "cover": 4
+  },
+  {
+   "id": "ruth",
+   "title": "Ruth and Naomi",
+   "source": "The Book of Ruth",
+   "group": "Writings",
+   "cover": 2
+  },
+  {
+   "id": "morning",
+   "title": "New Every Morning",
+   "source": "Lamentations 1 to 3",
+   "group": "Writings",
+   "cover": 4
+  },
+  {
+   "id": "time",
+   "title": "A Time for Everything",
+   "source": "Ecclesiastes 3:1-8",
+   "group": "Writings",
+   "cover": 3
+  },
+  {
+   "id": "esther",
+   "title": "Brave Queen Esther",
+   "source": "The Book of Esther",
+   "group": "Writings",
+   "cover": 2
+  },
+  {
+   "id": "furnace",
+   "title": "The Fiery Furnace",
+   "source": "Daniel 3",
+   "group": "Writings",
+   "cover": 3
+  },
+  {
+   "id": "lions",
+   "title": "The Lions' Den",
+   "source": "Daniel 6",
+   "group": "Writings",
+   "cover": 2
+  },
+  {
+   "id": "home",
+   "title": "Coming Home",
+   "source": "Ezra 1 to 3",
+   "group": "Writings",
+   "cover": 4
+  },
+  {
+   "id": "wall",
+   "title": "Building the Wall",
+   "source": "Nehemiah 1 to 8",
+   "group": "Writings",
+   "cover": 2
+  },
+  {
+   "id": "choir",
+   "title": "The Singing Army",
+   "source": "2 Chronicles 20:1-30",
+   "group": "Writings",
+   "cover": 3
+  },
+  {
+   "id": "letters",
+   "title": "The Twenty-Two Letters",
+   "source": "Psalm 119",
+   "group": "Writings",
+   "cover": 4
+  }
+ ],
+ "credits": "Hebrew text: Westminster Leningrad Codex. English verses: Jewish Publication Society, 1917.",
+ "letters": "ְֱֲֳִֵֶַָֹֺֻּ־ׇֿׁׂאבגדהוזחטיךכלםמןנסעףפץצקרשת",
+ "search": "A shelf of 43 story games for children that retell the Hebrew Bible, the Tenakh, from the first day of creation to the walls of Jerusalem. A storyteller reads every line aloud, children help by tapping, dragging and steering toy-like 3D people and animals, and each part teaches one Hebrew word.",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "models": []
+}

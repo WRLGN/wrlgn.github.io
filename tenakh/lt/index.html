@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Let There Be</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Let There Be"><meta name="theme-color" content="#2b2a5e">
+<link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+@font-face{font-family:Round;src:url(img/round.woff2) format('woff2');font-weight:400 800;font-display:block}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#17163a;color:#2a2550;font-family:Round,ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;font-weight:700;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:4px solid #ffb52e;outline-offset:3px}
+.r{width:52px;height:52px;border-radius:50%;background:#fffdf6;box-shadow:0 3px 0 #0003;display:grid;place-items:center}.r svg{width:28px;height:28px}
+#top{position:fixed;left:0;right:0;top:max(10px,env(safe-area-inset-top));display:none;justify-content:space-between;align-items:flex-start;padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));pointer-events:none}#top button{pointer-events:auto}
+[data-s=play] #top{display:flex}
+#mid{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0;padding:4px 8px 0}
+#pips{display:flex;gap:8px;padding:8px 14px;border-radius:30px;background:#fffdf6e6;transition:opacity .4s}#pips.off{opacity:0}#pips i{width:18px;height:18px;border-radius:50%;background:#d9d5e6;transition:transform .3s,background .3s}#pips i.on{background:#ffb52e;transform:scale(1.18)}
+#cap{position:fixed;left:50%;translate:-50% 0;top:calc(max(10px,env(safe-area-inset-top)) + 50px);width:max-content;opacity:0;transition:opacity .25s;background:#fffdf6;border-radius:22px;padding:10px 20px;font-size:clamp(19px,2.7vmin + 6px,28px);line-height:1.25;text-align:center;max-width:min(620px,calc(100vw - 24px));text-wrap:balance}#cap.on{opacity:1}#cap small{display:block;font-size:14px;opacity:.72;margin-top:4px}
+#card{position:fixed;inset:0;display:grid;place-content:center;text-align:center;color:#fff;pointer-events:none;opacity:0;transition:opacity .5s;text-shadow:0 3px 18px #1a1850,0 2px 2px #1a185099}#card.on{opacity:1}#card b{font-size:clamp(58px,15vmin,120px);line-height:1}#card span{font-size:clamp(24px,5vmin,42px)}
+#hand{position:fixed;left:-10px;top:-6px;width:66px;opacity:0;transition:opacity .3s;pointer-events:none;will-change:transform}#hand.on{opacity:1}
+#title{position:fixed;inset:0;display:none;pointer-events:none;color:#fff}[data-s=title] #title{display:block}#title button{pointer-events:auto}
+#title .r{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top))}
+h1{position:absolute;left:0;right:0;top:max(3.5vh,env(safe-area-inset-top));text-align:center;font-weight:800;font-size:clamp(38px,min(13vmin,10.4vw),124px);line-height:.95;letter-spacing:-.01em;color:#fffdf2;text-shadow:0 4px 0 #2b2a5e,0 6px 26px #1a185088}
+#foot{position:absolute;left:0;right:0;bottom:max(16px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:12px}
+#go{width:104px;height:104px;border-radius:50%;background:#ffb52e;box-shadow:0 6px 0 #c97b10;display:grid;place-items:center}#go:active{transform:translateY(4px);box-shadow:0 2px 0 #c97b10}#go svg{width:52px;margin-left:8px}
+#days{display:none;gap:8px}#days.on{display:flex}#days button{width:44px;height:44px;border-radius:50%;background:#fffdf6;color:#2a2550;font-size:21px}#days button:disabled{opacity:.35}
+#who{display:flex;background:#1f1d4dcc;border-radius:30px;padding:5px}#who button{min-height:46px;padding:0 20px;border-radius:26px;color:#fff;font-size:18px}#who button.on{background:#fffdf6;color:#2a2550}
+.sheet{position:fixed;inset:0;display:none;place-items:center;background:#17163a99;padding:14px;overflow:auto;touch-action:pan-y}.sheet.on{display:grid}.sheet>div{background:#fffdf6;border-radius:28px;padding:22px 24px;width:min(440px,100%)}.sheet h2{font-size:26px;margin-bottom:10px}
+.row{display:flex;align-items:center;gap:12px;min-height:54px;font-size:18px}.row label{width:92px}.row input{flex:1;min-width:0;height:40px;accent-color:#e58f0c}.row button{width:64px;height:44px;border-radius:22px;background:#e4e0ef}.row button[aria-pressed=true]{background:#ffcf6b}.row i{flex:1}
+.sheet p{font-weight:600;font-size:16px;line-height:1.4;margin:10px 0}.wide{width:100%;min-height:54px;border-radius:27px;background:#ffb52e;font-size:20px;margin-top:8px}.wide.b{background:#e4e0ef}
+#load{position:fixed;inset:0;display:grid;place-content:center;color:#fffdf2;font-size:24px;background:#17163a;text-align:center;gap:14px}#load button{background:#ffb52e;color:#2a2550;border-radius:24px;padding:12px 24px}
+@media(orientation:landscape){#title #foot{bottom:max(10px,env(safe-area-inset-bottom))}}
+@media(orientation:landscape) and (max-height:520px){h1{left:4%;right:auto;text-align:left;width:29%;font-size:min(20vh,9vw);top:9vh}#foot{left:auto;right:3%;width:30%;gap:10px;top:20px;justify-content:flex-end}#go{width:88px;height:88px}#days{flex-wrap:wrap;justify-content:center;gap:6px}#who button{padding:0 12px;font-size:16px}#cap{font-size:18px;padding:6px 16px;top:42px;max-width:74vw}#pips{padding:6px 12px}#pips i{width:14px;height:14px}#mid{gap:6px}#card b{font-size:74px}}
+@media(prefers-reduced-motion:reduce){#card,#cap{transition:none}}
+.cred{font-size:12px;line-height:1.35;opacity:.75;margin:10px 0 0;max-width:42ch}.cred a{color:inherit}
+@font-face{font-family:Heb;src:url(../img/native0.woff2) format('woff2');font-display:swap}.he{display:block;font-family:Heb,'Noto Serif Hebrew',serif;font-weight:600;font-size:.95em;line-height:1.4;margin-top:4px}.he.big{font-size:2em;line-height:1.25;color:#6a4fc4;margin:0}#title .r.shelf{position:absolute;top:auto;right:auto;left:max(12px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));pointer-events:auto}
+</style></head>
+<body data-s="load">
+<canvas id="c" aria-label="A little planet you can touch"></canvas>
+<div id="top"><button class="r" id="home" aria-label="Back to the start"><svg viewBox="0 0 24 24" fill="#2a2550"><path d="M12 3 2.5 11.2l1.6 1.7L5.5 12v8.5h5v-6h3v6h5V12l1.4 1 1.6-1.8z"/></svg></button><div id="mid"><div id="pips"></div><div id="cap" role="status"></div></div><button class="r gear" aria-label="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="#2a2550" stroke-width="2.4" stroke-linecap="round"><path d="M4 9.5v5h3.5l5 4V5.500l-5 4z" fill="#2a2550" stroke-linejoin="round"/><path d="M16 9a4.500 4.500 0 0 1 0 6M18.800 6.500a8 8 0 0 1 0 11"/></svg></button></div>
+<div id="card" aria-hidden="true"></div>
+<div id="hand" aria-hidden="true"><svg viewBox="0 0 66 78" width="66"><path d="M23 42V13a6.500 6.500 0 0 1 13 0v19c1-4 10-4 11 1 3-3 9-1 10 3 3-1 7 1 7 6v11c0 14-9 22-22 22-11 0-16-5-20-12L11 48c-3-6 3-10 7-7z" fill="#fff" stroke="#2a2550" stroke-width="3.500" stroke-linejoin="round"/></svg></div>
+<div id="title"><h1>Let There Be</h1><button class="r gear" aria-label="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="#2a2550" stroke-width="2.4" stroke-linecap="round"><path d="M4 9.5v5h3.5l5 4V5.500l-5 4z" fill="#2a2550" stroke-linejoin="round"/><path d="M16 9a4.500 4.500 0 0 1 0 6M18.800 6.500a8 8 0 0 1 0 11"/></svg></button>
+<div id="foot"><button id="go" aria-label="Play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M5 3.500v17a1.500 1.500 0 0 0 2.300 1.300l13-8.500a1.500 1.500 0 0 0 0-2.600l-13-8.500A1.500 1.500 0 0 0 5 3.500z"/></svg></button><div id="days"></div><div id="who"><button id="big">Big kid</button><button id="lil">Little one</button></div></div></div>
+<div id="opt" class="sheet"><div><h2>Sound and words</h2>
+<div class="row"><label for="v-voice">Voice</label><input id="v-voice" type="range" min="0" max="100"><button id="o-voice" aria-label="Voice on or off"></button></div>
+<div class="row"><label for="v-music">Music</label><input id="v-music" type="range" min="0" max="100"><button id="o-music" aria-label="Music on or off"></button></div>
+<div class="row"><label for="v-effects">Sounds</label><input id="v-effects" type="range" min="0" max="100"><button id="o-effects" aria-label="Sounds on or off"></button></div>
+<div class="row"><label>Words</label><i></i><button id="o-words" aria-label="Words on the screen"></button></div>
+<p id="note"></p><p class="cred">Animal recordings from the National Park Service, the U.S. Fish &amp; Wildlife Service, Wikimedia Commons and OpenGameArt. Giraffe: Anton Baotic, Florian Sicks and Angela Stoeger, <a href="https://bmcresnotes.biomedcentral.com/articles/10.1186/s13104-015-1394-3" target="_blank" rel="noopener">BMC Research Notes</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, shortened and pitched up.</p>
+<button class="wide" id="shut">Done</button></div></div>
+<div id="end" class="sheet"><div><h2>The end</h2><p id="thought"></p><button class="wide" id="stay">Keep playing</button><button class="wide b" id="again">Start again</button></div></div>
+<div id="load">Let There Be</div>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type="module" src="js/game.js"></script>
+<style>html{--fs-right:74px;--fs-top:16px}@media(max-aspect-ratio:9/10){html{--fs-right:calc(100vw - 56px)}}</style>
+<script src="fullscreen.js" data-show="[data-s=title] #title"></script>
+</body></html>

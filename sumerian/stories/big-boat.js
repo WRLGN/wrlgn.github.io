@@ -1,0 +1,1 @@
+export default { 3:{tick(w,t){const b=w.get('boat');if(b){b.b.rotation.z=Math.sin(t*1.1)*.14;b.b.position.y=Math.sin(t*1.7)*.12}}},4:{tick(w,t){const b=w.get('boat');if(b){b.b.rotation.z=Math.sin(t*1.1)*.14;b.b.position.y=Math.sin(t*1.7)*.12}}} };
