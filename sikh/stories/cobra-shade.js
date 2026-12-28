@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {4:{start(w){w.get('cob').idle='float';w.shade=w.add({m:'shadowblob',at:[1.5,.9],s:.01,y:.04})},before(w){const c=w.get('cob');c.become('cobrahood').pop();c.idle=null;c.size(1.75,.6)},prog(w,p){const s=w.get('sun0'),x=w.portrait?.6:1;s.g.position.x=(-4.6+9.2*p)*x;s.g.position.y=4.6+1.1*Math.sin(Math.PI*p);w.get('cob').turn(-28+56*p)},done(w){w.get('sq').hop(2);w.get('fr').hop(3);w.puff(w.get('gr'),'leaf',16)}},5:{start(w){w.after(.6,()=>w.snd.play('dog'))}}};

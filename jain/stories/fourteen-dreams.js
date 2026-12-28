@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {1:{start(w){w.get('q').o.live=0},done(w){w.time('night')}},2:{tick(w,t,g){w.driftA||=0;for(const i of [0,1,2,3,4,5,6,'l']){const q=i==='l'?w.by.lo:w.by['d'+i];if(!q)continue;q.x0??=q.g.position.x;q.g.position.x=q.x0+.32*Math.sin(t*.6+(i==='l'?3:i)*1.3)}},done(w){for(let i=0;i<7;i++)w.after(i*.1,()=>w.by['d'+i].hop())}},3:{hit(w,i,t){t.glow('#cfe0ff',.9)}},4:{hit(w,i,t){const k=t.slot?t.slot.i:i;w.after(.45,()=>{t.show(false);const r=w.get('r'+k);r.hold('garland');r.mood('smile').hop()})}}};

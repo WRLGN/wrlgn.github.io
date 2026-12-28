@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {3:{start(w){w.get('tree').glow('#3a3a46',.9)},hit(w,i,t,a){const C=['#3a3a46','#3f6fc0','#a9b1ba','#e2524a','#f6c83a','#ffffff'],k=Math.min(5,Math.floor(a.count/a.n*5.99)),q=w.get('tree');q.glow(C[k],.9);q.pop()}},5:{hit(w,i,t){const k=t.slot?t.slot.i:i;w.after(.45,()=>{t.show(false);const r=w.get('p'+k);r.hold('fig');r.mood('smile').hop(2)})}}};

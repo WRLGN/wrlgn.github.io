@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {1:{start(w){w.sy=w.get('sun0').g.position.y},prog(w,p){w.get('sun0').rise(w.sy+2.6*p,.8)},hit(w,i,t){t.pose('hail');w.after(1.2,()=>t.pose('pray'))}},2:{hit(w,i){const f=w.get('f'+i);if(f){f.size(1.3,.7);w.puff(f,'water',14)}}},3:{start(w){w.after(.5,()=>w.snd.play('parrot'))},done(w){w.snd.play('parrot')}},4:{start(w){for(let i=0;i<5;i++){const s=w.get('s'+i);s.b.rotation.z=.35}},hit(w,i,t){t.b.rotation.z=0},tick(w){}}};

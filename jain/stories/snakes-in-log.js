@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {2:{hit(w,i,t){t.o.snd&&0;w.things.filter(q=>q.id==='ho').forEach(q=>q.mood('oh'))}},4:{hit(w,i,t){w.after(.5,()=>t.hop(2))}},5:{hit(w,i,t,a){t.become(['hood2','hood3','hood4','hood5','hood6','hood7'][Math.min(5,a.count-1)]);t.pop();w.puff(t,'leaf',12)},done(w){const h=w.get('hood');h.become('hood7');w.time('gold');['fr','mo','sq'].forEach(k=>w.get(k).hop(3))},pause:1.6}};

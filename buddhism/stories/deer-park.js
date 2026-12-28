@@ -1,0 +1,12 @@
+// Made by build/make.py: animal voices for every story, then this story's own special moments (build/hooks/).
+const CRY = { elephant: 'elephant', whiteelephant: 'elephant', lion: 'lion', lionmouth: 'lion', deer: 'deer', golddeer: 'deer', doe: 'deer', monkey: 'monkey', goldmonkey: 'monkey', goose: 'goose', goldgoose: 'goose', swan: 'goose', cow: 'cow', ox: 'cow', whiteox: 'cow', calf: 'cow', buffalo: 'buffalo', boar: 'boar', dog: 'dog', cat: 'cat', mouse: 'mouse', otter: 'otter', owl: 'owl', frog: 'frog', parrot: 'parrot', woodpecker: 'woodpecker', quail: 'bird', bird1: 'dove', bird2: 'bird', bird3: 'bird' };
+const cry = (w, t) => { const n = t && t.o && CRY[t.o.m]; if (n) w.snd.play(n); return !!n; };
+const wrap = H => { const o = {}; for (let k = 1; k < 9; k++) { const h = H[k] || {}; o[k] = { ...h, start(w, g) { h.start && h.start(w, g); const q = QUIET[k] ? null : w.things.find(t => t.o && CRY[t.o.m]); if (q) w.after(.4, () => cry(w, q)); }, hit(w, i, t, a) { if (!QUIET[k]) cry(w, t) || (a && a.bin && i % 2 === 0 && cry(w, a.bin)); h.hit && h.hit(w, i, t, a); } }; } return o; };
+import * as T from 'three'; import { Stage } from '../js/stage.js';
+Stage.prototype.lit ||= function (t) { const m = new T.MeshBasicMaterial({ vertexColors: true, toneMapped: false }); t.mesh.material = m; t.mesh.castShadow = false; return t; };   // for the moon and stars: bright even at night
+const QUIET = {};
+const H = {
+  3: { hit(w, i, t) { const h = w.get('wh'); w.after(.46, () => { const p = h.g.position, k = (w.spk = (w.spk || 0) + 1) - 1, a = [0, 4, 2, 6, 1, 5, 3, 7][k % 8] * Math.PI / 4, r = h.s * .46; t.show(true); t.home0 = null; t.o.y = 1; t.g.position.set(p.x + Math.cos(a) * r, p.y + Math.sin(a) * r, p.z + .02); t.b.rotation.z = a; t.o.lean = a * 57.2958; t.s = h.s * 1.0; t.pop(); h.pop(); }); }, start(w) { w.spk = 0; }, done(w) { w.after(.8, () => { const h = w.get('wh'); h.glow('#ffe08a', .55); w.puff(h, 'gold', 40); }); }, pause: 1.8 },
+  4: { start(w, g) { g.lit = new Set(); g.px = null; }, tick(w, t, g) { const h = w.by.wh; if (!h || !g.lit) return; if (g.px != null) h.mesh.rotation.x += Math.abs(h.x - g.px) * .95; g.px = h.x; for (let i = 0; i < 5; i++) { const q = w.by['hs' + i]; if (q && !g.lit.has(i) && h.x > q.x - .2 && g.st === 'play') { g.lit.add(i); q.pop(); w.puff(q, 'gold', 16); w.things.filter(c => String(c.id).startsWith('crowd') && Math.abs(c.x - q.x) < 1.6).forEach(c => { c.pose('up'); c.hop(2); }); } } } }
+};
+export default wrap(H);

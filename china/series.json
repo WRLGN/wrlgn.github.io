@@ -1,0 +1,102 @@
+{
+ "id": "china",
+ "title": "The World Begins in China",
+ "subtitle": "Stories Chinese families tell",
+ "language": "Chinese",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "letters": "春福乐",
+ "groups": [
+  {
+   "name": "When the World Was New"
+  },
+  {
+   "name": "Sun, Moon and Stars"
+  },
+  {
+   "name": "Rivers, Races and New Year"
+  }
+ ],
+ "stories": [
+  {
+   "id": "pangu",
+   "title": "The Giant in the Egg",
+   "source": "Myths and Legends of China, chapter 3",
+   "group": "When the World Was New",
+   "cover": 4
+  },
+  {
+   "id": "nuwa-people",
+   "title": "Nüwa Makes People",
+   "source": "Fengsu Tongyi, an old book of customs",
+   "group": "When the World Was New",
+   "cover": 3
+  },
+  {
+   "id": "sky-mender",
+   "title": "The Woman Who Mended the Sky",
+   "source": "Myths and Legends of China, chapter 3",
+   "group": "When the World Was New",
+   "cover": 4
+  },
+  {
+   "id": "ten-suns",
+   "title": "Ten Suns",
+   "source": "Myths and Legends of China, chapter 6",
+   "group": "Sun, Moon and Stars",
+   "cover": 4
+  },
+  {
+   "id": "moon-lady",
+   "title": "The Lady in the Moon",
+   "source": "Myths and Legends of China, chapter 6",
+   "group": "Sun, Moon and Stars",
+   "cover": 3
+  },
+  {
+   "id": "magpie-bridge",
+   "title": "The Bridge of Birds",
+   "source": "Myths and Legends of China, chapter 6",
+   "group": "Sun, Moon and Stars",
+   "cover": 5
+  },
+  {
+   "id": "yu-flood",
+   "title": "Yu and the Great Flood",
+   "source": "The Shu King, Books of Yu and Xia",
+   "group": "Rivers, Races and New Year",
+   "cover": 1
+  },
+  {
+   "id": "great-race",
+   "title": "The Great Race",
+   "source": "A folk story told all over China",
+   "group": "Rivers, Races and New Year",
+   "cover": 2
+  },
+  {
+   "id": "kitchen-god",
+   "title": "Honey for the Kitchen God",
+   "source": "Myths and Legends of China, chapters 1 and 3",
+   "group": "Rivers, Races and New Year",
+   "cover": 5
+  }
+ ],
+ "look": {
+  "bg": "#7a1f2b",
+  "bg2": "#b5382f",
+  "accent": "#ffc53d",
+  "accent2": "#c98a10"
+ },
+ "music": {
+  "scale": "penta",
+  "on": true
+ },
+ "switches": {},
+ "credits": "The Chinese words are spoken by a computer voice too. Chinese letters: Noto Serif SC, SIL Open Font License.",
+ "models": [
+  "data/extra.json"
+ ]
+}

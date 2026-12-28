@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {3:{prog(w,p){const g=w.get('pg');if(Math.random()<.2)g.shake()},done(w){const g=w.get('pg');g.shake();for(let i=0;i<7;i++)w.after(i*.18,()=>w.puff({isVector3:1,x:g.x,y:1.2,z:g.z,clone(){return this}}.isVector3?g.mid().setY(1.4):g,'water',34));const q=w.add({m:'pool',at:[0,-.1],s:.05,y:.28});q.size(2.1,1.8);w.after(.5,()=>['a','b','c','d'].forEach(k=>w.get(k).mood('smile').pose('up').hop(2)));g.rise(-.9,1.4)},pause:2}};

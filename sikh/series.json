@@ -1,0 +1,99 @@
+{
+ "id": "sikh",
+ "title": "The Open Kitchen: Sikh Stories",
+ "language": "Punjabi",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Guru Nanak"
+  },
+  {
+   "name": "Open to Everyone"
+  },
+  {
+   "name": "Free and Kind"
+  }
+ ],
+ "stories": [
+  {
+   "id": "cobra-shade",
+   "title": "The Snake Who Made Shade",
+   "source": "The Sikh Religion, volume 1, page 19",
+   "group": "Guru Nanak",
+   "cover": 4
+  },
+  {
+   "id": "lalo-bread",
+   "title": "Lalo's Honest Bread",
+   "source": "The Sikh Religion, volume 1, pages 43 and 44",
+   "group": "Guru Nanak",
+   "cover": 5
+  },
+  {
+   "id": "water-west",
+   "title": "Watering the Fields From Far Away",
+   "source": "The Sikh Religion, volume 1, pages 50 and 51",
+   "group": "Guru Nanak",
+   "cover": 2
+  },
+  {
+   "id": "stepwell",
+   "title": "The Well With 84 Steps",
+   "source": "The Sikh Religion, volume 2, pages 87 to 97",
+   "group": "Open to Everyone",
+   "cover": 4
+  },
+  {
+   "id": "langar",
+   "title": "The Emperor Sits on the Floor",
+   "source": "The Sikh Religion, volume 2, page 97",
+   "group": "Open to Everyone",
+   "cover": 4
+  },
+  {
+   "id": "four-doors",
+   "title": "A Door on Every Side",
+   "source": "The Sikh Religion, volume 3, pages 3 to 10",
+   "group": "Open to Everyone",
+   "cover": 4
+  },
+  {
+   "id": "fifty-two",
+   "title": "The Cloak With 52 Tassels",
+   "source": "The Sikh Religion, volume 4, pages 25 to 27; the cloak is told by tradition",
+   "group": "Free and Kind",
+   "cover": 3
+  },
+  {
+   "id": "kanhaiya",
+   "title": "Water for Everyone",
+   "source": "The Sikh Religion, volume 5, pages 173 and 174",
+   "group": "Free and Kind",
+   "cover": 2
+  }
+ ],
+ "look": {
+  "bg": "#143a6b",
+  "accent": "#ffb23e"
+ },
+ "music": {
+  "on": true,
+  "scale": [
+   "major",
+   "mixo",
+   "penta"
+  ]
+ },
+ "switches": {
+  "quietverse": true
+ },
+ "search": "Eight 3D story games for young children about kindness and sharing in Sikh tradition. A storyteller reads while the child taps, drags and holds things, learns Punjabi words and sees a short verse. Works on tablets and phones, with settings for big and little kids.",
+ "credits": "Gurmukhi text: Shabad OS database (MIT licence). English verses: M. A. Macauliffe, The Sikh Religion, 1909. Goose: US National Park Service. Models made with Blender. Storyteller voice made by a computer (Kokoro).",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

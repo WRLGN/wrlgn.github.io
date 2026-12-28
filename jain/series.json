@@ -1,0 +1,102 @@
+{
+ "id": "jain",
+ "title": "Careful Feet: Jain Stories",
+ "language": "Prakrit",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "letters": "१२३४५६",
+ "groups": [
+  {
+   "name": "The Great Teachers"
+  },
+  {
+   "name": "Be Kind, Be Careful"
+  },
+  {
+   "name": "The Last Night"
+  }
+ ],
+ "stories": [
+  {
+   "id": "first-skills",
+   "title": "The King Who Taught Everything",
+   "source": "Kalpa Sūtra, the life of Rishabha",
+   "group": "The Great Teachers",
+   "cover": 3
+  },
+  {
+   "id": "fourteen-dreams",
+   "title": "Fourteen Dreams",
+   "source": "Kalpa Sūtra, the life of Mahavira",
+   "group": "The Great Teachers",
+   "cover": 2
+  },
+  {
+   "id": "snakes-in-log",
+   "title": "The Snakes in the Log",
+   "source": "The Heart of Jainism, on Parshva",
+   "group": "The Great Teachers",
+   "cover": 2
+  },
+  {
+   "id": "wedding-animals",
+   "title": "The Wedding That Set Animals Free",
+   "source": "Uttarādhyayana Sūtra, lecture 22",
+   "group": "The Great Teachers",
+   "cover": 3
+  },
+  {
+   "id": "elephant-hare",
+   "title": "The Elephant Who Kept One Foot Up",
+   "source": "Nāyādhammakahāo, chapter 1",
+   "group": "Be Kind, Be Careful",
+   "cover": 4
+  },
+  {
+   "id": "six-friends",
+   "title": "Six Friends and a Fruit Tree",
+   "source": "Jain teaching on the six colors of the soul",
+   "group": "Be Kind, Be Careful",
+   "cover": 3
+  },
+  {
+   "id": "three-merchants",
+   "title": "Three Merchants",
+   "source": "Uttarādhyayana Sūtra, lecture 7",
+   "group": "Be Kind, Be Careful",
+   "cover": 2
+  },
+  {
+   "id": "falling-leaf",
+   "title": "The Leaf",
+   "source": "Uttarādhyayana Sūtra, lecture 10",
+   "group": "The Last Night",
+   "cover": 3
+  },
+  {
+   "id": "lamps",
+   "title": "A Night of Lamps",
+   "source": "Kalpa Sūtra, the life of Mahavira",
+   "group": "The Last Night",
+   "cover": 4
+  }
+ ],
+ "look": {
+  "bg": "#17604f",
+  "accent": "#ffc24a"
+ },
+ "music": {
+  "on": true,
+  "scale": "pentatonic"
+ },
+ "switches": {
+  "quietverse": true
+ },
+ "credits": "Old translations: Hermann Jacobi, Jaina Sûtras, 1884 and 1895; Banarsi Das Jain, Ardha-Māgadhī Reader, 1923; Mrs. Sinclair Stevenson, The Heart of Jainism, 1915. Models made with Blender. Storyteller voice made by a computer (Kokoro). No Jain reader has checked these stories yet.",
+ "models": [
+  "data/extra.json"
+ ]
+}

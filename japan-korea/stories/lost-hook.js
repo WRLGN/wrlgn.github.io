@@ -1,0 +1,7 @@
+// Small extras for this story. Each part also plays without them.
+const wet = (w, y, s) => { const m = w.waterM; if (!m) return; const a = m.position.y; w.tw(s, u => { m.position.y = a + (y - a) * u; }); };
+export default {
+  2: { start(w) { this.n = 0; this.r = w.add({ who: 'hoori', at: [0, 0], fix: true, y: 0, s: .72, r: 90 }); }, hit() { this.n++; }, tick(w) { const b = w.get('boat'), r = this.r; if (!b || !r) return; b.g.position.y += (3.9 - .48 * this.n - b.g.position.y) * .03; r.g.position.set(b.x, b.g.position.y + .95, b.z); r.face = .3; } },
+  3: { hit(w, i, t, act) { if (i === 5) { t.become('taiopen'); const h = w.add({ m: 'fishhook', at: [0, 0], fix: true, y: 0, s: .5, glow: true }); h.g.position.copy(t.g.position); h.g.position.z += .9; h.flyTo(t.x, 3.0, t.z + 1.0, .9); h.size(1.1, .8); h.idle = 'float'; w.get('hoori').pose('up'); w.snd.play('sparkle'); } else { w.snd.play('fish1'); if (act.count === 5) w.after(.4, () => { const q = w.get('tai').show(true); q.pop(); w.puff(q, 'water', 20); }); } } },
+  4: { prog(w, p, i) { const m = w.waterM, f = p * 4 - i, up = i % 2 === 0; if (m) m.position.y = -.35 + .62 * (up ? f : 1 - f); }, hit(w, i) { w.get('elder').mood(i % 2 ? 'smile' : 'oh').hop(); }, done(w) { wet(w, -.35, .8); const e = w.get('elder'); e.mood('smile'); e.goTo(w.spot(2.3, 0).x, w.spot(0, -.3).z, 2.4, () => { e.pose('hug'); w.get('hoori').pose('hug'); w.puff(e, 'heart', 14); }); }, pause: 1.6 }
+};

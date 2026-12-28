@@ -1,0 +1,7 @@
+// Small extras for this story. Each part also plays without them.
+export default {
+  1: { hit(w, i, t) { t.shake(); w.snd.play('clunk'); }, done(w) { const e = w.get('egg'); w.puff(e, 'gold', 34); e.show(false); const b = w.add({ who: 'boy', at: [0, 0], fix: true, y: 0, s: .75, pose: 'up' }); b.g.position.set(e.x, .55, e.z); b.hop(3); w.get('mother').goTo(w.spot(-1.3, 0).x, w.spot(0, -.2).z, 2); w.snd.play('sparkle'); }, pause: 1.4 },
+  3: { done(w) { const h = w.get('h1'), j = w.get('jumong'); h.glow('#ffe9a0', 1.1); h.goTo(w.spot(.9, 0).x, w.spot(0, 1.4).z, 3); j.turn(0); j.pose('up'); } },
+  4: { done(w) { const p = w.spot(5.2, -.4), go = (t, d, dz) => w.after(d, () => { t.o.y = 0; t.goTo(p.x + dz, w.spot(0, -.4).z, 2.9); }); const h = w.get('horse'), j = w.get('jumong'), f = w.get('f1'), z = w.spot(0, -.4).z; j.g.position.z = h.g.position.z = f.g.position.z = z; go(j, .1, .6); go(h, .7, -.5); go(f, 1.3, -1.5); w.snd.play('hooves'); w.after(1.2, () => w.snd.play('hooves')); this.on = true; }, tick(w) { if (!this.on) return; for (const n of ['jumong', 'horse', 'f1']) { const t = w.get(n); if (t) t.g.position.y = Math.abs(t.x) < (w.portrait ? 2.3 : 3.8) ? .32 : 0; } }, start() { this.on = false; }, pause: 3.4 },
+  5: { hit(w, i, t) { t.idle = null; w.after(.25, () => { t.face = (i % 2 ? 1 : -1) * 1.6; t.goTo(t.x + (i % 2 ? 7 : -7), t.z + 1, 3); w.after(1.6, () => t.show(false)); }); } }
+};

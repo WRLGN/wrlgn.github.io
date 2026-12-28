@@ -1,0 +1,2 @@
+// written by build/build.py from build/scenes.py
+export default {2:{start(w){w.get('li').o.live=1},prog(w,p){const l=w.get('li');l.g.position.y=3.15+2.6*p;l.glow('#fff0b8',1+1.4*p);if(p>.5&&!w.dk1){w.dk1=1;w.time('night')}},done(w){const l=w.get('li');w.puff(l,'gold',40);l.size(.01,1.4,q=>q.show(false))},pause:2},4:{hit(w,i,t){t.glow('#ffb45a',.8)}},5:{hit(w,i,t){w.after(.5,()=>{const h=w.get('h'+(t.slot?t.slot.i:i));h.pop();h.glow('#ffb45a',.6)})}}};

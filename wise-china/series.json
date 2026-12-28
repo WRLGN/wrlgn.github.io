@@ -1,0 +1,89 @@
+{
+ "id": "wise-china",
+ "search": "Eight short 3D story games for young children, retold from old Chinese books: the Zhuangzi, the Liezi and the Analects of Confucius. A storyteller reads aloud while the child taps, drags and steers, then learns a Chinese word. Bright toy-like picture book look, with a bookshelf of stories and notes for grown-ups.",
+ "title": "Wise Teachers of China",
+ "language": "Chinese",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Daoist stories"
+  },
+  {
+   "name": "Stories of Confucius"
+  }
+ ],
+ "stories": [
+  {
+   "id": "butterfly",
+   "title": "The Butterfly Dream",
+   "source": "Zhuangzi, chapter 2",
+   "group": "Daoist stories",
+   "cover": 2
+  },
+  {
+   "id": "happy-fish",
+   "title": "How Do You Know Fish Are Happy?",
+   "source": "Zhuangzi, chapter 17",
+   "group": "Daoist stories",
+   "cover": 3
+  },
+  {
+   "id": "useless-tree",
+   "title": "The Useless Tree",
+   "source": "Zhuangzi, chapter 4",
+   "group": "Daoist stories",
+   "cover": 4
+  },
+  {
+   "id": "well-frog",
+   "title": "The Frog in the Well",
+   "source": "Zhuangzi, chapter 17",
+   "group": "Daoist stories",
+   "cover": 4
+  },
+  {
+   "id": "sea-gulls",
+   "title": "The Man the Gulls Trusted",
+   "source": "Liezi, book 2",
+   "group": "Daoist stories",
+   "cover": 5
+  },
+  {
+   "id": "old-mountain",
+   "title": "The Old Man Who Moved Mountains",
+   "source": "Liezi, book 5",
+   "group": "Daoist stories",
+   "cover": 3
+  },
+  {
+   "id": "shao-music",
+   "title": "The Music He Couldn’t Forget",
+   "source": "Analects 7.13 and 3.25",
+   "group": "Stories of Confucius",
+   "cover": 3
+  },
+  {
+   "id": "three-walking",
+   "title": "Three People Walking",
+   "source": "Analects 7.21",
+   "group": "Stories of Confucius",
+   "cover": 1
+  }
+ ],
+ "look": {
+  "bg": "#2f6f6a",
+  "accent": "#e8b04a"
+ },
+ "music": {
+  "scale": "pentatonic",
+  "on": true
+ },
+ "switches": [],
+ "models": [
+  "data/extra.json"
+ ]
+}

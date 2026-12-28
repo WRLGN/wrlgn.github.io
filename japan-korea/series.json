@@ -1,0 +1,96 @@
+{
+ "id": "japan-korea",
+ "title": "Stories from Japan and Korea",
+ "language": "Japanese",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Japan"
+  },
+  {
+   "name": "Korea"
+  }
+ ],
+ "stories": [
+  {
+   "id": "stirring-islands",
+   "title": "Stirring Up the Islands",
+   "source": "Nihongi, Book 1",
+   "group": "Japan",
+   "cover": 4
+  },
+  {
+   "id": "sun-cave",
+   "title": "The Sun Hides in a Cave",
+   "source": "Nihongi, Book 1",
+   "group": "Japan",
+   "cover": 4
+  },
+  {
+   "id": "eight-heads",
+   "title": "The Serpent With Eight Heads",
+   "source": "Nihongi, Book 1",
+   "group": "Japan",
+   "cover": 4
+  },
+  {
+   "id": "white-hare",
+   "title": "The White Hare of Inaba",
+   "source": "Kojiki, section 21",
+   "group": "Japan",
+   "cover": 2
+  },
+  {
+   "id": "lost-hook",
+   "title": "The Lost Fishhook",
+   "source": "Nihongi, Book 2",
+   "group": "Japan",
+   "cover": 3
+  },
+  {
+   "id": "tiny-god",
+   "title": "The Tiny Friend",
+   "source": "Nihongi, Book 1",
+   "group": "Japan",
+   "cover": 3
+  },
+  {
+   "id": "crow-guide",
+   "title": "The Crow Who Knew the Way",
+   "source": "Nihongi, Book 3",
+   "group": "Japan",
+   "cover": 3
+  },
+  {
+   "id": "bear-woman",
+   "title": "The Bear Who Waited",
+   "source": "The Passing of Korea; Samguk Yusa",
+   "group": "Korea",
+   "cover": 3
+  },
+  {
+   "id": "fish-bridge",
+   "title": "The Bridge of Fish and Turtles",
+   "source": "The Passing of Korea; Samguk Yusa",
+   "group": "Korea",
+   "cover": 4
+  }
+ ],
+ "look": {
+  "bg": "#2f6687",
+  "accent": "#ffb866"
+ },
+ "music": {
+  "on": true,
+  "scale": "penta"
+ },
+ "credits": "Quotes: W. G. Aston, Nihongi, 1896; Homer B. Hulbert, The Passing of Korea, 1906; F. Hadland Davis, 1912. Letters: Noto Serif JP and KR, SIL Open Font License. The storyteller is a computer voice (Kokoro).",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

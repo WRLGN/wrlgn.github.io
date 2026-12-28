@@ -1,0 +1,260 @@
+{
+ "id": "buddhism",
+ "title": "Stories of the Buddha",
+ "language": "Pali",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2",
+  "img/native2.woff2"
+ ],
+ "letters": " BGLMSabcdeghijklmnoprstuvyñĀāīūंअआउकखगघङचछजझञटठडढणतथदधनपफबभमयरलवसहािीुूेो्ḍṁṅṇṭ",
+ "groups": [
+  {
+   "name": "Long ago: the earlier lives"
+  },
+  {
+   "name": "The life of the Buddha"
+  }
+ ],
+ "stories": [
+  {
+   "id": "sandy-road",
+   "title": "Water Under the Sand",
+   "source": "Jātaka 2, Vaṇṇupatha",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "mouse-merchant",
+   "title": "One Small Thing",
+   "source": "Jātaka 4, Cūḷaseṭṭhi",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "banyan-deer",
+   "title": "The Banyan Deer",
+   "source": "Jātaka 12, Nigrodhamiga",
+   "group": "Long ago: the earlier lives",
+   "cover": 2
+  },
+  {
+   "id": "elephant-and-dog",
+   "title": "The Elephant's Best Friend",
+   "source": "Jātaka 27, Abhiṇha",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "kind-words",
+   "title": "The Ox Who Liked Kind Words",
+   "source": "Jātaka 28, Nandivisāla",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "quails-and-net",
+   "title": "All Together, Up!",
+   "source": "Jātaka 33, Sammodamāna",
+   "group": "Long ago: the earlier lives",
+   "cover": 2
+  },
+  {
+   "id": "little-quail",
+   "title": "The Little Quail and the Fire",
+   "source": "Jātaka 35, Vaṭṭaka",
+   "group": "Long ago: the earlier lives",
+   "cover": 2
+  },
+  {
+   "id": "who-is-oldest",
+   "title": "Who Is the Oldest?",
+   "source": "Jātaka 37, Tittira",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "monkey-crocodile",
+   "title": "The Monkey's Heart",
+   "source": "Jātaka 208, Suṃsumāra",
+   "group": "Long ago: the earlier lives",
+   "cover": 2
+  },
+  {
+   "id": "talkative-tortoise",
+   "title": "The Tortoise Who Couldn't Stop Talking",
+   "source": "Jātaka 215, Kacchapa",
+   "group": "Long ago: the earlier lives",
+   "cover": 1
+  },
+  {
+   "id": "lion-woodpecker",
+   "title": "The Woodpecker and the Lion",
+   "source": "Jātaka 308, Javasakuṇa",
+   "group": "Long ago: the earlier lives",
+   "cover": 3
+  },
+  {
+   "id": "hare-in-the-moon",
+   "title": "The Hare in the Moon",
+   "source": "Jātaka 316, Sasa",
+   "group": "Long ago: the earlier lives",
+   "cover": 1
+  },
+  {
+   "id": "great-big-noise",
+   "title": "Thud!",
+   "source": "Jātaka 322, Duddubha",
+   "group": "Long ago: the earlier lives",
+   "cover": 2
+  },
+  {
+   "id": "monkey-bridge",
+   "title": "The Monkey Bridge",
+   "source": "Jātaka 407, Mahākapi",
+   "group": "Long ago: the earlier lives",
+   "cover": 3
+  },
+  {
+   "id": "faithful-parrot",
+   "title": "The Parrot Who Stayed",
+   "source": "Jātaka 429, Mahāsuka",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "white-elephant",
+   "title": "The White Elephant's Mother",
+   "source": "Jātaka 455, Mātuposaka",
+   "group": "Long ago: the earlier lives",
+   "cover": 4
+  },
+  {
+   "id": "lumbini",
+   "title": "The Garden at Lumbinī",
+   "source": "Sutta Nipāta 3.11 and the Nidānakathā",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "wounded-swan",
+   "title": "Whose Swan Is It?",
+   "source": "A later northern tale; not in the Pali canon",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "rose-apple",
+   "title": "Under the Rose-Apple Tree",
+   "source": "Majjhima Nikāya 36 and the Nidānakathā",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "four-sights",
+   "title": "Four Rides Outside",
+   "source": "Dīgha Nikāya 14 and the Nidānakathā",
+   "group": "The life of the Buddha",
+   "cover": 2
+  },
+  {
+   "id": "great-going-forth",
+   "title": "Kanthaka Runs by Night",
+   "source": "Nidānakathā; Majjhima Nikāya 26",
+   "group": "The life of the Buddha",
+   "cover": 2
+  },
+  {
+   "id": "milk-rice",
+   "title": "Sujātā's Bowl of Milk-Rice",
+   "source": "Nidānakathā",
+   "group": "The life of the Buddha",
+   "cover": 3
+  },
+  {
+   "id": "bodhi-tree",
+   "title": "The Night Under the Bodhi Tree",
+   "source": "Majjhima Nikāya 36; Dhammapada 387; Nidānakathā",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "mucalinda",
+   "title": "The Serpent King's Umbrella",
+   "source": "Udāna 2.1",
+   "group": "The life of the Buddha",
+   "cover": 2
+  },
+  {
+   "id": "deer-park",
+   "title": "The Wheel in the Deer Park",
+   "source": "Saṁyutta Nikāya 56.11",
+   "group": "The life of the Buddha",
+   "cover": 3
+  },
+  {
+   "id": "mustard-seed",
+   "title": "The Mustard Seed",
+   "source": "Commentary to Dhammapada 114; Kisā Gotamī",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "nalagiri",
+   "title": "The Angry Elephant",
+   "source": "Vinaya, Cullavagga 7",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "angulimala",
+   "title": "The Man Who Stopped",
+   "source": "Majjhima Nikāya 86",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "forest-friends",
+   "title": "The Elephant, the Monkey and the Honey",
+   "source": "Udāna 4.5; the monkey from the Dhammapada commentary",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "handful-of-leaves",
+   "title": "A Handful of Leaves",
+   "source": "Saṁyutta Nikāya 56.31",
+   "group": "The life of the Buddha",
+   "cover": 4
+  },
+  {
+   "id": "metta",
+   "title": "Friends With the Forest",
+   "source": "Commentary to Sutta Nipāta 1.8",
+   "group": "The life of the Buddha",
+   "cover": 2
+  },
+  {
+   "id": "two-sal-trees",
+   "title": "Between Two Sal Trees",
+   "source": "Dīgha Nikāya 16",
+   "group": "The life of the Buddha",
+   "cover": 2
+  }
+ ],
+ "look": {
+  "bg": "#2a5d63",
+  "accent": "#f2a93a"
+ },
+ "music": {
+  "scale": "pentatonic",
+  "on": true
+ },
+ "switches": {},
+ "credits": "Verses: Bhikkhu Sujato, SuttaCentral (CC0). Goose, otter and owl: US National Park Service. Pāli words by Claude, not checked by a reader.",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}

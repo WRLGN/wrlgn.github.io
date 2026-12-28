@@ -1,0 +1,1 @@
+export default { 3: { hit(w, i) { ['m1', 'm2', 'm3', 'm4'].forEach((k, n) => { if (n <= i) { w.get(k).pose('up'); w.get(k).idle = 'dance'; } }); }, done(w) { ['m1', 'm2', 'm3', 'm4'].forEach(k => { w.get(k).pose('up').hop(2); }); } } };

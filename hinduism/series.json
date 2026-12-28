@@ -1,0 +1,318 @@
+{
+ "id": "hinduism",
+ "title": "Stories of the Hindu Gods and Heroes",
+ "language": "Sanskrit",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2",
+  "img/native1.woff2"
+ ],
+ "groups": [
+  {
+   "name": "Beginnings"
+  },
+  {
+   "name": "Shiva, Parvati and Family"
+  },
+  {
+   "name": "The Ramayana"
+  },
+  {
+   "name": "Krishna"
+  },
+  {
+   "name": "The Mahabharata"
+  },
+  {
+   "name": "Wisdom and Festivals"
+  }
+ ],
+ "stories": [
+  {
+   "id": "first-morning",
+   "title": "The Lotus and the First Morning",
+   "source": "Bhagavata Purana 3.8 to 3.12; Vishnu Purana book 1",
+   "group": "Beginnings",
+   "cover": 2
+  },
+  {
+   "id": "little-fish",
+   "title": "The Little Fish",
+   "source": "Shatapatha Brahmana 1.8.1; Matsya Purana",
+   "group": "Beginnings",
+   "cover": 4
+  },
+  {
+   "id": "churning-ocean",
+   "title": "The Churning of the Ocean",
+   "source": "Mahabharata, Adi Parva; Vishnu Purana 1.9; Bhagavata Purana book 8",
+   "group": "Beginnings",
+   "cover": 3
+  },
+  {
+   "id": "earth-comes-up",
+   "title": "The Earth Comes Up",
+   "source": "Vishnu Purana 1.4; Bhagavata Purana 3.13",
+   "group": "Beginnings",
+   "cover": 3
+  },
+  {
+   "id": "brave-prahlada",
+   "title": "Prahlada, the Boy Who Wasn't Afraid",
+   "source": "Bhagavata Purana 7; Vishnu Purana 1.17 to 1.20",
+   "group": "Beginnings",
+   "cover": 2
+  },
+  {
+   "id": "three-steps",
+   "title": "Vamana's Three Steps",
+   "source": "Bhagavata Purana 8.18 to 8.23",
+   "group": "Beginnings",
+   "cover": 4
+  },
+  {
+   "id": "star-that-stays",
+   "title": "Dhruva, the Star That Stays",
+   "source": "Vishnu Purana 1.11 to 1.12; Bhagavata Purana 4.8 to 4.9",
+   "group": "Beginnings",
+   "cover": 3
+  },
+  {
+   "id": "ganga",
+   "title": "The River from the Sky",
+   "source": "Ramayana, Bala Kanda 38 to 44; Bhagavata Purana 9.8 to 9.9",
+   "group": "Beginnings",
+   "cover": 2
+  },
+  {
+   "id": "mountain-wedding",
+   "title": "Parvati's Mountain Wedding",
+   "source": "Shiva Purana; Kalidasa, Kumarasambhava",
+   "group": "Shiva, Parvati and Family",
+   "cover": 4
+  },
+  {
+   "id": "ganesha-race",
+   "title": "Ganesha and the Race Around the World",
+   "source": "Shiva Purana, Rudra Samhita",
+   "group": "Shiva, Parvati and Family",
+   "cover": 4
+  },
+  {
+   "id": "ganesha-writes",
+   "title": "Ganesha Writes It Down",
+   "source": "Mahabharata, Adi Parva (in some editions)",
+   "group": "Shiva, Parvati and Family",
+   "cover": 2
+  },
+  {
+   "id": "durga-lion",
+   "title": "Durga and Her Lion",
+   "source": "Devi Mahatmya (Markandeya Purana 81 to 93)",
+   "group": "Shiva, Parvati and Family",
+   "cover": 3
+  },
+  {
+   "id": "great-bow",
+   "title": "Rama and the Great Bow",
+   "source": "Ramayana, Bala Kanda 18 and 66 to 73 (Valmiki)",
+   "group": "The Ramayana",
+   "cover": 4
+  },
+  {
+   "id": "into-the-forest",
+   "title": "Into the Forest",
+   "source": "Ramayana, Ayodhya Kanda 19 to 112 (Valmiki)",
+   "group": "The Ramayana",
+   "cover": 2
+  },
+  {
+   "id": "jatayu",
+   "title": "Jatayu the Brave Old Bird",
+   "source": "Ramayana, Aranya Kanda 42 to 52 and 67 to 68 (Valmiki)",
+   "group": "The Ramayana",
+   "cover": 3
+  },
+  {
+   "id": "shabari",
+   "title": "Shabari's Berries",
+   "source": "Ramayana, Aranya Kanda 74 (Valmiki); the tasted berries are from later tellings",
+   "group": "The Ramayana",
+   "cover": 2
+  },
+  {
+   "id": "hanuman-leap",
+   "title": "Hanuman's Great Leap",
+   "source": "Ramayana, Kishkindha Kanda 66 to 67 and Sundara Kanda 1 to 38 (Valmiki)",
+   "group": "The Ramayana",
+   "cover": 2
+  },
+  {
+   "id": "squirrel-bridge",
+   "title": "The Little Squirrel's Bridge",
+   "source": "Ramayana, Yuddha Kanda 21 to 22 (Valmiki); the squirrel is from later regional tellings",
+   "group": "The Ramayana",
+   "cover": 4
+  },
+  {
+   "id": "herb-mountain",
+   "title": "The Mountain of Herbs",
+   "source": "Ramayana, Yuddha Kanda 74 and 101 (Valmiki)",
+   "group": "The Ramayana",
+   "cover": 3
+  },
+  {
+   "id": "rama-comes-home",
+   "title": "Rama Comes Home",
+   "source": "Ramayana, Yuddha Kanda 121 to 128 (Valmiki)",
+   "group": "The Ramayana",
+   "cover": 4
+  },
+  {
+   "id": "baby-river",
+   "title": "A Baby Crosses the River",
+   "source": "Bhagavata Purana 10.3 to 10.5",
+   "group": "Krishna",
+   "cover": 2
+  },
+  {
+   "id": "butter",
+   "title": "Who Took the Butter?",
+   "source": "Bhagavata Purana 10.8 to 10.9",
+   "group": "Krishna",
+   "cover": 2
+  },
+  {
+   "id": "kaliya",
+   "title": "The Dance on the River",
+   "source": "Bhagavata Purana 10.16 to 10.17",
+   "group": "Krishna",
+   "cover": 2
+  },
+  {
+   "id": "govardhan",
+   "title": "The Hill Umbrella",
+   "source": "Bhagavata Purana 10.24 to 10.27",
+   "group": "Krishna",
+   "cover": 4
+  },
+  {
+   "id": "flute",
+   "title": "The Flute in the Forest",
+   "source": "Bhagavata Purana 10.21 (the song of the flute)",
+   "group": "Krishna",
+   "cover": 3
+  },
+  {
+   "id": "sudama",
+   "title": "Sudama's Little Gift",
+   "source": "Bhagavata Purana 10.80 to 10.81",
+   "group": "Krishna",
+   "cover": 4
+  },
+  {
+   "id": "birds-eye",
+   "title": "The Eye of the Bird",
+   "source": "Mahabharata, Adi Parva 134 to 135 (Ganguli numbering to be checked)",
+   "group": "The Mahabharata",
+   "cover": 3
+  },
+  {
+   "id": "bhima-tail",
+   "title": "Bhima and the Monkey's Tail",
+   "source": "Mahabharata, Vana Parva 146 to 151 (Ganguli)",
+   "group": "The Mahabharata",
+   "cover": 4
+  },
+  {
+   "id": "lake-questions",
+   "title": "The Lake That Asked Questions",
+   "source": "Mahabharata, Vana Parva 311 to 312 (Ganguli)",
+   "group": "The Mahabharata",
+   "cover": 3
+  },
+  {
+   "id": "savitri",
+   "title": "Clever, Brave Savitri",
+   "source": "Mahabharata, Vana Parva 291 to 297 (Ganguli)",
+   "group": "The Mahabharata",
+   "cover": 2
+  },
+  {
+   "id": "nala-swan",
+   "title": "Nala and the Golden Swan",
+   "source": "Mahabharata, Vana Parva 52 to 79 (Ganguli)",
+   "group": "The Mahabharata",
+   "cover": 1
+  },
+  {
+   "id": "bharata-lions",
+   "title": "The Boy Who Played with Lions",
+   "source": "Kalidasa, Shakuntala, act 7 (Arthur Ryder translation 1912); Mahabharata, Adi Parva 68 to 75",
+   "group": "The Mahabharata",
+   "cover": 4
+  },
+  {
+   "id": "chariot-talk",
+   "title": "Arjuna and the Chariot",
+   "source": "Bhagavad Gita 1, 2, 6, 11 (Edwin Arnold, 1885)",
+   "group": "The Mahabharata",
+   "cover": 1
+  },
+  {
+   "id": "faithful-dog",
+   "title": "The Dog at Heaven's Gate",
+   "source": "Mahabharata, Mahaprasthanika Parva 1 to 3 (Ganguli)",
+   "group": "The Mahabharata",
+   "cover": 3
+  },
+  {
+   "id": "nachiketa",
+   "title": "Nachiketa's Three Wishes",
+   "source": "Katha Upanishad 1 (Max Muller, 1884)",
+   "group": "Wisdom and Festivals",
+   "cover": 4
+  },
+  {
+   "id": "salt-water",
+   "title": "Salt in the Water",
+   "source": "Chandogya Upanishad 6.12 to 6.13 (Max Muller, 1879)",
+   "group": "Wisdom and Festivals",
+   "cover": 4
+  },
+  {
+   "id": "satyakama",
+   "title": "The Boy Who Told the Truth",
+   "source": "Chandogya Upanishad 4.4 to 4.9 (Max Muller, 1879)",
+   "group": "Wisdom and Festivals",
+   "cover": 3
+  },
+  {
+   "id": "year-of-lights",
+   "title": "A Year of Festivals",
+   "source": "festivals as kept today, varying by region",
+   "group": "Wisdom and Festivals",
+   "cover": 3
+  }
+ ],
+ "look": {
+  "bg": "#f6d59a",
+  "accent": "#f2935a"
+ },
+ "music": {
+  "scale": [
+   0,
+   2,
+   4,
+   7,
+   9
+  ],
+  "on": true
+ },
+ "switches": {},
+ "credits": "Goose sounds: US National Park Service. Other animal sounds and horse steps: CC0 recordings (ESC-50, OpenGameArt). Letters: Noto Sans, SIL Open Font License. The storyteller is a computer voice (Kokoro). Sanskrit words by Claude, not checked by a reader.",
+ "models": [
+  "data/extra.json"
+ ],
+ "sounds": "data/sounds-extra.json"
+}
