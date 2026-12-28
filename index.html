@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Religion games hub</title>
+<meta name="description" content="A home page for 24 shelves of children's 3D story games from religions and traditions around the world, 413 games in all. Pick a shelf by its picture, filter by part of the world, search every story by name or source, or let it pick one. Bright toy-like tiles on a white page with a marigold top. Also called a game library or launcher.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#ffc62e">
+<style>
+@font-face{font-family:"Baloo 2";src:url(fonts/baloo-2-latin-ext-wght-normal.woff2);font-weight:400 800;unicode-range:U+100-2FF,U+1E00-1EFF}
+@font-face{font-family:"Baloo 2";src:url(fonts/baloo-2-latin-wght-normal.woff2);font-weight:400 800;unicode-range:U+0-FF,U+2000-206F}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#231634);--ink:light-dark(#2b1a3f,#fdf3dc);--soft:light-dark(#66577a,#c9b9dd);--top:light-dark(#ffc62e,#4a2a72);--card:light-dark(#fff3cf,#36224f);--act:light-dark(#c42f57,#ff8fab);--on:light-dark(#ffffff,#2b1033)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 "Baloo 2","Trebuchet MS",sans-serif;overflow-x:clip}
+header,main,footer{padding-inline:max(16px,calc(50vw - 620px))}
+header{background:var(--top);padding-block:22px 20px}
+h1{margin:0;font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;text-wrap:balance}
+h2{margin:34px 0 12px;font-size:26px;line-height:1.1;font-weight:800}
+p{margin:4px 0 0;max-width:62ch}
+a{color:inherit}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+input,button,.btn{font:inherit;min-height:48px;border-radius:14px;border:2px solid var(--ink);padding:6px 16px}
+input{flex:1 1 260px;background:var(--bg);color:var(--ink)}
+input::placeholder{color:var(--soft);opacity:1}
+button,.btn{display:inline-flex;align-items:center;cursor:pointer;font-weight:700;text-decoration:none;background:var(--bg);color:var(--ink)}
+.go{background:var(--act);border-color:var(--act);color:var(--on)}
+:focus-visible{outline:4px solid var(--act);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+nav button{min-height:44px;padding:4px 14px}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.tile,.story{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border-radius:20px;overflow:hidden}
+.tile img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.pic{display:block;aspect-ratio:4/3;background-repeat:no-repeat}
+.txt{padding:10px 14px 14px;display:block}
+.txt b{display:block;font-size:19px;line-height:1.15;font-weight:700}
+.txt span{display:block;font-size:15px;line-height:1.3;color:var(--soft);margin-top:4px}
+@media(hover:hover){.tile:hover,.story:hover{outline:4px solid var(--act)}}
+.head{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-block:22px 20px}
+.head img{width:104px;height:104px;border-radius:20px}
+.head h2{margin:0;font-size:clamp(26px,4vw,38px)}
+.head div{flex:1 1 220px}
+footer{margin-top:44px;padding-block:24px 34px;background:var(--card)}
+footer h2{margin-top:0;font-size:22px}
+footer p+h2{margin-top:22px}
+@media(max-width:480px){.bar input{flex-basis:100%}.bar button,.bar .btn{flex:1 1 auto;justify-content:center;white-space:nowrap}nav{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px}nav button{flex:none}.grid{grid-template-columns:1fr 1fr;gap:12px}.txt{padding:8px 10px 12px}.txt b{font-size:17px}.head img{width:76px;height:76px}}
+</style></head><body>
+<header>
+<h1>Religion games hub</h1>
+<p id="count"></p>
+<div class="bar"><input id="find" type="search" placeholder="Find a story, like Jonah or Ganesha" aria-label="Find a story" autocomplete="off"><button id="any" class="go">Pick one for me</button></div>
+</header>
+<main id="main" tabindex="-1" style="outline:0"><p style="padding:30px 0">Loading the shelves…</p></main>
+<footer>
+<h2>For grown-ups</h2>
+<p>Every game was tested by a program at tablet and phone sizes. No reader from any of these faiths has checked the stories yet, and the storyteller is a computer voice.</p>
+
+</footer>
+<script src="data.js"></script>
+<script>{
+const $ = s => document.querySelector(s), main = $('#main'), find = $('#find');
+const esc = t => String(t).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const plain = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[ʻ‘’']/g, '').toLowerCase();
+// on the public site each shelf is a folder; in the private copy it is a page of its own
+const site = typeof SITE !== 'undefined', tab = site ? '' : 'target="_blank" rel="noopener"';
+const url = (s, id) => s.k + '/' + (id ? '#' + id : '');
+const COLS = 5, all = SERIES.flatMap(s => s.stories.map((t, i) => ({ s, t, i, words: plain([t[1], t[2], s.title, s.trad].join(' ')) })));
+let place = '', recent = [];
+try { recent = JSON.parse(localStorage.getItem('hub-recent')) || []; } catch {}
+
+const storyCard = ({ s, t, i }, under) => {
+  const rows = Math.ceil(s.stories.length / COLS), x = i % COLS * 25, y = rows > 1 ? Math.floor(i / COLS) / (rows - 1) * 100 : 0;
+  return `<a class="story" ${tab} data-id="${s.k}/${t[0]}" href="${url(s, (site || t[3]) && t[0])}"><span class="pic" style="background:${s.bg} url(img/${s.k}.jpg) ${x}% ${y}%/${COLS * 100}% ${rows * 100}%"></span><span class="txt"><b>${esc(t[1])}</b><span>${esc(under || t[2])}${site || t[3] ? '' : '. Opens the shelf: tap it there.'}</span></span></a>`;
+};
+const tile = s => `<a class="tile" href="#${s.k}"><img loading="lazy" alt="" width="400" height="400" src="img/${s.k}-tile.jpg"><span class="txt"><b>${esc(s.title)}</b><span>${esc(s.trad)}, ${s.stories.length} games</span></span></a>`;
+
+function home() {
+  const seen = recent.map(id => all.find(a => a.s.k + '/' + a.t[0] === id)).filter(Boolean).slice(0, 4);
+  main.innerHTML = `<nav aria-label="Part of the world">${[['', 'Everywhere'], ...Object.entries(PLACES)].map(([k, n]) => `<button data-place="${k}" aria-pressed="${k === place}">${n}</button>`).join('')}</nav>`
+    + (seen.length && !place ? `<h2>Opened last</h2><div class="grid">${seen.map(a => storyCard(a, a.s.title)).join('')}</div>` : '')
+    + Object.entries(PLACES).filter(([k]) => !place || k === place).map(([k, n]) => `<h2>${n}</h2><div class="grid">${SERIES.filter(s => s.place === k).map(tile).join('')}</div>`).join('');
+}
+function shelf(s) {
+  main.innerHTML = `<div class="head"><img alt="" src="img/${s.k}-tile.jpg"><div><h2>${esc(s.title)}</h2><p>${esc(s.trad)}, ${s.stories.length} games</p></div><a class="btn" href="#home">All shelves</a><a class="btn go" ${tab} href="${url(s)}">Open the whole shelf</a></div><div class="grid">${all.filter(a => a.s === s).map(a => storyCard(a)).join('')}</div>`;
+}
+function results(q) {
+  const w = plain(q).split(/\s+/).filter(Boolean), hit = all.filter(a => w.every(x => a.words.includes(x)));
+  main.innerHTML = `<h2>${hit.length ? hit.length + (hit.length === 1 ? ' story' : ' stories') : 'No story found'}</h2>` + (hit.length ? `<div class="grid">${hit.slice(0, 60).map(a => storyCard(a, a.s.title + ', ' + a.t[2])).join('')}</div>` + (hit.length > 60 ? '<p>Showing the first 60. Add a word to narrow it down.</p>' : '') : '<p>Try a shorter word, or a book such as Genesis or Edda.</p>');
+}
+function draw() {
+  const q = find.value.trim(), s = SERIES.find(s => s.k === location.hash.slice(1));
+  q ? results(q) : s ? shelf(s) : home();
+}
+$('#count').textContent = `${all.length} story games for kids on ${SERIES.length} shelves. Tap a picture to see its stories.`;
+find.addEventListener('input', () => { draw(); window.claude?.hot?.snapshot(() => ({ q: find.value })); });
+addEventListener('hashchange', () => { find.value = ''; draw(); scrollTo(0, 0); });
+document.addEventListener('click', e => {
+  const p = e.target.closest('[data-place]'), a = e.target.closest('[data-id]');
+  if (p) { place = p.dataset.place; draw(); main.querySelector('[aria-pressed=true]').focus(); }
+  if (a) { recent = [a.dataset.id, ...recent.filter(x => x !== a.dataset.id)].slice(0, 12); try { localStorage.setItem('hub-recent', JSON.stringify(recent)); } catch {} }
+});
+$('#any').onclick = () => {
+  const pool = all.filter(a => site || a.t[3]), a = pool[Math.floor(Math.random() * pool.length)];
+  find.value = ''; main.innerHTML = `<h2>How about this one?</h2><div class="grid">${storyCard(a, a.s.title)}</div><p style="margin-top:18px"><button id="back">All shelves</button></p>`;
+  $('#back').onclick = () => { history.replaceState(null, '', '#home'); draw(); }; scrollTo(0, 0);
+};
+const start = d => { if (d?.q) find.value = d.q; draw(); };
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data);
+}</script>
+</body></html>
