@@ -1,0 +1,167 @@
+{
+ "id": "catholic",
+ "title": "Saints, Roses and Bells",
+ "subtitle": "Catholic stories, from Tobias and the angel to white smoke.",
+ "language": "Latin",
+ "dir": "ltr",
+ "font": [
+  "img/native0.woff2"
+ ],
+ "groups": [
+  {
+   "name": "From the Catholic Bible"
+  },
+  {
+   "name": "Saints and their stories"
+  },
+  {
+   "name": "Stories of Mary"
+  },
+  {
+   "name": "Life at church"
+  }
+ ],
+ "stories": [
+  {
+   "id": "tobias",
+   "title": "Tobias and the Angel",
+   "source": "Tobit 5 to 12",
+   "group": "From the Catholic Bible",
+   "cover": 3
+  },
+  {
+   "id": "lunch",
+   "title": "The Angel Who Delivered Lunch",
+   "source": "Daniel 14:30-42",
+   "group": "From the Catholic Bible",
+   "cover": 2
+  },
+  {
+   "id": "nicholas",
+   "title": "Saint Nicholas and the Three Bags",
+   "source": "The Golden Legend, Saint Nicholas",
+   "group": "Saints and their stories",
+   "cover": 5
+  },
+  {
+   "id": "martin",
+   "title": "Half a Cloak",
+   "source": "Sulpitius Severus, Life of Saint Martin",
+   "group": "Saints and their stories",
+   "cover": 2
+  },
+  {
+   "id": "scholastica",
+   "title": "Scholastica's Rainstorm",
+   "source": "Gregory the Great, Dialogues 2:33-34",
+   "group": "Saints and their stories",
+   "cover": 5
+  },
+  {
+   "id": "wolf",
+   "title": "Francis and the Wolf",
+   "source": "The Little Flowers of Saint Francis, Chapter 21",
+   "group": "Saints and their stories",
+   "cover": 3
+  },
+  {
+   "id": "crib",
+   "title": "The First Christmas Crib",
+   "source": "Thomas of Celano, First Life of Saint Francis 84-86",
+   "group": "Saints and their stories",
+   "cover": 4
+  },
+  {
+   "id": "fishes",
+   "title": "The Fish Who Listened",
+   "source": "The Little Flowers of Saint Francis, Chapter 40",
+   "group": "Saints and their stories",
+   "cover": 3
+  },
+  {
+   "id": "porres",
+   "title": "Martin and the Mice",
+   "source": "Traditional stories of Saint Martin de Porres",
+   "group": "Saints and their stories",
+   "cover": 5
+  },
+  {
+   "id": "bosco",
+   "title": "The Boy Who Juggled",
+   "source": "Lives of Saint John Bosco",
+   "group": "Saints and their stories",
+   "cover": 2
+  },
+  {
+   "id": "little-flower",
+   "title": "The Little Flower",
+   "source": "Saint Thérèse, Story of a Soul",
+   "group": "Saints and their stories",
+   "cover": 4
+  },
+  {
+   "id": "guadalupe",
+   "title": "Roses in December",
+   "source": "The story of Our Lady of Guadalupe",
+   "group": "Stories of Mary",
+   "cover": 5
+  },
+  {
+   "id": "bernadette",
+   "title": "Bernadette and the Spring",
+   "source": "Our Lady of Lourdes, 1858",
+   "group": "Stories of Mary",
+   "cover": 3
+  },
+  {
+   "id": "rosary",
+   "title": "A Garland of Roses",
+   "source": "The Rosary and its joyful mysteries",
+   "group": "Stories of Mary",
+   "cover": 5
+  },
+  {
+   "id": "sunday",
+   "title": "Sunday Morning",
+   "source": "The Mass, step by step",
+   "group": "Life at church",
+   "cover": 1
+  },
+  {
+   "id": "seven",
+   "title": "Seven Special Gifts",
+   "source": "The seven sacraments",
+   "group": "Life at church",
+   "cover": 1
+  },
+  {
+   "id": "colors",
+   "title": "The Church Changes Color",
+   "source": "The colors of the church year",
+   "group": "Life at church",
+   "cover": 4
+  },
+  {
+   "id": "smoke",
+   "title": "White Smoke!",
+   "source": "How a pope is chosen",
+   "group": "Life at church",
+   "cover": 4
+  }
+ ],
+ "look": {
+  "bg": "#5a2a3a",
+  "accent": "#ffcf5a"
+ },
+ "music": {
+  "scale": "major",
+  "on": true
+ },
+ "switches": [],
+ "models": [
+  "data/extra.json"
+ ],
+ "credits": "Bible verses: Douay-Rheims, 1899. Other quotes: public domain books named on each last page. Goose sounds: National Park Service. Word letters: EB Garamond (SIL Open Font License).",
+ "search": "Saints, Roses and Bells: eighteen playable 3D story games for young children from Catholic tradition: Tobias and the angel, Saint Nicholas, Francis and the wolf, Our Lady of Guadalupe, Lourdes, the rosary, the Mass and the sacraments. A storyteller reads while the child taps, drags and catches. Each story teaches five or six Latin words, with notes for grown-ups.",
+ "sounds": "data/sounds-extra.json"
+}

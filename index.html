@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Religion games hub</title>
-<meta name="description" content="A home page for 24 shelves of children's 3D story games from religions and traditions around the world, 413 games in all. Pick a shelf by its picture, browse by religion or on one timeline of when each story takes place, search every story by name or source, or let it pick one. Bright toy-like tiles on a white page with a marigold top. Also called a game library or launcher.">
+<meta name="description" content="A home page for 25 shelves of children's 3D story games from religions and traditions around the world, 431 games in all. Pick a shelf by its picture, browse by religion or on one timeline of when each story takes place, search every story by name or source, or let it pick one. Bright toy-like tiles on a white page with a marigold top. Also called a game library or launcher.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#ffc62e">
@@ -81,7 +81,7 @@ const plain = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[
 // on the public site each shelf is a folder; in the private copy it is a page of its own
 const site = typeof SITE !== 'undefined', tab = site ? '' : 'target="_blank" rel="noopener"';
 const url = (s, id) => s.k + '/' + (id ? '#' + id : '');
-const COLS = 5, all = SERIES.flatMap(s => s.stories.map((t, i) => ({ s, t, i, words: plain([t[1], t[2], s.title, s.trad].join(' ')) })));
+const COLS = 5, all = SERIES.flatMap(s => s.stories.map((t, i) => ({ s, t, i, words: plain([t[1], t[2], s.title, s.trad, ...s.also || []].join(' ')) })));
 let view = 'religions', recent = [], open = {};
 const keep = { get: k => { try { return localStorage.getItem(k); } catch {} }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
 view = keep.get('hub-view') === 'timeline' ? 'timeline' : view;
@@ -91,12 +91,15 @@ const storyCard = ({ s, t, i }, under) => {
   const rows = Math.ceil(s.stories.length / COLS), x = i % COLS * 25, y = rows > 1 ? Math.floor(i / COLS) / (rows - 1) * 100 : 0;
   return `<a class="story" ${tab} data-id="${s.k}/${t[0]}" href="${url(s, (site || t[3]) && t[0])}"><span class="pic" style="background:${s.bg} url(img/${s.k}.jpg) ${x}% ${y}%/${COLS * 100}% ${rows * 100}%"></span><span class="txt"><b>${esc(t[1])}</b><span>${under?.html || esc(under || t[2])}${site || t[3] ? '' : '. Opens the shelf: tap it there.'}</span></span></a>`;
 };
-const tile = s => `<a class="tile" href="#${s.k}"><img loading="lazy" alt="" width="400" height="400" src="img/${s.k}-tile.jpg"><span class="txt"><b>${esc(s.trad)}</b><span>${esc(s.title)}, ${s.stories.length} games</span></span></a>`;
+// a shelf that two religions share has a tile under each; its stories are the same ones and count once
+const tiles = SERIES.flatMap(s => s.also ? [[s.trad, s.title, s], [s.also[1], s.also[2] + ' Stories', s]] : [[s.trad, s.title, s]]).sort((a, b) => a[0].localeCompare(b[0]));
+const both = (s, br) => s.also ? `${esc(s.trad)}: ${esc(s.also[0])}${br}${esc(s.also[1])}: ${esc(s.also[2])}` : esc(s.trad);
+const tile = ([trad, title, s]) => `<a class="tile" href="#${s.k}"><img loading="lazy" alt="" width="400" height="400" src="img/${s.k}-tile.jpg"><span class="txt"><b>${esc(trad)}</b><span>${esc(title)}, ${s.stories.length} games</span></span></a>`;
 
 function home() {
   const seen = recent.map(id => all.find(a => a.s.k + '/' + a.t[0] === id)).filter(Boolean).slice(0, 4);
   main.innerHTML = (seen.length ? `<h2>Opened last</h2><div class="grid">${seen.map(a => storyCard(a, a.s.title)).join('')}</div>` : '')
-    + Object.entries(PLACES).map(([k, n]) => `<h2>${n}</h2><div class="grid">${SERIES.filter(s => s.place === k).map(tile).join('')}</div>`).join('');
+    + Object.entries(PLACES).map(([k, n]) => `<h2>${n}</h2><div class="grid">${tiles.filter(t => t[2].place === k).map(tile).join('')}</div>`).join('');
 }
 // the timeline: a story is [id, title, source, flag, age, label, year]. Ages with dates go by year; the others take one story from each religion in turn
 const PARTS = {
@@ -106,7 +109,7 @@ const PARTS = {
 const FEW = 12, turn = {}, line = Object.fromEntries(AGES.map(a => [a[0], []]));
 for (const a of all) { const k = a.s.k + a.t[4]; a.turn = turn[k] = (turn[k] || 0) + 1; line[a.t[4]].push(a); }
 for (const [k, , , part] of AGES) line[k].sort((a, b) => part === 'date' ? a.t[6] - b.t[6] : a.turn - b.turn);
-const inTime = a => storyCard(a, { html: (a.t[5] === 'The story gives no date' ? '' : `<span class="when">${esc(a.t[5])}</span>`) + esc(a.s.trad) });
+const inTime = a => storyCard(a, { html: (a.t[5] === 'The story gives no date' ? '' : `<span class="when">${esc(a.t[5])}</span>`) + both(a.s, '<br>') });
 function timeline() {
   let part = '';
   main.innerHTML = `<nav class="jump" aria-label="Jump along the timeline">${AGES.map(([k, n]) => `<button data-jump="${k}">${n}</button>`).join('')}</nav>` + AGES.map(([k, n, sub, p]) => {
@@ -125,7 +128,7 @@ function mark() {   // lights up the part of the line that is on screen
 }
 addEventListener('scroll', mark, { passive: true });
 function shelf(s) {
-  main.innerHTML = `<div class="head"><img alt="" src="img/${s.k}-tile.jpg"><div><h2>${esc(s.title)}</h2><p>${esc(s.trad)}, ${s.stories.length} games</p></div><a class="btn" href="#religions">All religions</a><a class="btn go" ${tab} href="${url(s)}">Open the whole shelf</a></div><div class="grid">${all.filter(a => a.s === s).map(a => storyCard(a)).join('')}</div>`;
+  main.innerHTML = `<div class="head"><img alt="" src="img/${s.k}-tile.jpg"><div><h2>${esc(s.also ? s.also[0] + ' and ' + s.also[2] + ' Stories' : s.title)}</h2><p>${both(s, '. ')}${s.also ? '. ' : ', '}${s.stories.length} games</p></div><a class="btn" href="#religions">All religions</a><a class="btn go" ${tab} href="${url(s)}">Open the whole shelf</a></div><div class="grid">${all.filter(a => a.s === s).map(a => storyCard(a)).join('')}</div>`;
 }
 function results(q) {
   const w = plain(q).split(/\s+/).filter(Boolean), hit = all.filter(a => w.every(x => a.words.includes(x)));

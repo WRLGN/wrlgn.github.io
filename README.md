@@ -1,6 +1,6 @@
 # Religion story games
 
-A hub page and 24 shelves with 413 short story games for children, from religions and traditions around the world. Plain web pages: nothing to install, no accounts, no tracking.
+A hub page and 25 shelves with 431 short story games for children, from religions and traditions around the world. Plain web pages: nothing to install, no accounts, no tracking.
 
 - `index.html`, `data.js`, `img/`: the hub.
 - One folder per shelf, such as `tenakh/` or `norse/`. A story opens at `<shelf>/#<story>`.
