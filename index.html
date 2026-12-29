@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Religion games hub</title>
-<meta name="description" content="A home page for 24 shelves of children's 3D story games from religions and traditions around the world, 413 games in all. Pick a shelf by its picture, filter by part of the world, search every story by name or source, or let it pick one. Bright toy-like tiles on a white page with a marigold top. Also called a game library or launcher.">
+<meta name="description" content="A home page for 24 shelves of children's 3D story games from religions and traditions around the world, 413 games in all. Pick a shelf by its picture, browse by religion or on one timeline of when each story takes place, search every story by name or source, or let it pick one. Bright toy-like tiles on a white page with a marigold top. Also called a game library or launcher.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#ffc62e">
@@ -26,9 +26,23 @@ input::placeholder{color:var(--soft);opacity:1}
 button,.btn{display:inline-flex;align-items:center;cursor:pointer;font-weight:700;text-decoration:none;background:var(--bg);color:var(--ink)}
 .go{background:var(--act);border-color:var(--act);color:var(--on)}
 :focus-visible{outline:4px solid var(--act);outline-offset:2px}
-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-nav button{min-height:44px;padding:4px 14px}
-nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.views{display:grid;grid-template-columns:1fr 1fr;max-width:460px;margin-top:16px;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--bg)}
+.views a{display:flex;align-items:center;justify-content:center;min-height:50px;padding:4px 10px;font-weight:700;font-size:19px;text-decoration:none;text-align:center}
+.views a[aria-current]{background:var(--ink);color:var(--bg)}
+.views a:focus-visible{outline-offset:-6px}
+.jump{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;background:var(--bg);margin-inline:calc(-1*max(16px,50vw - 620px));padding:10px max(16px,calc(50vw - 620px));scrollbar-width:none}
+.jump button{flex:none;min-height:44px;padding:4px 14px;font-size:16px}
+.jump button[aria-current]{background:var(--ink);color:var(--bg)}
+.part{margin:30px 0 0;padding:14px 18px;border-radius:18px;background:var(--top)}
+.part b{font-size:22px;font-weight:800;line-height:1.15;display:block}
+.age{position:relative;padding:26px 0 8px 44px;scroll-margin-top:64px}
+.age::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:6px;background:var(--top)}
+.age.none::before{background:repeating-linear-gradient(var(--top) 0 12px,transparent 12px 22px)}
+.age::after{content:"";position:absolute;left:0;top:30px;width:24px;height:24px;border-radius:50%;background:var(--act);border:5px solid var(--bg);box-shadow:0 0 0 3px var(--act)}
+.age h2{margin:0}
+.age .grid{margin-top:12px}
+.age .more{margin-top:14px}
+.txt .when{color:var(--ink);font-weight:700}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
 .tile,.story{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border-radius:20px;overflow:hidden}
 .tile img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
@@ -44,17 +58,19 @@ nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 footer{margin-top:44px;padding-block:24px 34px;background:var(--card)}
 footer h2{margin-top:0;font-size:22px}
 footer p+h2{margin-top:22px}
-@media(max-width:480px){.bar input{flex-basis:100%}.bar button,.bar .btn{flex:1 1 auto;justify-content:center;white-space:nowrap}nav{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px}nav button{flex:none}.grid{grid-template-columns:1fr 1fr;gap:12px}.txt{padding:8px 10px 12px}.txt b{font-size:17px}.head img{width:76px;height:76px}}
+@media(max-width:480px){.bar input{flex-basis:100%}.bar button,.bar .btn{flex:1 1 auto;justify-content:center;white-space:nowrap}.grid{grid-template-columns:1fr 1fr;gap:12px}.txt{padding:8px 10px 12px}.txt b{font-size:17px}.age{padding-left:32px}.age::before{left:3px}.age::after{left:-4px;top:32px;width:20px;height:20px}.age .txt b{overflow-wrap:break-word}.head img{width:76px;height:76px}}
 </style></head><body>
 <header>
 <h1>Religion games hub</h1>
 <p id="count"></p>
 <div class="bar"><input id="find" type="search" placeholder="Find a story, like Jonah or Ganesha" aria-label="Find a story" autocomplete="off"><button id="any" class="go">Pick one for me</button></div>
+<nav class="views" aria-label="Two ways to look"><a href="#religions">By religion</a><a href="#timeline">Timeline</a></nav>
 </header>
 <main id="main" tabindex="-1" style="outline:0"><p style="padding:30px 0">Loading the shelves…</p></main>
 <footer>
 <h2>For grown-ups</h2>
 <p>Every game was tested by a program at tablet and phone sizes. No reader from any of these faiths has checked the stories yet, and the storyteller is a computer voice.</p>
+<p>On the timeline, stories sit where they are set, not where they were written down. Many dates are approximate, argued over, or known only from tradition, and a place on the line doesn't say that something did or didn't happen.</p>
 
 </footer>
 <script src="data.js"></script>
@@ -66,46 +82,77 @@ const plain = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[
 const site = typeof SITE !== 'undefined', tab = site ? '' : 'target="_blank" rel="noopener"';
 const url = (s, id) => s.k + '/' + (id ? '#' + id : '');
 const COLS = 5, all = SERIES.flatMap(s => s.stories.map((t, i) => ({ s, t, i, words: plain([t[1], t[2], s.title, s.trad].join(' ')) })));
-let place = '', recent = [];
-try { recent = JSON.parse(localStorage.getItem('hub-recent')) || []; } catch {}
+let view = 'religions', recent = [], open = {};
+const keep = { get: k => { try { return localStorage.getItem(k); } catch {} }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+view = keep.get('hub-view') === 'timeline' ? 'timeline' : view;
+try { recent = JSON.parse(keep.get('hub-recent')) || []; } catch {}
 
 const storyCard = ({ s, t, i }, under) => {
   const rows = Math.ceil(s.stories.length / COLS), x = i % COLS * 25, y = rows > 1 ? Math.floor(i / COLS) / (rows - 1) * 100 : 0;
-  return `<a class="story" ${tab} data-id="${s.k}/${t[0]}" href="${url(s, (site || t[3]) && t[0])}"><span class="pic" style="background:${s.bg} url(img/${s.k}.jpg) ${x}% ${y}%/${COLS * 100}% ${rows * 100}%"></span><span class="txt"><b>${esc(t[1])}</b><span>${esc(under || t[2])}${site || t[3] ? '' : '. Opens the shelf: tap it there.'}</span></span></a>`;
+  return `<a class="story" ${tab} data-id="${s.k}/${t[0]}" href="${url(s, (site || t[3]) && t[0])}"><span class="pic" style="background:${s.bg} url(img/${s.k}.jpg) ${x}% ${y}%/${COLS * 100}% ${rows * 100}%"></span><span class="txt"><b>${esc(t[1])}</b><span>${under?.html || esc(under || t[2])}${site || t[3] ? '' : '. Opens the shelf: tap it there.'}</span></span></a>`;
 };
-const tile = s => `<a class="tile" href="#${s.k}"><img loading="lazy" alt="" width="400" height="400" src="img/${s.k}-tile.jpg"><span class="txt"><b>${esc(s.title)}</b><span>${esc(s.trad)}, ${s.stories.length} games</span></span></a>`;
+const tile = s => `<a class="tile" href="#${s.k}"><img loading="lazy" alt="" width="400" height="400" src="img/${s.k}-tile.jpg"><span class="txt"><b>${esc(s.trad)}</b><span>${esc(s.title)}, ${s.stories.length} games</span></span></a>`;
 
 function home() {
   const seen = recent.map(id => all.find(a => a.s.k + '/' + a.t[0] === id)).filter(Boolean).slice(0, 4);
-  main.innerHTML = `<nav aria-label="Part of the world">${[['', 'Everywhere'], ...Object.entries(PLACES)].map(([k, n]) => `<button data-place="${k}" aria-pressed="${k === place}">${n}</button>`).join('')}</nav>`
-    + (seen.length && !place ? `<h2>Opened last</h2><div class="grid">${seen.map(a => storyCard(a, a.s.title)).join('')}</div>` : '')
-    + Object.entries(PLACES).filter(([k]) => !place || k === place).map(([k, n]) => `<h2>${n}</h2><div class="grid">${SERIES.filter(s => s.place === k).map(tile).join('')}</div>`).join('');
+  main.innerHTML = (seen.length ? `<h2>Opened last</h2><div class="grid">${seen.map(a => storyCard(a, a.s.title)).join('')}</div>` : '')
+    + Object.entries(PLACES).map(([k, n]) => `<h2>${n}</h2><div class="grid">${SERIES.filter(s => s.place === k).map(tile).join('')}</div>`).join('');
 }
+// the timeline: a story is [id, title, source, flag, age, label, year]. Ages with dates go by year; the others take one story from each religion in turn
+const PARTS = {
+  none: ['Stories with no date', 'These stories don\'t say when they happened, or nobody knows. They are in story order: beginnings first, then the tales that come after.'],
+  date: ['Stories with a date', 'Oldest first. Many of these dates are traditions or best guesses, and each card says so.'],
+  any: ['Now, always and one day', 'Things people do every year, words for any time, and stories about the future.'] };
+const FEW = 12, turn = {}, line = Object.fromEntries(AGES.map(a => [a[0], []]));
+for (const a of all) { const k = a.s.k + a.t[4]; a.turn = turn[k] = (turn[k] || 0) + 1; line[a.t[4]].push(a); }
+for (const [k, , , part] of AGES) line[k].sort((a, b) => part === 'date' ? a.t[6] - b.t[6] : a.turn - b.turn);
+const inTime = a => storyCard(a, { html: (a.t[5] === 'The story gives no date' ? '' : `<span class="when">${esc(a.t[5])}</span>`) + esc(a.s.trad) });
+function timeline() {
+  let part = '';
+  main.innerHTML = `<nav class="jump" aria-label="Jump along the timeline">${AGES.map(([k, n]) => `<button data-jump="${k}">${n}</button>`).join('')}</nav>` + AGES.map(([k, n, sub, p]) => {
+    const L = line[k], few = p !== 'date' && !open[k] && L.length > FEW + 4, h = p === part ? '' : `<div class="part"><b>${PARTS[p][0]}</b><p>${PARTS[p][1]}</p></div>`; part = p;
+    return `${h}<section class="age ${p}" id="age-${k}"><h2>${n}</h2><p>${esc(sub)}. ${L.length} stories.</p><div class="grid">${(few ? L.slice(0, FEW) : L).map(inTime).join('')}</div>${few ? `<button class="more" data-more="${k}">Show all ${L.length}</button>` : ''}</section>`;
+  }).join('');
+  mark();
+}
+const go = k => { const e = document.getElementById('age-' + k); if (e) scrollTo(0, e.getBoundingClientRect().top + scrollY - 60); };
+let marked;
+function mark() {   // lights up the part of the line that is on screen
+  const bar = main.querySelector('.jump'); if (!bar) return;
+  let k = AGES[0][0]; for (const e of main.querySelectorAll('.age')) if (e.getBoundingClientRect().top < 140) k = e.id.slice(4);
+  const b = bar.querySelector(`[data-jump=${k}]`); if (b === marked) return; marked?.removeAttribute('aria-current'); marked = b; b.setAttribute('aria-current', 'true');
+  bar.scrollLeft = b.offsetLeft - 16;
+}
+addEventListener('scroll', mark, { passive: true });
 function shelf(s) {
-  main.innerHTML = `<div class="head"><img alt="" src="img/${s.k}-tile.jpg"><div><h2>${esc(s.title)}</h2><p>${esc(s.trad)}, ${s.stories.length} games</p></div><a class="btn" href="#home">All shelves</a><a class="btn go" ${tab} href="${url(s)}">Open the whole shelf</a></div><div class="grid">${all.filter(a => a.s === s).map(a => storyCard(a)).join('')}</div>`;
+  main.innerHTML = `<div class="head"><img alt="" src="img/${s.k}-tile.jpg"><div><h2>${esc(s.title)}</h2><p>${esc(s.trad)}, ${s.stories.length} games</p></div><a class="btn" href="#religions">All religions</a><a class="btn go" ${tab} href="${url(s)}">Open the whole shelf</a></div><div class="grid">${all.filter(a => a.s === s).map(a => storyCard(a)).join('')}</div>`;
 }
 function results(q) {
   const w = plain(q).split(/\s+/).filter(Boolean), hit = all.filter(a => w.every(x => a.words.includes(x)));
   main.innerHTML = `<h2>${hit.length ? hit.length + (hit.length === 1 ? ' story' : ' stories') : 'No story found'}</h2>` + (hit.length ? `<div class="grid">${hit.slice(0, 60).map(a => storyCard(a, a.s.title + ', ' + a.t[2])).join('')}</div>` + (hit.length > 60 ? '<p>Showing the first 60. Add a word to narrow it down.</p>' : '') : '<p>Try a shorter word, or a book such as Genesis or Edda.</p>');
 }
 function draw() {
-  const q = find.value.trim(), s = SERIES.find(s => s.k === location.hash.slice(1));
-  q ? results(q) : s ? shelf(s) : home();
+  const q = find.value.trim(), h = location.hash.slice(1), s = SERIES.find(s => s.k === h);
+  if (h === 'timeline' || h === 'religions') keep.set('hub-view', view = h);
+  for (const a of document.querySelectorAll('.views a')) !q && !s && a.hash === '#' + view ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  q ? results(q) : s ? shelf(s) : view === 'timeline' ? timeline() : home();
 }
-$('#count').textContent = `${all.length} story games for kids on ${SERIES.length} shelves. Tap a picture to see its stories.`;
+$('#count').textContent = `${all.length} story games for kids from religions and traditions around the world. Look by religion, or follow the stories through time.`;
 find.addEventListener('input', () => { draw(); window.claude?.hot?.snapshot(() => ({ q: find.value })); });
 addEventListener('hashchange', () => { find.value = ''; draw(); scrollTo(0, 0); });
+document.querySelector('.views').onclick = () => { find.value = ''; draw(); };   // also when that view is already the address
 document.addEventListener('click', e => {
-  const p = e.target.closest('[data-place]'), a = e.target.closest('[data-id]');
-  if (p) { place = p.dataset.place; draw(); main.querySelector('[aria-pressed=true]').focus(); }
-  if (a) { recent = [a.dataset.id, ...recent.filter(x => x !== a.dataset.id)].slice(0, 12); try { localStorage.setItem('hub-recent', JSON.stringify(recent)); } catch {} }
+  const j = e.target.closest('[data-jump]'), m = e.target.closest('[data-more]'), a = e.target.closest('[data-id]');
+  if (j) go(j.dataset.jump);
+  if (m) { const k = m.dataset.more, L = [...m.parentNode.querySelectorAll('.story')].length; open[k] = 1; m.previousElementSibling.innerHTML = line[k].map(inTime).join(''); m.previousElementSibling.children[L].focus({ preventScroll: true }); m.remove(); }
+  if (a) { recent = [a.dataset.id, ...recent.filter(x => x !== a.dataset.id)].slice(0, 12); keep.set('hub-recent', JSON.stringify(recent)); keep.set('hub-spot', a.closest('.age')?.id.slice(4) || ''); }
 });
 $('#any').onclick = () => {
   const pool = all.filter(a => site || a.t[3]), a = pool[Math.floor(Math.random() * pool.length)];
-  find.value = ''; main.innerHTML = `<h2>How about this one?</h2><div class="grid">${storyCard(a, a.s.title)}</div><p style="margin-top:18px"><button id="back">All shelves</button></p>`;
-  $('#back').onclick = () => { history.replaceState(null, '', '#home'); draw(); }; scrollTo(0, 0);
+  find.value = ''; main.innerHTML = `<h2>How about this one?</h2><div class="grid">${storyCard(a, a.s.title)}</div><p style="margin-top:18px"><button id="back">Back</button></p>`;
+  $('#back').onclick = () => { history.replaceState(null, '', '#' + view); draw(); }; scrollTo(0, 0);
 };
-const start = d => { if (d?.q) find.value = d.q; draw(); };
+const start = d => { if (d?.q) find.value = d.q; draw(); const k = keep.get('hub-spot'); if (k && main.querySelector('.jump')) { go(k); keep.set('hub-spot', ''); const y = scrollY; document.fonts?.ready.then(() => Math.abs(scrollY - y) < 300 && go(k)); } };   // coming back from a story: the same part of the line
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data);
 }</script>
 </body></html>
