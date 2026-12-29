@@ -21,210 +21,210 @@
  "stories": [
   {
    "id": "names",
-   "title": "The Names of Things",
+   "title": "Adam Learns the Names",
    "source": "Quran 2:30-33",
    "group": "Parts 1 to 10",
    "cover": 4
   },
   {
    "id": "ramadan",
-   "title": "The Ramadan Moon",
+   "title": "Ramadan",
    "source": "Quran 2:183-189",
    "group": "Parts 1 to 10",
    "cover": 4
   },
   {
    "id": "seven-ears",
-   "title": "Seven Ears of Grain",
+   "title": "The Parable of the Seven Ears of Grain",
    "source": "Quran 2:261",
    "group": "Parts 1 to 10",
    "cover": 3
   },
   {
    "id": "first-house",
-   "title": "The First House",
+   "title": "Ibrahim and Ismail Build the Kaaba",
    "source": "Quran 3:96; 2:125-127; 14:37",
    "group": "Parts 1 to 10",
    "cover": 4
   },
   {
    "id": "neighbors",
-   "title": "Good Neighbors",
+   "title": "Kindness to Neighbors",
    "source": "Quran 4:36; 4:86",
    "group": "Parts 1 to 10",
    "cover": 3
   },
   {
    "id": "one-life",
-   "title": "One Life",
+   "title": "Saving One Life",
    "source": "Quran 5:32",
    "group": "Parts 1 to 10",
    "cover": 2
   },
   {
    "id": "star-moon-sun",
-   "title": "The Star, the Moon and the Sun",
+   "title": "Ibrahim and the Star, Moon and Sun",
    "source": "Quran 6:75-79",
    "group": "Parts 1 to 10",
    "cover": 4
   },
   {
    "id": "camel-turn",
-   "title": "The Camel's Turn",
+   "title": "Salih and the She-Camel",
    "source": "Quran 7:73-74; 26:155-156",
    "group": "Parts 1 to 10",
    "cover": 3
   },
   {
    "id": "twelve-springs",
-   "title": "Twelve Springs",
+   "title": "Musa and the Twelve Springs",
    "source": "Quran 7:160; 2:60",
    "group": "Parts 1 to 10",
    "cover": 2
   },
   {
    "id": "quiet-cave",
-   "title": "The Quiet Cave",
+   "title": "The Prophet in the Cave",
    "source": "Quran 9:40",
    "group": "Parts 1 to 10",
    "cover": 1
   },
   {
    "id": "through-the-sea",
-   "title": "Through the Sea",
+   "title": "Musa Parts the Sea",
    "source": "Quran 10:90; 20:77; 26:61-66",
    "group": "Parts 11 to 20",
    "cover": 2
   },
   {
    "id": "waves",
-   "title": "Waves Like Mountains",
+   "title": "Nuh and the Ark",
    "source": "Quran 11:36-48; 54:13",
    "group": "Parts 11 to 20",
    "cover": 3
   },
   {
    "id": "yusuf",
-   "title": "Yusuf and the Seven Storehouses",
+   "title": "The Story of Yusuf",
    "source": "Quran 12:4-100",
    "group": "Parts 11 to 20",
    "cover": 3
   },
   {
    "id": "bee",
-   "title": "The Bee's Good Road",
+   "title": "The Verse of the Bee",
    "source": "Quran 16:68-69",
    "group": "Parts 11 to 20",
    "cover": 2
   },
   {
    "id": "sleepers",
-   "title": "The Long Sleep",
+   "title": "The Sleepers of the Cave",
    "source": "Quran 18:9-26",
    "group": "Parts 11 to 20",
    "cover": 2
   },
   {
    "id": "palm",
-   "title": "The Palm Tree and the Stream",
+   "title": "Maryam and the Palm Tree",
    "source": "Quran 19:16-26",
    "group": "Parts 11 to 20",
    "cover": 3
   },
   {
    "id": "water",
-   "title": "Every Living Thing",
+   "title": "Every Living Thing from Water",
    "source": "Quran 21:30-33",
    "group": "Parts 11 to 20",
    "cover": 3
   },
   {
    "id": "lamp",
-   "title": "Light Upon Light",
+   "title": "The Verse of Light",
    "source": "Quran 24:35",
    "group": "Parts 11 to 20",
    "cover": 3
   },
   {
    "id": "ant-hoopoe",
-   "title": "The Ant and the Hoopoe",
+   "title": "Sulayman, the Ant and the Hoopoe",
    "source": "Quran 27:15-44",
    "group": "Parts 11 to 20",
    "cover": 2
   },
   {
    "id": "basket",
-   "title": "The Basket on the River",
+   "title": "Baby Musa in the Basket",
    "source": "Quran 28:7-13; 20:38-40",
    "group": "Parts 11 to 20",
    "cover": 2
   },
   {
    "id": "mustard-seed",
-   "title": "The Mustard Seed",
+   "title": "Luqman's Advice to His Son",
    "source": "Quran 31:12-19",
    "group": "Parts 21 to 30",
    "cover": 4
   },
   {
    "id": "singing-mountains",
-   "title": "The Singing Mountains",
+   "title": "Dawud and the Singing Mountains",
    "source": "Quran 34:10-11; 38:18-19",
    "group": "Parts 21 to 30",
    "cover": 2
   },
   {
    "id": "great-fish",
-   "title": "The Great Fish",
+   "title": "Yunus and the Great Fish",
    "source": "Quran 37:139-148; 21:87-88",
    "group": "Parts 21 to 30",
    "cover": 1
   },
   {
    "id": "kinder-answer",
-   "title": "The Kinder Answer",
+   "title": "Answer Evil with Good",
    "source": "Quran 41:34",
    "group": "Parts 21 to 30",
    "cover": 4
   },
   {
    "id": "ready-to-ride",
-   "title": "Ready to Ride",
+   "title": "The Travel Prayer",
    "source": "Quran 43:12-14",
    "group": "Parts 21 to 30",
    "cover": 2
   },
   {
    "id": "know-each-other",
-   "title": "Hello, World",
+   "title": "Nations and Tribes, Made to Know Each Other",
    "source": "Quran 49:13",
    "group": "Parts 21 to 30",
    "cover": 4
   },
   {
    "id": "two-seas",
-   "title": "Where Two Seas Meet",
+   "title": "Where the Two Seas Meet",
    "source": "Quran 55:19-22",
    "group": "Parts 21 to 30",
    "cover": 4
   },
   {
    "id": "friday",
-   "title": "Friday Morning",
+   "title": "Friday Prayer",
    "source": "Quran 62:9-10",
    "group": "Parts 21 to 30",
    "cover": 4
   },
   {
    "id": "garden",
-   "title": "The Garden That Wouldn't Share",
+   "title": "The Owners of the Garden",
    "source": "Quran 68:17-32",
    "group": "Parts 21 to 30",
    "cover": 1
   },
   {
    "id": "read",
-   "title": "Read!",
+   "title": "The First Revelation",
    "source": "Quran 96:1-5; 97:1-5",
    "group": "Parts 21 to 30",
    "cover": 4

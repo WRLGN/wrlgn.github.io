@@ -30,63 +30,63 @@
  "stories": [
   {
    "id": "fire-and-ice",
-   "title": "Fire and Ice",
+   "title": "Ymir and the Creation of the World",
    "source": "Gylfaginning 4-8; Völuspá 3-4",
    "group": "Beginnings",
    "cover": 2
   },
   {
    "id": "ash-and-elm",
-   "title": "Ash and Elm",
+   "title": "Ask and Embla",
    "source": "Gylfaginning 9-13; Völuspá 17-18",
    "group": "Beginnings",
    "cover": 3
   },
   {
    "id": "world-tree",
-   "title": "The Tree That Holds the World",
+   "title": "Yggdrasil, the World Tree",
    "source": "Gylfaginning 15-16; Völuspá 19-20; Grímnismál 31-35",
    "group": "Beginnings",
    "cover": 1
   },
   {
    "id": "gefjuns-oxen",
-   "title": "Gefjun's Oxen",
+   "title": "Gefjun Plows Out Zealand",
    "source": "Gylfaginning 1",
    "group": "Beginnings",
    "cover": 2
   },
   {
    "id": "odins-runes",
-   "title": "Odin and the Runes",
+   "title": "Odin Discovers the Runes",
    "source": "Hávamál 138-145; Gylfaginning 15; Völuspá 28",
    "group": "Gods and Treasures",
    "cover": 1
   },
   {
    "id": "honey-mead",
-   "title": "The Honey Drink of Poetry",
+   "title": "Odin and the Mead of Poetry",
    "source": "Skáldskaparmál (Bragi's Talk)",
    "group": "Gods and Treasures",
    "cover": 3
   },
   {
    "id": "asgards-wall",
-   "title": "The Horse Who Built a Wall",
+   "title": "The Building of Asgard's Wall",
    "source": "Gylfaginning 42",
    "group": "Gods and Treasures",
    "cover": 5
   },
   {
    "id": "heimdalls-watch",
-   "title": "Heimdall Hears the Grass Grow",
+   "title": "Heimdall, Watchman of the Gods",
    "source": "Gylfaginning 27; Grímnismál 13",
    "group": "Gods and Treasures",
    "cover": 5
   },
   {
    "id": "sifs-hair",
-   "title": "Sif's Golden Hair",
+   "title": "Sif's Hair and the Making of Thor's Hammer",
    "source": "Skáldskaparmál (Loki's wager with the dwarfs)",
    "group": "Gods and Treasures",
    "cover": 4
@@ -100,63 +100,63 @@
   },
   {
    "id": "skadis-choice",
-   "title": "Skadi Picks a Husband by His Feet",
+   "title": "Skadi Marries Njord",
    "source": "Gylfaginning 23; Skáldskaparmál",
    "group": "Gods and Treasures",
    "cover": 1
   },
   {
    "id": "freyr-and-gerd",
-   "title": "Nine Nights for Freyr",
+   "title": "Freyr and Gerd",
    "source": "Gylfaginning 37; Skírnismál 42",
    "group": "Gods and Treasures",
    "cover": 2
   },
   {
    "id": "tyr-and-the-wolf",
-   "title": "Tyr and the Great Big Wolf",
+   "title": "Tyr and Fenrir",
    "source": "Gylfaginning 34",
    "group": "Gods and Treasures",
    "cover": 2
   },
   {
    "id": "thors-wedding",
-   "title": "Thor's Wedding Dress",
+   "title": "Thor Dresses as a Bride",
    "source": "Þrymskviða (whole poem)",
    "group": "Thor",
    "cover": 3
   },
   {
    "id": "utgard-loki",
-   "title": "The Giant's Tricky Contests",
+   "title": "Thor and Utgard-Loki",
    "source": "Gylfaginning 44-47",
    "group": "Thor",
    "cover": 4
   },
   {
    "id": "hymirs-kettle",
-   "title": "The Biggest Fish in the Sea",
+   "title": "Thor Fishes for the Midgard Serpent",
    "source": "Hymiskviða; Gylfaginning 48",
    "group": "Thor",
    "cover": 3
   },
   {
    "id": "hrungnirs-race",
-   "title": "Goldmane and Eight-Legs",
+   "title": "Thor and Hrungnir",
    "source": "Skáldskaparmál (Hrungnir)",
    "group": "Thor",
    "cover": 1
   },
   {
    "id": "geirrods-river",
-   "title": "The River That Wouldn't Stop Rising",
+   "title": "Thor and Geirrod",
    "source": "Skáldskaparmál (Geirröðr); Þórsdrápa",
    "group": "Thor",
    "cover": 3
   },
   {
    "id": "all-wise",
-   "title": "The Dwarf Who Knew Every Word",
+   "title": "Thor and Alviss the Dwarf",
    "source": "Alvíssmál (whole poem)",
    "group": "Thor",
    "cover": 2
@@ -170,28 +170,28 @@
   },
   {
    "id": "hermods-ride",
-   "title": "Hermod's Long Ride",
+   "title": "Hermod's Ride to Hel",
    "source": "Gylfaginning 49",
    "group": "Baldr and Loki",
    "cover": 1
   },
   {
    "id": "lokis-net",
-   "title": "Loki Invents the Net",
+   "title": "The Capture of Loki",
    "source": "Gylfaginning 50",
    "group": "Baldr and Loki",
    "cover": 4
   },
   {
    "id": "green-again",
-   "title": "The World Turns Green Again",
+   "title": "After Ragnarok: The World Turns Green",
    "source": "Völuspá 45-66; Gylfaginning 51-53",
    "group": "The New World",
    "cover": 5
   },
   {
    "id": "sigurds-birds",
-   "title": "Sigurd and the Talking Birds",
+   "title": "Sigurd and Fafnir",
    "source": "Reginsmál, Fáfnismál, Sigrdrífumál; Skáldskaparmál",
    "group": "A Hero",
    "cover": 3

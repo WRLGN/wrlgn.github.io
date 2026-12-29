@@ -22,154 +22,154 @@
  "stories": [
   {
    "id": "gabriel",
-   "title": "The Angel's Good News",
+   "title": "The Annunciation",
    "source": "Luke 1:26-56",
    "group": "The life of Jesus",
    "cover": 2
   },
   {
    "id": "bethlehem",
-   "title": "Born in Bethlehem",
+   "title": "The Birth of Jesus",
    "source": "Luke 2:1-20",
    "group": "The life of Jesus",
    "cover": 5
   },
   {
    "id": "star",
-   "title": "Follow the Star",
+   "title": "The Wise Men and the Star",
    "source": "Matthew 2:1-12",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "templeboy",
-   "title": "The Boy in the Temple",
+   "title": "The Boy Jesus in the Temple",
    "source": "Luke 2:41-52",
    "group": "The life of Jesus",
    "cover": 2
   },
   {
    "id": "jordan",
-   "title": "At the River Jordan",
+   "title": "The Baptism of Jesus",
    "source": "Mark 1:1-11; Matthew 3:1-17",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "nets",
-   "title": "Nets Full of Fish",
+   "title": "The Miraculous Catch of Fish",
    "source": "Luke 5:1-11",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "cana",
-   "title": "The Wedding at Cana",
+   "title": "Jesus Turns Water into Wine",
    "source": "John 2:1-11",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "roof",
-   "title": "Four Friends and a Roof",
+   "title": "The Paralyzed Man Lowered Through the Roof",
    "source": "Mark 2:1-12",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "mountain",
-   "title": "The Mountain Talk",
+   "title": "The Sermon on the Mount",
    "source": "Matthew 5-7",
    "group": "The life of Jesus",
    "cover": 2
   },
   {
    "id": "sower",
-   "title": "The Sower's Seeds",
+   "title": "The Parable of the Sower",
    "source": "Mark 4:1-20",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "storm",
-   "title": "Quiet, Sea!",
+   "title": "Jesus Calms the Storm",
    "source": "Mark 4:35-41",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "talitha",
-   "title": "Little Girl, Get Up",
+   "title": "Jesus Raises Jairus's Daughter",
    "source": "Mark 5:21-43",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "loaves",
-   "title": "Five Loaves, Two Fish",
+   "title": "Jesus Feeds the Five Thousand",
    "source": "John 6:1-21",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "samaritan",
-   "title": "The Good Neighbor",
+   "title": "The Good Samaritan",
    "source": "Luke 10:25-37",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "lostfound",
-   "title": "Lost and Found",
+   "title": "The Lost Sheep and the Lost Coin",
    "source": "Luke 15:1-10",
    "group": "The life of Jesus",
    "cover": 1
   },
   {
    "id": "lostson",
-   "title": "The Father Who Ran",
+   "title": "The Prodigal Son",
    "source": "Luke 15:11-32",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "lazarus",
-   "title": "Lazarus, Come Out",
+   "title": "Jesus Raises Lazarus",
    "source": "Luke 10:38-42; John 11:1-44",
    "group": "The life of Jesus",
    "cover": 5
   },
   {
    "id": "children",
-   "title": "Let the Children Come",
+   "title": "Jesus Blesses the Little Children",
    "source": "Mark 10:13-16; Mark 12:41-44",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "jericho",
-   "title": "Two Friends in Jericho",
+   "title": "Bartimaeus and Zacchaeus",
    "source": "Luke 18:35-19:10",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "palms",
-   "title": "Palm Branch Parade",
+   "title": "Palm Sunday",
    "source": "Matthew 21:1-11; John 12:12-15",
    "group": "The life of Jesus",
    "cover": 3
   },
   {
    "id": "supper",
-   "title": "The Supper Upstairs",
+   "title": "The Last Supper",
    "source": "Luke 22:7-20; John 13:1-35",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "garden",
-   "title": "The Garden Morning",
+   "title": "Easter: The Empty Tomb",
    "source": "Luke 23:44-24:12; John 19:38-20:18",
    "group": "The life of Jesus",
    "cover": 5
@@ -183,147 +183,147 @@
   },
   {
    "id": "breakfast",
-   "title": "Breakfast on the Beach",
+   "title": "Breakfast with the Risen Jesus",
    "source": "John 21:1-19",
    "group": "The life of Jesus",
    "cover": 4
   },
   {
    "id": "pentecost",
-   "title": "Wind and Fire",
+   "title": "Pentecost",
    "source": "Acts 1:6-11; 2:1-42",
    "group": "The first friends of Jesus: Acts",
    "cover": 3
   },
   {
    "id": "gate",
-   "title": "The Beautiful Gate",
+   "title": "Peter Heals the Lame Man",
    "source": "Acts 3:1-10",
    "group": "The first friends of Jesus: Acts",
    "cover": 4
   },
   {
    "id": "chariot",
-   "title": "Philip and the Chariot",
+   "title": "Philip and the Ethiopian",
    "source": "Acts 8:26-40",
    "group": "The first friends of Jesus: Acts",
    "cover": 2
   },
   {
    "id": "damascus",
-   "title": "A Light on the Road",
+   "title": "Paul on the Road to Damascus",
    "source": "Acts 9:1-25",
    "group": "The first friends of Jesus: Acts",
    "cover": 2
   },
   {
    "id": "tabitha",
-   "title": "Tabitha's Sewing Room",
+   "title": "Peter Raises Tabitha",
    "source": "Acts 9:36-43",
    "group": "The first friends of Jesus: Acts",
    "cover": 3
   },
   {
    "id": "angelgate",
-   "title": "Peter and the Angel",
+   "title": "Peter's Escape from Prison",
    "source": "Acts 12:1-17",
    "group": "The first friends of Jesus: Acts",
    "cover": 2
   },
   {
    "id": "songs",
-   "title": "Songs in the Night",
+   "title": "Paul and Silas in Prison",
    "source": "Acts 16:11-40",
    "group": "The first friends of Jesus: Acts",
    "cover": 3
   },
   {
    "id": "shipwreck",
-   "title": "The Ship and the Island",
+   "title": "Paul's Shipwreck on Malta",
    "source": "Acts 27-28",
    "group": "The first friends of Jesus: Acts",
    "cover": 3
   },
   {
    "id": "phoebe",
-   "title": "Phoebe's Delivery",
+   "title": "Phoebe and the Letter to the Romans",
    "source": "Romans 12; 16",
    "group": "Letters to friends, and the last book",
    "cover": 1
   },
   {
    "id": "body",
-   "title": "One Body, Many Parts",
+   "title": "Corinthians: One Body, Many Parts",
    "source": "1 Corinthians 12-13; 2 Corinthians 4:7",
    "group": "Letters to friends, and the last book",
    "cover": 1
   },
   {
    "id": "fruit",
-   "title": "The Fruit Tree",
+   "title": "The Fruit of the Spirit",
    "source": "Galatians 5:22-23",
    "group": "Letters to friends, and the last book",
    "cover": 2
   },
   {
    "id": "armor",
-   "title": "Dress-Up Armor",
+   "title": "The Armor of God",
    "source": "Ephesians 6:10-18",
    "group": "Letters to friends, and the last book",
    "cover": 4
   },
   {
    "id": "lockedroom",
-   "title": "Letters from a Locked Room",
+   "title": "Paul's Letters from Prison",
    "source": "Philippians; Colossians",
    "group": "Letters to friends, and the last book",
    "cover": 2
   },
   {
    "id": "timothy",
-   "title": "Timothy's Scrolls",
+   "title": "Paul's Letters to Timothy",
    "source": "1-2 Thessalonians; 1-2 Timothy; Titus",
    "group": "Letters to friends, and the last book",
    "cover": 3
   },
   {
    "id": "onesimus",
-   "title": "Welcome Him Like Me",
+   "title": "Philemon and Onesimus",
    "source": "Philemon",
    "group": "Letters to friends, and the last book",
    "cover": 4
   },
   {
    "id": "race",
-   "title": "The Great Race",
+   "title": "Hebrews: The Race of Faith",
    "source": "Hebrews 11-12",
    "group": "Letters to friends, and the last book",
    "cover": 2
   },
   {
    "id": "rudder",
-   "title": "The Little Rudder",
+   "title": "James: Taming the Tongue",
    "source": "James 1-3",
    "group": "Letters to friends, and the last book",
    "cover": 4
   },
   {
    "id": "stones",
-   "title": "Living Stones",
+   "title": "First Peter: Living Stones",
    "source": "1 Peter 2; 2 Peter 1",
    "group": "Letters to friends, and the last book",
    "cover": 1
   },
   {
    "id": "love",
-   "title": "Love One Another",
+   "title": "First John: Love One Another",
    "source": "1-3 John; Jude",
    "group": "Letters to friends, and the last book",
    "cover": 2
   },
   {
    "id": "newcity",
-   "title": "The Shining City",
+   "title": "Revelation: The New Jerusalem",
    "source": "Revelation 21-22",
    "group": "Letters to friends, and the last book",
    "cover": 1

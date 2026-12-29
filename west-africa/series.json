@@ -19,21 +19,21 @@
  "stories": [
   {
    "id": "story-box",
-   "title": "How Anansi Got the Stories",
+   "title": "How Anansi Got the Sky God's Stories",
    "source": "West African Folk-Tales, story 1",
    "group": "Akan stories",
    "cover": 5
   },
   {
    "id": "wisdom-pot",
-   "title": "A Pot of All the Wisdom",
+   "title": "Anansi and the Pot of Wisdom",
    "source": "West African Folk-Tales, story 2",
    "group": "Akan stories",
    "cover": 4
   },
   {
    "id": "high-sky",
-   "title": "Why the Sky Is So High",
+   "title": "Why the Sky Is So Far Away",
    "source": "Ashanti Proverbs, proverb 1",
    "group": "Akan stories",
    "cover": 2
@@ -47,28 +47,28 @@
   },
   {
    "id": "hen-and-sand",
-   "title": "The Bird Who Made the Land",
+   "title": "Oranyan and the Rooster Who Made the Land",
    "source": "The History of the Yorubas, page 9",
    "group": "Yoruba stories",
    "cover": 3
   },
   {
    "id": "clay-people",
-   "title": "Obatala Shapes People",
+   "title": "Obatala Shapes People from Clay",
    "source": "Yoruba tradition, with A.B. Ellis, 1894",
    "group": "Yoruba stories",
    "cover": 5
   },
   {
    "id": "rainbow-carrier",
-   "title": "The Rainbow's Job",
+   "title": "Oshumare, the Rainbow",
    "source": "The Yoruba-Speaking Peoples, page 48",
    "group": "Yoruba stories",
    "cover": 4
   },
   {
    "id": "osun-water",
-   "title": "Sweet Water",
+   "title": "Oshun Brings Back the Water",
    "source": "Yoruba tradition, in our own words",
    "group": "Yoruba stories",
    "cover": 4

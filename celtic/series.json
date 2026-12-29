@@ -17,70 +17,70 @@
  "stories": [
   {
    "id": "lugh",
-   "title": "The Man With Every Skill",
+   "title": "Lugh Comes to Tara",
    "source": "Gods and Fighting Men, Part 1, Book 2",
    "group": "Old Irish stories",
    "cover": 2
   },
   {
    "id": "dagda-harp",
-   "title": "The Harp That Comes When Called",
+   "title": "The Dagda's Harp",
    "source": "Gods and Fighting Men, Part 1, Book 2",
    "group": "Old Irish stories",
    "cover": 4
   },
   {
    "id": "swans-of-lir",
-   "title": "The Children Who Were Swans",
+   "title": "The Children of Lir",
    "source": "Gods and Fighting Men, Part 1, Book 5",
    "group": "Old Irish stories",
    "cover": 3
   },
   {
    "id": "salmon",
-   "title": "The Salmon Who Knew Everything",
+   "title": "Finn and the Salmon of Knowledge",
    "source": "Gods and Fighting Men, Part 2, Book 1",
    "group": "Old Irish stories",
    "cover": 3
   },
   {
    "id": "ever-young",
-   "title": "The Land of the Ever Young",
+   "title": "Oisín in Tír na nÓg",
    "source": "Gods and Fighting Men, Part 2, Books 10 and 11",
    "group": "Old Irish stories",
    "cover": 2
   },
   {
    "id": "gwion",
-   "title": "Three Drops of Wisdom",
+   "title": "Gwion and Ceridwen's Cauldron",
    "source": "The Mabinogion, Taliesin",
    "group": "Old Welsh stories",
    "cover": 1
   },
   {
    "id": "oldest-animals",
-   "title": "Ask Someone Older",
+   "title": "Culhwch and the Oldest Animals",
    "source": "The Mabinogion, Kilhwch and Olwen",
    "group": "Old Welsh stories",
    "cover": 1
   },
   {
    "id": "starling",
-   "title": "The Starling's Letter",
+   "title": "Branwen and the Starling",
    "source": "The Mabinogion, Branwen the Daughter of Llyr",
    "group": "Old Welsh stories",
    "cover": 4
   },
   {
    "id": "rhiannon",
-   "title": "The Horse Nobody Could Catch",
+   "title": "Pwyll and Rhiannon",
    "source": "The Mabinogion, Pwyll Prince of Dyved",
    "group": "Old Welsh stories",
    "cover": 4
   },
   {
    "id": "flower-lady",
-   "title": "The Lady Made of Flowers",
+   "title": "Blodeuwedd, the Lady Made of Flowers",
    "source": "The Mabinogion, Math the Son of Mathonwy",
    "group": "Old Welsh stories",
    "cover": 5

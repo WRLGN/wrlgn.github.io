@@ -22,70 +22,70 @@
  "stories": [
   {
    "id": "world-egg",
-   "title": "The World in an Egg",
+   "title": "The Kalevala: The World Egg",
    "source": "The Kalevala, Rune 1",
    "group": "Old Finnish songs",
    "cover": 5
   },
   {
    "id": "barley",
-   "title": "The First Barley",
+   "title": "Väinämöinen Sows the First Barley",
    "source": "The Kalevala, Rune 2",
    "group": "Old Finnish songs",
    "cover": 5
   },
   {
    "id": "song-contest",
-   "title": "The Singing Contest",
+   "title": "Väinämöinen and Joukahainen",
    "source": "The Kalevala, Rune 3",
    "group": "Old Finnish songs",
    "cover": 3
   },
   {
    "id": "sampo",
-   "title": "The Mill That Never Stopped",
+   "title": "Ilmarinen Forges the Sampo",
    "source": "The Kalevala, Rune 10",
    "group": "Old Finnish songs",
    "cover": 5
   },
   {
    "id": "pike-harp",
-   "title": "The Harp From a Fish",
+   "title": "Väinämöinen's Kantele",
    "source": "The Kalevala, Runes 40 and 41",
    "group": "Old Finnish songs",
    "cover": 4
   },
   {
    "id": "hidden-sun",
-   "title": "Who Hid the Sun?",
+   "title": "Louhi Steals the Sun and Moon",
    "source": "The Kalevala, Runes 47 to 49",
    "group": "Old Finnish songs",
    "cover": 6
   },
   {
    "id": "sun-boat",
-   "title": "The Sun's Golden Boat",
+   "title": "Saule, the Latvian Sun Goddess",
    "source": "Latvian songs, in The Mythology of All Races, volume 3",
    "group": "Latvian sun songs",
    "cover": 1
   },
   {
    "id": "house-spirit",
-   "title": "The Little Grandfather Behind the Stove",
+   "title": "The Domovoi",
    "source": "Ralston, pages 119 to 139",
    "group": "Russian spring, summer and home",
    "cover": 4
   },
   {
    "id": "lark-buns",
-   "title": "The Clay Larks",
+   "title": "Russian Lark Buns for Spring",
    "source": "Ralston, page 213",
    "group": "Russian spring, summer and home",
    "cover": 3
   },
   {
    "id": "midsummer",
-   "title": "The Shortest Night",
+   "title": "Midsummer: Kupala Night",
    "source": "Ralston, pages 98 and 236 to 241",
    "group": "Russian spring, summer and home",
    "cover": 3

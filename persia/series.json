@@ -26,70 +26,70 @@
  "stories": [
   {
    "id": "wide-earth",
-   "title": "The World Grows Wider",
+   "title": "Yima Widens the Earth",
    "source": "Vendidad 2:1-19",
    "group": "The Avesta",
    "cover": 1
   },
   {
    "id": "winter-shelter",
-   "title": "Yima's Winter Shelter",
+   "title": "Yima and the Great Winter",
    "source": "Vendidad 2:22-43",
    "group": "The Avesta",
    "cover": 2
   },
   {
    "id": "rooster",
-   "title": "The Rooster and the Dawn",
+   "title": "The Rooster and Bushyasta",
    "source": "Vendidad 18:14-29",
    "group": "The Avesta",
    "cover": 2
   },
   {
    "id": "star-horse",
-   "title": "The Star Who Became a White Horse",
+   "title": "Tishtrya, the Rain Star",
    "source": "Yasht 8:13-33; Bundahish 7",
    "group": "The Avesta",
    "cover": 4
   },
   {
    "id": "laughing-baby",
-   "title": "The Baby Who Laughed",
+   "title": "The Birth of Zoroaster",
    "source": "Dinkard 7:3",
    "group": "The Teacher Zoroaster",
    "cover": 2
   },
   {
    "id": "black-horse",
-   "title": "The King's Black Horse",
+   "title": "Zoroaster Heals the King's Horse",
    "source": "Zartusht-nama, as told by E. W. West; Dinkard 7.4.70",
    "group": "The Teacher Zoroaster",
    "cover": 3
   },
   {
    "id": "stone-spark",
-   "title": "The Spark in the Stone",
+   "title": "Hushang Discovers Fire",
    "source": "The Shahnameh, Hushang",
    "group": "Heroes and New Year",
    "cover": 5
   },
   {
    "id": "simurgh",
-   "title": "The Baby in the Bird's Nest",
+   "title": "Zal and the Simurgh",
    "source": "The Shahnameh, Zal and the Simurgh",
    "group": "Heroes and New Year",
    "cover": 5
   },
   {
    "id": "new-day",
-   "title": "The New Day Table",
+   "title": "Nowruz",
    "source": "A living custom",
    "group": "Heroes and New Year",
    "cover": 5
   },
   {
    "id": "pearl",
-   "title": "The Pearl and the Robe of Light",
+   "title": "The Hymn of the Pearl",
    "source": "The Hymn of the Soul, from the Acts of Thomas",
    "group": "A Faith of Long Ago",
    "cover": 6

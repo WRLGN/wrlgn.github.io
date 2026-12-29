@@ -23,112 +23,112 @@
  "stories": [
   {
    "id": "first-hill",
-   "title": "The First Hill",
+   "title": "Atum and the First Hill",
    "source": "Creation story told at Iunu (Heliopolis); Pyramid Texts",
    "group": "In the beginning",
    "cover": 5
   },
   {
    "id": "good-words",
-   "title": "Ptah's Good Words",
+   "title": "Ptah Creates the World",
    "source": "The Shabaka Stone, from Memphis",
    "group": "In the beginning",
    "cover": 4
   },
   {
    "id": "lift-the-sky",
-   "title": "Shu Lifts the Sky",
+   "title": "Shu Separates Geb and Nut",
    "source": "Pyramid Texts; pictures on coffins and in tombs",
    "group": "In the beginning",
    "cover": 2
   },
   {
    "id": "potter",
-   "title": "Khnum's Potter's Wheel",
+   "title": "Khnum Makes People on His Potter's Wheel",
    "source": "Hymns at the temple of Esna; birth scenes of Queen Hatshepsut",
    "group": "In the beginning",
    "cover": 2
   },
   {
    "id": "five-days",
-   "title": "Thoth Wins Five Days",
+   "title": "Thoth Wins Five Days for Nut",
    "source": "Plutarch, On Isis and Osiris, chapter 12",
    "group": "In the beginning",
    "cover": 2
   },
   {
    "id": "sun-boat",
-   "title": "The Boat of the Sun",
+   "title": "Ra's Sun Boat",
    "source": "Hymns to Ra; Book of the Dead, chapter 15",
    "group": "In the beginning",
    "cover": 3
   },
   {
    "id": "night-boat",
-   "title": "The Night Boat",
+   "title": "Ra's Night Journey",
    "source": "The Book of Gates and the Amduat, royal tombs",
    "group": "Ra and his family",
    "cover": 1
   },
   {
    "id": "secret-name",
-   "title": "Ra's Secret Name",
+   "title": "Isis and the Secret Name of Ra",
    "source": "A healing spell, Turin papyrus 1993",
    "group": "Ra and his family",
    "cover": 3
   },
   {
    "id": "red-river",
-   "title": "The Lioness and the Red River",
+   "title": "Sekhmet and the Red Beer",
    "source": "The Book of the Heavenly Cow, tomb of Seti I and others",
    "group": "Ra and his family",
    "cover": 5
   },
   {
    "id": "lioness-home",
-   "title": "The Lioness Who Went Away",
+   "title": "Tefnut, the Distant Goddess, Comes Home",
    "source": "The Myth of the Sun's Eye, a papyrus in Leiden",
    "group": "Ra and his family",
    "cover": 3
   },
   {
    "id": "bastet-party",
-   "title": "Bastet's Big Boat Party",
+   "title": "The Festival of Bastet",
    "source": "Herodotus, The Histories, book 2, chapter 60",
    "group": "Ra and his family",
    "cover": 1
   },
   {
    "id": "seven-years",
-   "title": "Seven Hungry Years",
+   "title": "King Djoser and the Seven-Year Famine",
    "source": "The Famine Stela, Sehel Island",
    "group": "Ra and his family",
    "cover": 4
   },
   {
    "id": "osiris-farm",
-   "title": "Osiris Teaches the World to Grow",
+   "title": "Osiris Teaches Farming",
    "source": "Plutarch, On Isis and Osiris, chapter 13",
    "group": "Isis, Osiris and Horus",
    "cover": 4
   },
   {
    "id": "isis-searches",
-   "title": "Isis Looks Everywhere",
+   "title": "Isis Searches for Osiris",
    "source": "Plutarch, On Isis and Osiris, chapters 13 to 18",
    "group": "Isis, Osiris and Horus",
    "cover": 5
   },
   {
    "id": "baby-horus",
-   "title": "Baby Horus and the Seven Scorpions",
+   "title": "Isis, Baby Horus and the Seven Scorpions",
    "source": "The Metternich Stela",
    "group": "Isis, Osiris and Horus",
    "cover": 3
   },
   {
    "id": "river-race",
-   "title": "The Great River Race",
+   "title": "The Boat Race of Horus and Set",
    "source": "The Contendings of Horus and Set, Papyrus Chester Beatty 1",
    "group": "Isis, Osiris and Horus",
    "cover": 3
@@ -142,49 +142,49 @@
   },
   {
    "id": "feather",
-   "title": "The Feather of Maat",
+   "title": "The Weighing of the Heart",
    "source": "Book of the Dead, chapters 30B and 125",
    "group": "Isis, Osiris and Horus",
    "cover": 3
   },
   {
    "id": "shipwrecked",
-   "title": "The Sailor and the Golden Snake",
+   "title": "The Shipwrecked Sailor",
    "source": "The Shipwrecked Sailor, papyrus in Moscow, about 1900 BCE",
    "group": "Sailors, kings and dreams",
    "cover": 3
   },
   {
    "id": "prince-dog",
-   "title": "The Prince and the Three Surprises",
+   "title": "The Doomed Prince",
    "source": "The Doomed Prince, Papyrus Harris 500",
    "group": "Sailors, kings and dreams",
    "cover": 3
   },
   {
    "id": "sleepy-sphinx",
-   "title": "The Sphinx in the Sand",
+   "title": "Thutmose and the Dream of the Sphinx",
    "source": "The Dream Stela of Thutmose IV, Giza",
    "group": "Sailors, kings and dreams",
    "cover": 4
   },
   {
    "id": "punt",
-   "title": "The Queen Who Sent Five Ships",
+   "title": "Hatshepsut's Voyage to Punt",
    "source": "Reliefs in the temple of Hatshepsut, Deir el-Bahri",
    "group": "Sailors, kings and dreams",
    "cover": 3
   },
   {
    "id": "aten",
-   "title": "Good Morning, Aten",
+   "title": "Akhenaten and the Hymn to the Aten",
    "source": "The Great Hymn to the Aten, tomb of Ay, Amarna",
    "group": "Sailors, kings and dreams",
    "cover": 1
   },
   {
    "id": "bes-bedtime",
-   "title": "Bes Dances Away Bad Dreams",
+   "title": "Bes, Protector of Sleep",
    "source": "Charms, headrests and magic wands found in homes",
    "group": "Sailors, kings and dreams",
    "cover": 4

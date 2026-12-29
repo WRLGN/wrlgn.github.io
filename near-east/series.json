@@ -21,70 +21,70 @@
  "stories": [
   {
    "id": "marduk",
-   "title": "Marduk Sets the Stars",
+   "title": "Marduk Makes the Heavens",
    "source": "The Babylonian Epic of Creation, tablets 4 to 6",
    "group": "Babylon",
    "cover": 5
   },
   {
    "id": "stolen-tablet",
-   "title": "Who Took the Tablet?",
+   "title": "Zu Steals the Tablet of Destinies",
    "source": "The Legend of Zu",
    "group": "Babylon",
    "cover": 1
   },
   {
    "id": "etana",
-   "title": "The Eagle Ride",
+   "title": "Etana and the Eagle",
    "source": "The Legend of Etana",
    "group": "Babylon",
    "cover": 4
   },
   {
    "id": "adapa",
-   "title": "The Boy Who Stopped the Wind",
+   "title": "Adapa and the South Wind",
    "source": "The Story of Adapa and the South Wind",
    "group": "Babylon",
    "cover": 5
   },
   {
    "id": "baal-house",
-   "title": "A House With a Window",
+   "title": "The Building of Baal's Palace",
    "source": "The Baal tablets from Ugarit",
    "group": "Ugarit",
    "cover": 5
   },
   {
    "id": "lamp-of-gods",
-   "title": "The Sun Goes Looking",
+   "title": "Anat and the Sun Goddess Find Baal",
    "source": "The Baal tablets from Ugarit",
    "group": "Ugarit",
    "cover": 5
   },
   {
    "id": "clay-healer",
-   "title": "Who Can Help King Kirta?",
+   "title": "The Healing of King Kirta",
    "source": "The Kirta tablets from Ugarit",
    "group": "Ugarit",
    "cover": 5
   },
   {
    "id": "bee",
-   "title": "The Bee Who Found the Sleeping God",
+   "title": "Telipinu, the God Who Disappeared",
    "source": "The Telipinu tablets of the Hittites",
    "group": "The Hittites",
    "cover": 5
   },
   {
    "id": "stormy-feast",
-   "title": "The Dragon's Dinner",
+   "title": "Illuyanka, the Dragon at the Feast",
    "source": "The Illuyanka tablets of the Hittites",
    "group": "The Hittites",
    "cover": 4
   },
   {
    "id": "moon-fell",
-   "title": "The Night the Moon Fell Down",
+   "title": "The Moon That Fell from Heaven",
    "source": "The Moon That Fell from Heaven, Hattic and Hittite tablets",
    "group": "The Hittites",
    "cover": 2

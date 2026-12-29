@@ -27,168 +27,168 @@
  "stories": [
   {
    "id": "beginning",
-   "title": "Out of the Gap",
+   "title": "Chaos, Gaia and Ouranos",
    "source": "Theogony 104 to 138",
    "group": "How the World Began",
    "cover": 1
   },
   {
    "id": "zeus",
-   "title": "The Baby in the Cave",
+   "title": "The Birth of Zeus",
    "source": "Theogony 453 to 506; Apollodorus 1.1.5 to 1.2.1",
    "group": "How the World Began",
    "cover": 2
   },
   {
    "id": "olympus",
-   "title": "Thunder on Olympus",
+   "title": "The War with the Titans",
    "source": "Theogony 617 to 720; Apollodorus 1.2.1; Iliad 15.187 to 193",
    "group": "How the World Began",
    "cover": 4
   },
   {
    "id": "prometheus",
-   "title": "The Stolen Spark",
+   "title": "Prometheus Steals Fire",
    "source": "Theogony 507 to 616; Works and Days 42 to 58; Apollodorus 1.7.1",
    "group": "How the World Began",
    "cover": 4
   },
   {
    "id": "pandora",
-   "title": "Pandora's Jar",
+   "title": "Pandora's Box",
    "source": "Works and Days 59 to 105",
    "group": "How the World Began",
    "cover": 3
   },
   {
    "id": "athens",
-   "title": "Two Gifts for a City",
+   "title": "Athena and Poseidon Compete for Athens",
    "source": "Apollodorus 3.14.1; Pausanias 1.24.5, 1.26.5",
    "group": "How the World Began",
    "cover": 4
   },
   {
    "id": "delos",
-   "title": "The Island That Floated",
+   "title": "The Birth of Apollo and Artemis",
    "source": "Homeric Hymn to Apollo 1 to 139; Apollodorus 1.4.1",
    "group": "Gods and Goddesses",
    "cover": 4
   },
   {
    "id": "baby-hermes",
-   "title": "The Baby Who Stole the Cows",
+   "title": "Baby Hermes Steals Apollo's Cattle",
    "source": "Homeric Hymn to Hermes",
    "group": "Gods and Goddesses",
    "cover": 2
   },
   {
    "id": "persephone",
-   "title": "Why Winter Comes",
+   "title": "Demeter and Persephone",
    "source": "Homeric Hymn to Demeter",
    "group": "Gods and Goddesses",
    "cover": 1
   },
   {
    "id": "dionysus",
-   "title": "The Ship That Grew Grapes",
+   "title": "Dionysus and the Pirates",
    "source": "Homeric Hymn to Dionysus",
    "group": "Gods and Goddesses",
    "cover": 3
   },
   {
    "id": "arachne",
-   "title": "The Weaving Contest",
+   "title": "Athena and Arachne",
    "source": "Ovid, Metamorphoses 6.1 to 145",
    "group": "Mortals and Magic",
    "cover": 4
   },
   {
    "id": "echo",
-   "title": "Echo in the Hills",
+   "title": "Echo and Narcissus",
    "source": "Ovid, Metamorphoses 3.339 to 510; Homeric Hymn to Pan 19 to 21",
    "group": "Mortals and Magic",
    "cover": 1
   },
   {
    "id": "midas",
-   "title": "The Golden Touch",
+   "title": "King Midas and the Golden Touch",
    "source": "Ovid, Metamorphoses 11.85 to 193",
    "group": "Mortals and Magic",
    "cover": 2
   },
   {
    "id": "orpheus",
-   "title": "The Song That Moved Stones",
+   "title": "Orpheus and Eurydice",
    "source": "Ovid, Metamorphoses 10.1 to 85; Apollodorus 1.3.2",
    "group": "Mortals and Magic",
    "cover": 1
   },
   {
    "id": "perseus",
-   "title": "Perseus and the Mirror Shield",
+   "title": "Perseus and Medusa",
    "source": "Apollodorus 2.4.1 to 2.4.4",
    "group": "Heroes",
    "cover": 4
   },
   {
    "id": "pegasus",
-   "title": "The Winged Horse",
+   "title": "Bellerophon and Pegasus",
    "source": "Apollodorus 2.3.1 to 2.3.2; Pausanias 2.4.1; Iliad 6.179 to 183",
    "group": "Heroes",
    "cover": 3
   },
   {
    "id": "heracles",
-   "title": "Twelve Big Jobs",
+   "title": "The Twelve Labors of Heracles",
    "source": "Apollodorus 2.5.1 to 2.5.12",
    "group": "Heroes",
    "cover": 1
   },
   {
    "id": "argo",
-   "title": "The Golden Fleece",
+   "title": "Jason and the Argonauts",
    "source": "Apollodorus 1.9.16 to 1.9.23; Argonautica 1, 2 and 4",
    "group": "Heroes",
    "cover": 3
   },
   {
    "id": "atalanta",
-   "title": "The Fastest Runner",
+   "title": "Atalanta and the Golden Apples",
    "source": "Apollodorus 3.9.2; Ovid, Metamorphoses 10.560 to 680",
    "group": "Heroes",
    "cover": 4
   },
   {
    "id": "theseus",
-   "title": "The Thread in the Labyrinth",
+   "title": "Theseus and the Minotaur",
    "source": "Apollodorus, Epitome 1.7 to 1.10; Plutarch, Theseus 15 to 22",
    "group": "Heroes",
    "cover": 3
   },
   {
    "id": "icarus",
-   "title": "Wings of Wax",
+   "title": "Daedalus and Icarus",
    "source": "Ovid, Metamorphoses 8.183 to 235; Apollodorus, Epitome 1.12 to 1.13",
    "group": "Heroes",
    "cover": 3
   },
   {
    "id": "horse",
-   "title": "The Wooden Horse",
+   "title": "The Trojan Horse",
    "source": "Odyssey 8.492 to 515; Apollodorus, Epitome 5.14 to 5.20",
    "group": "Troy and the Way Home",
    "cover": 4
   },
   {
    "id": "cyclops",
-   "title": "My Name Is Nobody",
+   "title": "Odysseus and the Cyclops",
    "source": "Odyssey 9.105 to 566",
    "group": "Troy and the Way Home",
    "cover": 3
   },
   {
    "id": "home",
-   "title": "The Long Way Home",
+   "title": "Odysseus Comes Home to Ithaca",
    "source": "Odyssey 10, 12, 17, 21 and 23",
    "group": "Troy and the Way Home",
    "cover": 5

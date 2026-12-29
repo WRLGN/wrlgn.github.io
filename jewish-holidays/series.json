@@ -25,105 +25,105 @@
  "stories": [
   {
    "id": "shabbat",
-   "title": "Shabbat Is Coming",
+   "title": "Shabbat",
    "source": "Friday night at home",
    "group": "Every week and month",
    "cover": 4
   },
   {
    "id": "havdalah",
-   "title": "Goodbye, Shabbat",
+   "title": "Havdalah",
    "source": "Saturday night at home",
    "group": "Every week and month",
    "cover": 4
   },
   {
    "id": "newmoon",
-   "title": "Hello, New Moon",
+   "title": "Rosh Chodesh",
    "source": "Rosh Chodesh, the start of each month",
    "group": "Every week and month",
    "cover": 1
   },
   {
    "id": "roshhashanah",
-   "title": "Happy Birthday, World",
+   "title": "Rosh Hashanah",
    "source": "Rosh Hashanah, the first days of Tishrei",
    "group": "Fall",
    "cover": 3
   },
   {
    "id": "yomkippur",
-   "title": "The Quiet Day",
+   "title": "Yom Kippur",
    "source": "Yom Kippur, the tenth of Tishrei",
    "group": "Fall",
    "cover": 2
   },
   {
    "id": "sukkot",
-   "title": "The Little House of Leaves",
+   "title": "Sukkot",
    "source": "Sukkot, seven days from the fifteenth of Tishrei",
    "group": "Fall",
    "cover": 2
   },
   {
    "id": "simchattorah",
-   "title": "Dance with the Torah",
+   "title": "Simchat Torah",
    "source": "Shemini Atzeret and Simchat Torah, right after Sukkot",
    "group": "Fall",
    "cover": 3
   },
   {
    "id": "hanukkah",
-   "title": "Eight Nights of Light",
+   "title": "Hanukkah",
    "source": "Hanukkah, eight nights from the twenty-fifth of Kislev",
    "group": "Winter",
    "cover": 5
   },
   {
    "id": "tubishvat",
-   "title": "Happy Birthday, Trees",
+   "title": "Tu BiShvat",
    "source": "Tu BiShvat, the fifteenth of Shevat",
    "group": "Winter",
    "cover": 1
   },
   {
    "id": "purim",
-   "title": "The Noisiest Day",
+   "title": "Purim",
    "source": "Purim, the fourteenth of Adar",
    "group": "Spring",
    "cover": 2
   },
   {
    "id": "passover",
-   "title": "The Night of Questions",
+   "title": "The Passover Seder",
    "source": "Passover, Pesach, from the fifteenth of Nisan",
    "group": "Spring",
    "cover": 4
   },
   {
    "id": "lagbaomer",
-   "title": "The Bonfire Day",
+   "title": "Lag BaOmer",
    "source": "The counting of the Omer, and its thirty-third day",
    "group": "Spring",
    "cover": 3
   },
   {
    "id": "shavuot",
-   "title": "Flowers on the Mountain",
+   "title": "Shavuot",
    "source": "Shavuot, the sixth of Sivan",
    "group": "Spring",
    "cover": 2
   },
   {
    "id": "tishabav",
-   "title": "The Day We Remember",
+   "title": "Tisha B'Av",
    "source": "Tisha B'Av, the ninth of Av",
    "group": "Summer",
    "cover": 3
   },
   {
    "id": "littledays",
-   "title": "Little Days, Big Joy",
+   "title": "Mimouna, Tu B'Av and Sigd",
    "source": "Smaller days around the Jewish year",
    "group": "Summer",
    "cover": 1

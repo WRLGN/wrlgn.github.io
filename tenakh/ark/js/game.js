@@ -205,7 +205,7 @@ function on(ev, x) {
   else if (ev === 'asleep') { goal.lamp = 7; goal.key = .5; }
   else if (ev === 'close') { snd.play('done'); if (x === 1 || x === 6) cheer(1.4); if (x === 5) { rate = .5; water(.16, -4.5); } }
   else if (ev === 'turn') { if (x === 5) { rate = .9; water(.16, 0); } }
-  else if (ev === 'end') $('#end').classList.add('on');
+  else if (ev === 'end') { save.done = 1; keep(); $('#end').classList.add('on'); }
 }
 const food = () => { const g = sim.guest; if (!g || !sim.playing) return; snd.say(['animal.' + g + (sim.little ? '.little' : '') + '.food']); };
 function birdBack(id) {

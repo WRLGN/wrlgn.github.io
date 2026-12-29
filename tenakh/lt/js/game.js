@@ -224,7 +224,7 @@ let shake = 0; function on(ev, x) {
   else if (ev === 'people') { face(6, 50); view.zt = 1; folk(); snd.play('people'); }
   else if (ev === 'close') { snd.play('done'); if (x === 1) { goal.dark = 0; goal.split = 1; } if (x === 2) { goal.blue = 1; goal.air = 1; } pips.classList.remove('off'); }
   else if (ev === 'night') { goal.eve = 1; goal.key *= .25; goal.hemi = .8; }
-  else if (ev === 'end') { $('#end').classList.add('on'); }
+  else if (ev === 'end') { { save.done = 1; keep(); $('#end').classList.add('on'); } }
 }
 function preload(d) { const L = Object.keys(snd.lines), p = L.filter(k => k.startsWith(`d${d}.`) === true && k.includes('little') === sim.little); snd.preload(p); if (d >= 5) snd.preload(L.filter(k => k.startsWith('animal.') && k.endsWith('little') === sim.little)); snd.preload(L.filter(k => k.startsWith('n.'))); if (d === 1) snd.preload(['quote']); }
 // ---- gentle hints: a hand shows the move

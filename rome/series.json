@@ -23,63 +23,63 @@
  "stories": [
   {
    "id": "two-faces",
-   "title": "The God With Two Faces",
+   "title": "Janus, the God with Two Faces",
    "source": "Ovid, Fasti 1",
    "group": "Gods of Home and Garden",
    "cover": 5
   },
   {
    "id": "vesta",
-   "title": "Keep the Fire Glowing",
+   "title": "Vesta and the Sacred Fire",
    "source": "Ovid, Fasti 6",
    "group": "Gods of Home and Garden",
    "cover": 1
   },
   {
    "id": "pomona",
-   "title": "The Orchard Visitor",
+   "title": "Pomona and Vertumnus",
    "source": "Ovid, Metamorphoses 14",
    "group": "Gods of Home and Garden",
    "cover": 2
   },
   {
    "id": "golden-bough",
-   "title": "The Golden Bough",
+   "title": "Aeneas and the Golden Bough",
    "source": "Virgil, Aeneid 6",
    "group": "How Rome Began",
    "cover": 5
   },
   {
    "id": "wolf-twins",
-   "title": "The Wolf and the Twins",
+   "title": "Romulus and Remus",
    "source": "Ovid, Fasti 2 and 3",
    "group": "How Rome Began",
    "cover": 4
   },
   {
    "id": "twelve-shields",
-   "title": "The Shield That Fell From the Sky",
+   "title": "Numa and the Shield from the Sky",
    "source": "Ovid, Fasti 3",
    "group": "How Rome Began",
    "cover": 4
   },
   {
    "id": "geese",
-   "title": "The Geese Who Saved Rome",
+   "title": "Juno's Geese Save Rome",
    "source": "Livy, History of Rome 5",
    "group": "How Rome Began",
    "cover": 4
   },
   {
    "id": "two-trees",
-   "title": "The Kind Old Couple",
+   "title": "Baucis and Philemon",
    "source": "Ovid, Metamorphoses 8",
    "group": "Small and Kind",
    "cover": 5
   },
   {
    "id": "psyche",
-   "title": "Psyche and the Ants",
+   "title": "Cupid and Psyche",
    "source": "Apuleius, The Golden Ass 6",
    "group": "Small and Kind",
    "cover": 3

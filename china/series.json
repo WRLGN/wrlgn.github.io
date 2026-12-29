@@ -22,63 +22,63 @@
  "stories": [
   {
    "id": "pangu",
-   "title": "The Giant in the Egg",
+   "title": "Pangu Creates the World",
    "source": "Myths and Legends of China, chapter 3",
    "group": "When the World Was New",
    "cover": 4
   },
   {
    "id": "nuwa-people",
-   "title": "Nüwa Makes People",
+   "title": "Nüwa Creates People",
    "source": "Fengsu Tongyi, an old book of customs",
    "group": "When the World Was New",
    "cover": 3
   },
   {
    "id": "sky-mender",
-   "title": "The Woman Who Mended the Sky",
+   "title": "Nüwa Mends the Sky",
    "source": "Myths and Legends of China, chapter 3",
    "group": "When the World Was New",
    "cover": 4
   },
   {
    "id": "ten-suns",
-   "title": "Ten Suns",
+   "title": "Hou Yi and the Ten Suns",
    "source": "Myths and Legends of China, chapter 6",
    "group": "Sun, Moon and Stars",
    "cover": 4
   },
   {
    "id": "moon-lady",
-   "title": "The Lady in the Moon",
+   "title": "Chang'e Flies to the Moon",
    "source": "Myths and Legends of China, chapter 6",
    "group": "Sun, Moon and Stars",
    "cover": 3
   },
   {
    "id": "magpie-bridge",
-   "title": "The Bridge of Birds",
+   "title": "The Cowherd and the Weaver Girl",
    "source": "Myths and Legends of China, chapter 6",
    "group": "Sun, Moon and Stars",
    "cover": 5
   },
   {
    "id": "yu-flood",
-   "title": "Yu and the Great Flood",
+   "title": "Yu the Great and the Flood",
    "source": "The Shu King, Books of Yu and Xia",
    "group": "Rivers, Races and New Year",
    "cover": 1
   },
   {
    "id": "great-race",
-   "title": "The Great Race",
+   "title": "The Great Race of the Zodiac",
    "source": "A folk story told all over China",
    "group": "Rivers, Races and New Year",
    "cover": 2
   },
   {
    "id": "kitchen-god",
-   "title": "Honey for the Kitchen God",
+   "title": "The Kitchen God",
    "source": "Myths and Legends of China, chapters 1 and 3",
    "group": "Rivers, Races and New Year",
    "cover": 5

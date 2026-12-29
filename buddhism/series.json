@@ -20,70 +20,70 @@
  "stories": [
   {
    "id": "sandy-road",
-   "title": "Water Under the Sand",
+   "title": "The Sandy Road",
    "source": "Jātaka 2, Vaṇṇupatha",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "mouse-merchant",
-   "title": "One Small Thing",
+   "title": "The Mouse Merchant",
    "source": "Jātaka 4, Cūḷaseṭṭhi",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "banyan-deer",
-   "title": "The Banyan Deer",
+   "title": "The Banyan Deer King",
    "source": "Jātaka 12, Nigrodhamiga",
    "group": "Long ago: the earlier lives",
    "cover": 2
   },
   {
    "id": "elephant-and-dog",
-   "title": "The Elephant's Best Friend",
+   "title": "The Elephant and the Dog",
    "source": "Jātaka 27, Abhiṇha",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "kind-words",
-   "title": "The Ox Who Liked Kind Words",
+   "title": "The Ox Who Won the Bet",
    "source": "Jātaka 28, Nandivisāla",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "quails-and-net",
-   "title": "All Together, Up!",
+   "title": "The Quails and the Net",
    "source": "Jātaka 33, Sammodamāna",
    "group": "Long ago: the earlier lives",
    "cover": 2
   },
   {
    "id": "little-quail",
-   "title": "The Little Quail and the Fire",
+   "title": "The Baby Quail and the Forest Fire",
    "source": "Jātaka 35, Vaṭṭaka",
    "group": "Long ago: the earlier lives",
    "cover": 2
   },
   {
    "id": "who-is-oldest",
-   "title": "Who Is the Oldest?",
+   "title": "The Partridge, the Monkey and the Elephant",
    "source": "Jātaka 37, Tittira",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "monkey-crocodile",
-   "title": "The Monkey's Heart",
+   "title": "The Monkey and the Crocodile",
    "source": "Jātaka 208, Suṃsumāra",
    "group": "Long ago: the earlier lives",
    "cover": 2
   },
   {
    "id": "talkative-tortoise",
-   "title": "The Tortoise Who Couldn't Stop Talking",
+   "title": "The Talkative Tortoise",
    "source": "Jātaka 215, Kacchapa",
    "group": "Long ago: the earlier lives",
    "cover": 1
@@ -104,140 +104,140 @@
   },
   {
    "id": "great-big-noise",
-   "title": "Thud!",
+   "title": "The Timid Hare and the Big Noise",
    "source": "Jātaka 322, Duddubha",
    "group": "Long ago: the earlier lives",
    "cover": 2
   },
   {
    "id": "monkey-bridge",
-   "title": "The Monkey Bridge",
+   "title": "The Monkey King's Bridge",
    "source": "Jātaka 407, Mahākapi",
    "group": "Long ago: the earlier lives",
    "cover": 3
   },
   {
    "id": "faithful-parrot",
-   "title": "The Parrot Who Stayed",
+   "title": "The Faithful Parrot",
    "source": "Jātaka 429, Mahāsuka",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "white-elephant",
-   "title": "The White Elephant's Mother",
+   "title": "The White Elephant and His Blind Mother",
    "source": "Jātaka 455, Mātuposaka",
    "group": "Long ago: the earlier lives",
    "cover": 4
   },
   {
    "id": "lumbini",
-   "title": "The Garden at Lumbinī",
+   "title": "The Birth of the Buddha",
    "source": "Sutta Nipāta 3.11 and the Nidānakathā",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "wounded-swan",
-   "title": "Whose Swan Is It?",
+   "title": "Siddhartha and the Swan",
    "source": "A later northern tale; not in the Pali canon",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "rose-apple",
-   "title": "Under the Rose-Apple Tree",
+   "title": "Siddhartha Under the Rose-Apple Tree",
    "source": "Majjhima Nikāya 36 and the Nidānakathā",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "four-sights",
-   "title": "Four Rides Outside",
+   "title": "The Four Sights",
    "source": "Dīgha Nikāya 14 and the Nidānakathā",
    "group": "The life of the Buddha",
    "cover": 2
   },
   {
    "id": "great-going-forth",
-   "title": "Kanthaka Runs by Night",
+   "title": "Siddhartha Leaves the Palace",
    "source": "Nidānakathā; Majjhima Nikāya 26",
    "group": "The life of the Buddha",
    "cover": 2
   },
   {
    "id": "milk-rice",
-   "title": "Sujātā's Bowl of Milk-Rice",
+   "title": "Sujata's Milk-Rice",
    "source": "Nidānakathā",
    "group": "The life of the Buddha",
    "cover": 3
   },
   {
    "id": "bodhi-tree",
-   "title": "The Night Under the Bodhi Tree",
+   "title": "The Buddha's Enlightenment",
    "source": "Majjhima Nikāya 36; Dhammapada 387; Nidānakathā",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "mucalinda",
-   "title": "The Serpent King's Umbrella",
+   "title": "Mucalinda Shelters the Buddha",
    "source": "Udāna 2.1",
    "group": "The life of the Buddha",
    "cover": 2
   },
   {
    "id": "deer-park",
-   "title": "The Wheel in the Deer Park",
+   "title": "The First Teaching at the Deer Park",
    "source": "Saṁyutta Nikāya 56.11",
    "group": "The life of the Buddha",
    "cover": 3
   },
   {
    "id": "mustard-seed",
-   "title": "The Mustard Seed",
+   "title": "Kisā Gotamī and the Mustard Seed",
    "source": "Commentary to Dhammapada 114; Kisā Gotamī",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "nalagiri",
-   "title": "The Angry Elephant",
+   "title": "The Buddha and the Elephant Nalagiri",
    "source": "Vinaya, Cullavagga 7",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "angulimala",
-   "title": "The Man Who Stopped",
+   "title": "The Buddha and Angulimala",
    "source": "Majjhima Nikāya 86",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "forest-friends",
-   "title": "The Elephant, the Monkey and the Honey",
+   "title": "The Buddha, the Elephant and the Monkey",
    "source": "Udāna 4.5; the monkey from the Dhammapada commentary",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "handful-of-leaves",
-   "title": "A Handful of Leaves",
+   "title": "The Buddha's Handful of Leaves",
    "source": "Saṁyutta Nikāya 56.31",
    "group": "The life of the Buddha",
    "cover": 4
   },
   {
    "id": "metta",
-   "title": "Friends With the Forest",
+   "title": "The Mettā Sutta",
    "source": "Commentary to Sutta Nipāta 1.8",
    "group": "The life of the Buddha",
    "cover": 2
   },
   {
    "id": "two-sal-trees",
-   "title": "Between Two Sal Trees",
+   "title": "The Buddha's Parinirvana",
    "source": "Dīgha Nikāya 16",
    "group": "The life of the Buddha",
    "cover": 2

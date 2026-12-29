@@ -24,126 +24,126 @@
  "stories": [
   {
    "id": "tobias",
-   "title": "Tobias and the Angel",
+   "title": "Tobias and the Angel Raphael",
    "source": "Tobit 5 to 12",
    "group": "From the Catholic Bible",
    "cover": 3
   },
   {
    "id": "lunch",
-   "title": "The Angel Who Delivered Lunch",
+   "title": "Habakkuk Feeds Daniel in the Lions' Den",
    "source": "Daniel 14:30-42",
    "group": "From the Catholic Bible",
    "cover": 2
   },
   {
    "id": "nicholas",
-   "title": "Saint Nicholas and the Three Bags",
+   "title": "Saint Nicholas and the Three Bags of Gold",
    "source": "The Golden Legend, Saint Nicholas",
    "group": "Saints and their stories",
    "cover": 5
   },
   {
    "id": "martin",
-   "title": "Half a Cloak",
+   "title": "Saint Martin Shares His Cloak",
    "source": "Sulpitius Severus, Life of Saint Martin",
    "group": "Saints and their stories",
    "cover": 2
   },
   {
    "id": "scholastica",
-   "title": "Scholastica's Rainstorm",
+   "title": "Saint Scholastica and Saint Benedict",
    "source": "Gregory the Great, Dialogues 2:33-34",
    "group": "Saints and their stories",
    "cover": 5
   },
   {
    "id": "wolf",
-   "title": "Francis and the Wolf",
+   "title": "Saint Francis and the Wolf of Gubbio",
    "source": "The Little Flowers of Saint Francis, Chapter 21",
    "group": "Saints and their stories",
    "cover": 3
   },
   {
    "id": "crib",
-   "title": "The First Christmas Crib",
+   "title": "Saint Francis and the First Nativity Scene",
    "source": "Thomas of Celano, First Life of Saint Francis 84-86",
    "group": "Saints and their stories",
    "cover": 4
   },
   {
    "id": "fishes",
-   "title": "The Fish Who Listened",
+   "title": "Saint Anthony Preaches to the Fish",
    "source": "The Little Flowers of Saint Francis, Chapter 40",
    "group": "Saints and their stories",
    "cover": 3
   },
   {
    "id": "porres",
-   "title": "Martin and the Mice",
+   "title": "Saint Martin de Porres and the Mice",
    "source": "Traditional stories of Saint Martin de Porres",
    "group": "Saints and their stories",
    "cover": 5
   },
   {
    "id": "bosco",
-   "title": "The Boy Who Juggled",
+   "title": "Saint John Bosco",
    "source": "Lives of Saint John Bosco",
    "group": "Saints and their stories",
    "cover": 2
   },
   {
    "id": "little-flower",
-   "title": "The Little Flower",
+   "title": "Saint Thérèse, the Little Flower",
    "source": "Saint Thérèse, Story of a Soul",
    "group": "Saints and their stories",
    "cover": 4
   },
   {
    "id": "guadalupe",
-   "title": "Roses in December",
+   "title": "Our Lady of Guadalupe",
    "source": "The story of Our Lady of Guadalupe",
    "group": "Stories of Mary",
    "cover": 5
   },
   {
    "id": "bernadette",
-   "title": "Bernadette and the Spring",
+   "title": "Our Lady of Lourdes",
    "source": "Our Lady of Lourdes, 1858",
    "group": "Stories of Mary",
    "cover": 3
   },
   {
    "id": "rosary",
-   "title": "A Garland of Roses",
+   "title": "The Rosary",
    "source": "The Rosary and its joyful mysteries",
    "group": "Stories of Mary",
    "cover": 5
   },
   {
    "id": "sunday",
-   "title": "Sunday Morning",
+   "title": "Sunday Mass",
    "source": "The Mass, step by step",
    "group": "Life at church",
    "cover": 1
   },
   {
    "id": "seven",
-   "title": "Seven Special Gifts",
+   "title": "The Seven Sacraments",
    "source": "The seven sacraments",
    "group": "Life at church",
    "cover": 1
   },
   {
    "id": "colors",
-   "title": "The Church Changes Color",
+   "title": "The Colors of the Church Year",
    "source": "The colors of the church year",
    "group": "Life at church",
    "cover": 4
   },
   {
    "id": "smoke",
-   "title": "White Smoke!",
+   "title": "Electing a New Pope",
    "source": "How a pope is chosen",
    "group": "Life at church",
    "cover": 4

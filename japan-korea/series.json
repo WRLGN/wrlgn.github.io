@@ -18,21 +18,21 @@
  "stories": [
   {
    "id": "stirring-islands",
-   "title": "Stirring Up the Islands",
+   "title": "Izanagi and Izanami Create Japan",
    "source": "Nihongi, Book 1",
    "group": "Japan",
    "cover": 4
   },
   {
    "id": "sun-cave",
-   "title": "The Sun Hides in a Cave",
+   "title": "Amaterasu Hides in the Cave",
    "source": "Nihongi, Book 1",
    "group": "Japan",
    "cover": 4
   },
   {
    "id": "eight-heads",
-   "title": "The Serpent With Eight Heads",
+   "title": "Susanoo and the Eight-Headed Serpent",
    "source": "Nihongi, Book 1",
    "group": "Japan",
    "cover": 4
@@ -46,35 +46,35 @@
   },
   {
    "id": "lost-hook",
-   "title": "The Lost Fishhook",
+   "title": "Hoori and the Lost Fishhook",
    "source": "Nihongi, Book 2",
    "group": "Japan",
    "cover": 3
   },
   {
    "id": "tiny-god",
-   "title": "The Tiny Friend",
+   "title": "Sukunabikona, the Tiny God",
    "source": "Nihongi, Book 1",
    "group": "Japan",
    "cover": 3
   },
   {
    "id": "crow-guide",
-   "title": "The Crow Who Knew the Way",
+   "title": "The Crow Yatagarasu Guides Jimmu",
    "source": "Nihongi, Book 3",
    "group": "Japan",
    "cover": 3
   },
   {
    "id": "bear-woman",
-   "title": "The Bear Who Waited",
+   "title": "Dangun and the Bear Woman",
    "source": "The Passing of Korea; Samguk Yusa",
    "group": "Korea",
    "cover": 3
   },
   {
    "id": "fish-bridge",
-   "title": "The Bridge of Fish and Turtles",
+   "title": "Jumong and the Bridge of Fish",
    "source": "The Passing of Korea; Samguk Yusa",
    "group": "Korea",
    "cover": 4

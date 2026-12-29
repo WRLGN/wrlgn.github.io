@@ -23,56 +23,56 @@
  "stories": [
   {
    "id": "clay-people",
-   "title": "The Clay People",
+   "title": "Enki and Ninmah Make People",
    "source": "Enki and Ninmah",
    "group": "When the World Was New",
    "cover": 2
   },
   {
    "id": "enki-boat",
-   "title": "Enki's Busy Boat",
+   "title": "Enki and the World Order",
    "source": "Enki and the World Order",
    "group": "When the World Was New",
    "cover": 1
   },
   {
    "id": "fox-help",
-   "title": "The Fox Who Fetched Help",
+   "title": "Enki, Ninhursaga and the Fox",
    "source": "Enki and Ninhursaga",
    "group": "When the World Was New",
    "cover": 3
   },
   {
    "id": "sheep-grain",
-   "title": "Sheep and Grain",
+   "title": "The Debate Between Sheep and Grain",
    "source": "The Debate between Sheep and Grain",
    "group": "When the World Was New",
    "cover": 2
   },
   {
    "id": "big-boat",
-   "title": "The Big Reed Boat",
+   "title": "Ziudsura and the Flood",
    "source": "The Sumerian Flood Story",
    "group": "When the World Was New",
    "cover": 3
   },
   {
    "id": "moon-boat",
-   "title": "The Moon's Boat",
+   "title": "Nanna's Journey to Nibru",
    "source": "Nanna-Suen's Journey to Nibru",
    "group": "Gods on the Move",
    "cover": 4
   },
   {
    "id": "sky-boat",
-   "title": "Inana's Sky Boat",
+   "title": "Inana Takes Enki's Gifts to Uruk",
    "source": "Inana and Enki",
    "group": "Gods on the Move",
    "cover": 3
   },
   {
    "id": "seven-gates",
-   "title": "The Seven Gates",
+   "title": "Inana's Descent to the Underworld",
    "source": "Inana's Descent to the Nether World",
    "group": "Gods on the Move",
    "cover": 2
@@ -86,14 +86,14 @@
   },
   {
    "id": "turtle",
-   "title": "The Hero and the Turtle",
+   "title": "Ninurta and the Turtle",
    "source": "Ninurta and the Turtle",
    "group": "Gods on the Move",
    "cover": 3
   },
   {
    "id": "messenger",
-   "title": "The Message That Was Too Long",
+   "title": "Enmerkar and the Lord of Aratta",
    "source": "Enmerkar and the Lord of Aratta",
    "group": "Kings and Heroes",
    "cover": 4
@@ -107,14 +107,14 @@
   },
   {
    "id": "thunderbird",
-   "title": "The Thunderbird's Baby",
+   "title": "Lugalbanda and the Anzud Bird",
    "source": "Lugalbanda and the Anzud Bird",
    "group": "Kings and Heroes",
    "cover": 2
   },
   {
    "id": "willow",
-   "title": "Inana's Tree",
+   "title": "Gilgamesh and Inana's Tree",
    "source": "Gilgamesh, Enkidu and the Nether World",
    "group": "Kings and Heroes",
    "cover": 3
@@ -128,21 +128,21 @@
   },
   {
    "id": "dream-house",
-   "title": "Gudea's Dream",
+   "title": "Gudea's Dream of the Temple",
    "source": "The Building of Ningirsu's Temple",
    "group": "Home and City",
    "cover": 4
   },
   {
    "id": "kind-nanshe",
-   "title": "Nanshe Who Knows Everyone",
+   "title": "The Hymn to Nanshe",
    "source": "A Hymn to Nanshe",
    "group": "Home and City",
    "cover": 1
   },
   {
    "id": "fish-house",
-   "title": "A House for My Fish",
+   "title": "The Home of the Fish",
    "source": "The Home of the Fish",
    "group": "Home and City",
    "cover": 2

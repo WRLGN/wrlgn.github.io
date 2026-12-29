@@ -22,84 +22,84 @@
  "stories": [
   {
    "id": "maize-people",
-   "title": "People Made of Corn",
+   "title": "The Maya Creation: People of Corn",
    "source": "Popol Vuh",
    "group": "Maya",
    "cover": 3
   },
   {
    "id": "ball-game",
-   "title": "The Rat Who Knew the Secret",
+   "title": "The Hero Twins and the Rat",
    "source": "Popol Vuh",
    "group": "Maya",
    "cover": 4
   },
   {
    "id": "dark-house",
-   "title": "The House of Night",
+   "title": "The Hero Twins in the Dark House",
    "source": "Popol Vuh",
    "group": "Maya",
    "cover": 3
   },
   {
    "id": "flower-ants",
-   "title": "The Ants Who Picked Flowers",
+   "title": "The Hero Twins and the Flower Ants",
    "source": "Popol Vuh",
    "group": "Maya",
    "cover": 1
   },
   {
    "id": "food-mountain",
-   "title": "The Mountain Full of Food",
+   "title": "Quetzalcoatl and the Mountain of Food",
    "source": "Codex Chimalpopoca",
    "group": "Aztec",
    "cover": 4
   },
   {
    "id": "shy-sun",
-   "title": "The Shy One Who Became the Sun",
+   "title": "Nanahuatzin Becomes the Sun",
    "source": "Sahagún, retold by Alexander",
    "group": "Aztec",
    "cover": 4
   },
   {
    "id": "moon-rabbit",
-   "title": "The Rabbit on the Moon",
+   "title": "The Rabbit in the Moon",
    "source": "Sahagún, retold by Alexander",
    "group": "Aztec",
    "cover": 5
   },
   {
    "id": "eagle-cactus",
-   "title": "Look for an Eagle on a Cactus",
+   "title": "The Founding of Tenochtitlan",
    "source": "Old Mexican histories",
    "group": "Aztec",
    "cover": 2
   },
   {
    "id": "golden-staff",
-   "title": "Where the Golden Staff Sinks",
+   "title": "Manco Capac and the Golden Staff",
    "source": "Garcilaso de la Vega, Royal Commentaries",
    "group": "Inca and the Andes",
    "cover": 3
   },
   {
    "id": "llama-knew",
-   "title": "The Llama Who Knew",
+   "title": "The Llama and the Great Flood",
    "source": "Huarochirí, written down by Francisco de Ávila",
    "group": "Inca and the Andes",
    "cover": 3
   },
   {
    "id": "macaw-sisters",
-   "title": "Who Is Cooking Our Dinner?",
+   "title": "The Cañari Brothers and the Macaw Sisters",
    "source": "Cristóbal de Molina, a Cañari story",
    "group": "Inca and the Andes",
    "cover": 5
   },
   {
    "id": "contest",
-   "title": "The Contest of the Two Brothers-in-Law",
+   "title": "Huathiacuri's Contest",
    "source": "Huarochirí, written down by Francisco de Ávila",
    "group": "Inca and the Andes",
    "cover": 2

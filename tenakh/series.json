@@ -29,14 +29,14 @@
  "stories": [
   {
    "id": "light",
-   "title": "Let There Be",
+   "title": "The Seven Days of Creation",
    "source": "Genesis 1 and 2",
    "group": "Torah",
    "link": "lt/index.html"
   },
   {
    "id": "ark",
-   "title": "The Ark",
+   "title": "Noah's Ark",
    "source": "Genesis 6 to 9",
    "group": "Torah",
    "link": "ark/index.html"
@@ -50,7 +50,7 @@
   },
   {
    "id": "abraham",
-   "title": "Abraham Counts the Stars",
+   "title": "God's Promise to Abraham",
    "source": "Genesis 12, 15, 18 and 21",
    "group": "Torah",
    "cover": 2
@@ -71,91 +71,91 @@
   },
   {
    "id": "joseph",
-   "title": "Joseph in Egypt",
+   "title": "Joseph and the Coat of Many Colors",
    "source": "Genesis 37 and 41 to 46",
    "group": "Torah",
    "cover": 1
   },
   {
    "id": "baby-moses",
-   "title": "Baby Moses",
+   "title": "Baby Moses in the Basket",
    "source": "Exodus 1 and 2",
    "group": "Torah",
    "cover": 2
   },
   {
    "id": "sea",
-   "title": "Through the Sea",
+   "title": "Moses Parts the Red Sea",
    "source": "Exodus 3 to 15",
    "group": "Torah",
    "cover": 4
   },
   {
    "id": "sinai",
-   "title": "Bread from the Sky, Words on Stone",
+   "title": "Manna and the Ten Commandments",
    "source": "Exodus 16, 19 and 20",
    "group": "Torah",
    "cover": 4
   },
   {
    "id": "festivals",
-   "title": "A Year of Festivals",
+   "title": "The Festivals in Leviticus",
    "source": "Leviticus 23",
    "group": "Torah",
    "cover": 5
   },
   {
    "id": "spies",
-   "title": "The Twelve Scouts",
+   "title": "The Twelve Spies",
    "source": "Numbers 13 and 14",
    "group": "Torah",
    "cover": 2
   },
   {
    "id": "balaam",
-   "title": "Balaam's Talking Donkey",
+   "title": "Balaam's Donkey",
    "source": "Numbers 22 to 24",
    "group": "Torah",
    "cover": 3
   },
   {
    "id": "moses-land",
-   "title": "Moses Sees the Land",
+   "title": "Moses Sees the Promised Land",
    "source": "Deuteronomy 6, 31 and 34",
    "group": "Torah",
    "cover": 4
   },
   {
    "id": "jericho",
-   "title": "The Walls of Jericho",
+   "title": "Joshua and the Walls of Jericho",
    "source": "Joshua 2 and 6",
    "group": "Prophets",
    "cover": 4
   },
   {
    "id": "deborah",
-   "title": "Deborah's Palm Tree",
+   "title": "Deborah the Judge",
    "source": "Judges 4 and 5",
    "group": "Prophets",
    "cover": 1
   },
   {
    "id": "gideon",
-   "title": "Gideon's Little Army",
+   "title": "Gideon and the Three Hundred",
    "source": "Judges 6 and 7",
    "group": "Prophets",
    "cover": 4
   },
   {
    "id": "samson",
-   "title": "Samson the Strong",
+   "title": "Samson and the Pillars",
    "source": "Judges 13 to 16",
    "group": "Prophets",
    "cover": 2
   },
   {
    "id": "samuel",
-   "title": "Samuel Hears a Voice",
+   "title": "God Calls Young Samuel",
    "source": "1 Samuel 1 to 3",
    "group": "Prophets",
    "cover": 2
@@ -169,91 +169,91 @@
   },
   {
    "id": "parade",
-   "title": "King David's Parade",
+   "title": "David Brings the Ark to Jerusalem",
    "source": "2 Samuel 5 and 6",
    "group": "Prophets",
    "cover": 3
   },
   {
    "id": "temple",
-   "title": "Solomon's Temple",
+   "title": "King Solomon's Temple",
    "source": "1 Kings 5 to 8",
    "group": "Prophets",
    "cover": 4
   },
   {
    "id": "elijah",
-   "title": "Elijah and the Fire",
+   "title": "Elijah on Mount Carmel",
    "source": "1 Kings 17 and 18",
    "group": "Prophets",
    "cover": 4
   },
   {
    "id": "whirlwind",
-   "title": "Elijah's Whirlwind",
+   "title": "Elijah and the Chariot of Fire",
    "source": "2 Kings 2 and 4",
    "group": "Prophets",
    "cover": 3
   },
   {
    "id": "naaman",
-   "title": "Naaman's Seven Dips",
+   "title": "Elisha Heals Naaman",
    "source": "2 Kings 5",
    "group": "Prophets",
    "cover": 3
   },
   {
    "id": "peace",
-   "title": "The Wolf and the Lamb",
+   "title": "Isaiah: The Wolf and the Lamb",
    "source": "Isaiah 2, 11 and 35",
    "group": "Prophets",
    "cover": 4
   },
   {
    "id": "potter",
-   "title": "The Potter's Wheel",
+   "title": "Jeremiah and the Potter",
    "source": "Jeremiah 18:1-6",
    "group": "Prophets",
    "cover": 3
   },
   {
    "id": "bones",
-   "title": "The Valley of Dry Bones",
+   "title": "Ezekiel and the Valley of Dry Bones",
    "source": "Ezekiel 37:1-14",
    "group": "Prophets",
    "cover": 4
   },
   {
    "id": "jonah",
-   "title": "Jonah and the Great Fish",
+   "title": "Jonah and the Whale",
    "source": "Jonah, and one line from each of the other eleven",
    "group": "Prophets",
    "cover": 3
   },
   {
    "id": "shepherd",
-   "title": "The Shepherd's Song",
+   "title": "Psalm 23: The Lord Is My Shepherd",
    "source": "Psalm 23",
    "group": "Writings",
    "cover": 1
   },
   {
    "id": "ant",
-   "title": "The Busy Ant",
+   "title": "Proverbs: Go to the Ant",
    "source": "Proverbs 6:6-8 and 30:25",
    "group": "Writings",
    "cover": 2
   },
   {
    "id": "job",
-   "title": "Tour of God's Wild Animals",
+   "title": "Job and the Voice from the Whirlwind",
    "source": "Job 1 and 2, and 38 to 42",
    "group": "Writings",
    "cover": 4
   },
   {
    "id": "garden",
-   "title": "The Garden Wakes Up",
+   "title": "The Song of Songs",
    "source": "Song of Songs 2:8-15",
    "group": "Writings",
    "cover": 4
@@ -267,63 +267,63 @@
   },
   {
    "id": "morning",
-   "title": "New Every Morning",
+   "title": "Lamentations: New Every Morning",
    "source": "Lamentations 1 to 3",
    "group": "Writings",
    "cover": 4
   },
   {
    "id": "time",
-   "title": "A Time for Everything",
+   "title": "Ecclesiastes: A Time for Everything",
    "source": "Ecclesiastes 3:1-8",
    "group": "Writings",
    "cover": 3
   },
   {
    "id": "esther",
-   "title": "Brave Queen Esther",
+   "title": "Queen Esther",
    "source": "The Book of Esther",
    "group": "Writings",
    "cover": 2
   },
   {
    "id": "furnace",
-   "title": "The Fiery Furnace",
+   "title": "Shadrach, Meshach and Abednego",
    "source": "Daniel 3",
    "group": "Writings",
    "cover": 3
   },
   {
    "id": "lions",
-   "title": "The Lions' Den",
+   "title": "Daniel in the Lions' Den",
    "source": "Daniel 6",
    "group": "Writings",
    "cover": 2
   },
   {
    "id": "home",
-   "title": "Coming Home",
+   "title": "Ezra: The Return from Babylon",
    "source": "Ezra 1 to 3",
    "group": "Writings",
    "cover": 4
   },
   {
    "id": "wall",
-   "title": "Building the Wall",
+   "title": "Nehemiah Rebuilds Jerusalem's Wall",
    "source": "Nehemiah 1 to 8",
    "group": "Writings",
    "cover": 2
   },
   {
    "id": "choir",
-   "title": "The Singing Army",
+   "title": "King Jehoshaphat's Singing Army",
    "source": "2 Chronicles 20:1-30",
    "group": "Writings",
    "cover": 3
   },
   {
    "id": "letters",
-   "title": "The Twenty-Two Letters",
+   "title": "Psalm 119: The Hebrew Alphabet",
    "source": "Psalm 119",
    "group": "Writings",
    "cover": 4

@@ -19,21 +19,21 @@
  "stories": [
   {
    "id": "butterfly",
-   "title": "The Butterfly Dream",
+   "title": "Zhuangzi's Butterfly Dream",
    "source": "Zhuangzi, chapter 2",
    "group": "Daoist stories",
    "cover": 2
   },
   {
    "id": "happy-fish",
-   "title": "How Do You Know Fish Are Happy?",
+   "title": "Zhuangzi and the Happy Fish",
    "source": "Zhuangzi, chapter 17",
    "group": "Daoist stories",
    "cover": 3
   },
   {
    "id": "useless-tree",
-   "title": "The Useless Tree",
+   "title": "Zhuangzi's Useless Tree",
    "source": "Zhuangzi, chapter 4",
    "group": "Daoist stories",
    "cover": 4
@@ -47,28 +47,28 @@
   },
   {
    "id": "sea-gulls",
-   "title": "The Man the Gulls Trusted",
+   "title": "The Man Who Loved Seagulls",
    "source": "Liezi, book 2",
    "group": "Daoist stories",
    "cover": 5
   },
   {
    "id": "old-mountain",
-   "title": "The Old Man Who Moved Mountains",
+   "title": "The Foolish Old Man Who Moved the Mountains",
    "source": "Liezi, book 5",
    "group": "Daoist stories",
    "cover": 3
   },
   {
    "id": "shao-music",
-   "title": "The Music He Couldn’t Forget",
+   "title": "Confucius Hears the Shao Music",
    "source": "Analects 7.13 and 3.25",
    "group": "Stories of Confucius",
    "cover": 3
   },
   {
    "id": "three-walking",
-   "title": "Three People Walking",
+   "title": "Confucius: Three People Walking",
    "source": "Analects 7.21",
    "group": "Stories of Confucius",
    "cover": 1
